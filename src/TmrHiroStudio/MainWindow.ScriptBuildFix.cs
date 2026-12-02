@@ -2,7 +2,6 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
-using System.Text;
 using System.Threading.Tasks;
 using System.Windows;
 using TmrHiroStudio.Core;
@@ -136,8 +135,8 @@ namespace TmrHiroStudio
             if (!Directory.Exists(path))
                 return files;
 
-            // The previous discovery list omitted SRP TXT v4 when users renamed
-            // the usual *.srp.txt suffix. Recognize its explicit ASCII format header.
+            // The v4 header may be found even when the exported suffix was renamed.
+            // Header detection uses StreamReader BOM detection, just like the TXT reader.
             string expected = srp ? "TMRHIRO-SRP-TEXT/4" : "TMRHIRO-VAR-TEXT/4";
             HashSet<string> seen = new HashSet<string>(files, StringComparer.OrdinalIgnoreCase);
             foreach (string file in Directory.EnumerateFiles(path, "*.txt", SearchOption.AllDirectories))
@@ -156,31 +155,10 @@ namespace TmrHiroStudio
         {
             try
             {
+                // StreamReader BOM detection handles UTF-8 and UTF-16 LE / BE.
+                // Discovery must agree with ScriptTextFileCodec.ReadText().
                 using (FileStream stream = File.OpenRead(path))
-                {
-                    // Accept an optional UTF-8 BOM before the ASCII format header.
-                    if (stream.Length >= 3)
-                    {
-                        int first = stream.ReadByte();
-                        int second = stream.ReadByte();
-                        int third = stream.ReadByte();
-                        if (first != 0xef || second != 0xbb || third != 0xbf)
-                            stream.Position = 0;
-                    }
-
-                    List<byte> line = new List<byte>();
-                    while (line.Count < 128)
-                    {
-                        int value = stream.ReadByte();
-                        if (value < 0 || value == 0x0a || value == 0x0d)
-                            break;
-                        if (value < 0x20 || value > 0x7e)
-                            return false;
-                        line.Add((byte)value);
-                    }
-                    return string.Equals(Encoding.ASCII.GetString(line.ToArray()).Trim(), expected,
-                        StringComparison.Ordinal);
-                }
+                    return ScriptTextFileCodec.HasFirstLine(stream, expected);
             }
             catch
             {

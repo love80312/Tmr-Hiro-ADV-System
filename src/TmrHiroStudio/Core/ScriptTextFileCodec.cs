@@ -1,4 +1,5 @@
 using System;
+using System.Globalization;
 using System.IO;
 using System.Text;
 
@@ -61,6 +62,46 @@ namespace TmrHiroStudio.Core
                     "無格式標頭的舊版 TXT 無法以 CP932 解碼。請確認來源文字檔編碼，" +
                     "新版 TmrHiroStudio TXT 請保留 TMRHIRO-SRP-TEXT／TMRHIRO-VAR-TEXT 標頭並使用 UTF-8。", ex);
             }
+        }
+
+        /// <summary>
+        /// Reads an ASCII format marker from the first line while honoring UTF-8 and UTF-16 BOMs.
+        /// The caller retains ownership of the supplied stream.
+        /// </summary>
+        internal static bool HasFirstLine(Stream stream, string expected)
+        {
+            if (stream == null)
+                throw new ArgumentNullException(nameof(stream));
+            if (string.IsNullOrEmpty(expected))
+                return false;
+
+            using (StreamReader reader = new StreamReader(
+                stream, BinaryUtil.Utf8Strict, true, 128, true))
+            {
+                string firstLine = reader.ReadLine() ?? string.Empty;
+                return string.Equals(firstLine.Trim(), expected, StringComparison.Ordinal);
+            }
+        }
+
+        /// <summary>
+        /// Legacy croCKer SRP TXT is recognizable from the first Type / Flags / Data triplet.
+        /// A trailing Type 16 / Flags 3 record is not part of the required file signature.
+        /// </summary>
+        internal static bool HasLegacySrpHeader(string typeLine, string flagsLine, string dataLine)
+        {
+            return HasLegacySrpNumericField(typeLine, "Type: ") &&
+                   HasLegacySrpNumericField(flagsLine, "Flags: ") &&
+                   dataLine != null &&
+                   dataLine.StartsWith("Data: ", StringComparison.Ordinal);
+        }
+
+        private static bool HasLegacySrpNumericField(string line, string prefix)
+        {
+            if (line == null || !line.StartsWith(prefix, StringComparison.Ordinal))
+                return false;
+
+            string value = line.Substring(prefix.Length).Trim();
+            return short.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out _);
         }
 
         private static bool HasKnownUtf8Header(byte[] bytes)

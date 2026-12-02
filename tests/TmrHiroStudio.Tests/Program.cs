@@ -22,6 +22,8 @@ namespace TmrHiroStudio.Tests
                 Run("Type 0 旁白依完整 opcode 辨識", TestNarrationOpcode);
                 Run("未知 opcode 以原始 bytes 保留", TestUnknownOpcodeRaw);
                 Run("無固定 footer 的有效 SRP 可解析", TestNoFooterRequired);
+                Run("舊版 SRP TXT 資料夾掃描不要求固定 footer", TestLegacySrpHeaderWithoutFooter);
+                Run("TXT 格式標頭掃描支援 UTF-8／UTF-16 BOM", TestFormatHeaderBomScan);
                 Run("HeaderCount 不準確時仍保留原值與完整資料", TestMismatchedHeaderCount);
                 Run("指令增刪後更新 HeaderCount", TestCountUpdatedWhenStructureChanges);
                 Run("PAC 層 nibble swap 只處理 Data 並可逆", TestPacLayerReversible);
@@ -156,6 +158,46 @@ namespace TmrHiroStudio.Tests
             Assert(ScriptCodec.ReadSrpInstructions(original).Count == 1, "沒有 Type 16／Flags 3 footer 的 SRP 不應被拒絕。");
             AssertBytesEqual(original, ScriptTextCodec.CompileSrp(ScriptTextCodec.DecompileSrp(original, "CP932")),
                 "無 footer SRP 往返不一致");
+        }
+
+        private static void TestLegacySrpHeaderWithoutFooter()
+        {
+            Assert(ScriptTextFileCodec.HasLegacySrpHeader("Type: 0", "Flags: 0", "Data: 第一筆"),
+                "無固定 footer 的舊版 SRP TXT 應能通過初始結構辨識。");
+            Assert(!ScriptTextFileCodec.HasLegacySrpHeader("Type: x", "Flags: 0", "Data: 第一筆"),
+                "Type 欄位不是有效整數時不應辨識為舊版 SRP TXT。");
+            Assert(!ScriptTextFileCodec.HasLegacySrpHeader("Type: 0", "Flags: 0", "Other: 第一筆"),
+                "缺少 Data 欄位時不應辨識為舊版 SRP TXT。");
+        }
+
+        private static void TestFormatHeaderBomScan()
+        {
+            const string header = "TMRHIRO-SRP-TEXT/4";
+            AssertFormatHeaderScan(new UTF8Encoding(false, true), header, "UTF-8 無 BOM");
+            AssertFormatHeaderScan(new UTF8Encoding(true, true), header, "UTF-8 BOM");
+            AssertFormatHeaderScan(new UnicodeEncoding(false, true, true), header, "UTF-16 LE BOM");
+            AssertFormatHeaderScan(new UnicodeEncoding(true, true, true), header, "UTF-16 BE BOM");
+
+            using (MemoryStream stream = new MemoryStream(
+                Encoding.ASCII.GetBytes("NOT-A-TMRHIRO-FILE" + Environment.NewLine)))
+            {
+                Assert(!ScriptTextFileCodec.HasFirstLine(stream, header),
+                    "不相符的標頭不可被辨識為 SRP TXT v4。");
+            }
+        }
+
+        private static void AssertFormatHeaderScan(Encoding encoding, string header, string label)
+        {
+            byte[] bytes = encoding.GetPreamble()
+                .Concat(encoding.GetBytes(header + Environment.NewLine +
+                    "Encoding: GBK" + Environment.NewLine))
+                .ToArray();
+
+            using (MemoryStream stream = new MemoryStream(bytes))
+                Assert(ScriptTextFileCodec.HasFirstLine(stream, header), label + " 標頭掃描失敗。");
+
+            Assert(ScriptTextFileCodec.Decode(bytes).StartsWith(header, StringComparison.Ordinal),
+                label + " 標頭的實際 TXT 解碼路徑不一致。");
         }
 
         private static void TestMismatchedHeaderCount()

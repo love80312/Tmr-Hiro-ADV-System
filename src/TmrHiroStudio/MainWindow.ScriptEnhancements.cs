@@ -203,17 +203,12 @@ namespace TmrHiroStudio
         {
             try
             {
-                using (StreamReader reader = new StreamReader(path, BinaryUtil.Utf8Strict, true))
-                    return string.Equals((reader.ReadLine() ?? string.Empty).Trim(), marker, StringComparison.Ordinal);
+                using (FileStream stream = File.OpenRead(path))
+                    return ScriptTextFileCodec.HasFirstLine(stream, marker);
             }
             catch
             {
-                try
-                {
-                    using (StreamReader reader = new StreamReader(path, BinaryUtil.ShiftJis, true))
-                        return string.Equals((reader.ReadLine() ?? string.Empty).Trim(), marker, StringComparison.Ordinal);
-                }
-                catch { return false; }
+                return false;
             }
         }
 
@@ -226,20 +221,10 @@ namespace TmrHiroStudio
                     string type = reader.ReadLine() ?? string.Empty;
                     string flags = reader.ReadLine() ?? string.Empty;
                     string data = reader.ReadLine() ?? string.Empty;
-                    if (!type.StartsWith("Type: ", StringComparison.Ordinal) ||
-                        !flags.StartsWith("Flags: ", StringComparison.Ordinal) ||
-                        !data.StartsWith("Data: ", StringComparison.Ordinal))
-                        return false;
 
-                    string[] tail = new string[3];
-                    string? line;
-                    while ((line = reader.ReadLine()) != null)
-                    {
-                        tail[0] = tail[1];
-                        tail[1] = tail[2];
-                        tail[2] = line;
-                    }
-                    return tail[0] == "Type: 16" && tail[1] == "Flags: 3" && tail[2] == "Data: ";
+                    // The SRP parser reads length-delimited records to EOF.
+                    // A fixed Type 16 / Flags 3 footer is not required for all variants.
+                    return ScriptTextFileCodec.HasLegacySrpHeader(type, flags, data);
                 }
             }
             catch
@@ -269,37 +254,8 @@ namespace TmrHiroStudio
 
         private static string ReadScriptTextForCompile(string path)
         {
-            byte[] bytes = File.ReadAllBytes(path);
-            bool hasUtf8Bom = bytes.Length >= 3 && bytes[0] == 0xef && bytes[1] == 0xbb && bytes[2] == 0xbf;
-            int offset = hasUtf8Bom ? 3 : 0;
-            byte[] content = offset == 0 ? bytes : bytes.Skip(offset).ToArray();
-
-            // 本工具新格式（v1／v2／v3）以 UTF-8 儲存；舊 croCKer TXT 沒有標頭，固定使用 CP932。
-            // 不可只用「UTF-8 嚴格解碼是否成功」判斷，部分 CP932 位元組組合也可能碰巧是合法 UTF-8，
-            // 進而把原本的日文 Shift-JIS 誤解成亂碼。
-            if (hasUtf8Bom || HasKnownUtf8ScriptHeader(content))
-                return BinaryUtil.Utf8Strict.GetString(content);
-
-            return BinaryUtil.ShiftJisStrict.GetString(content);
-        }
-
-        private static bool HasKnownUtf8ScriptHeader(byte[] bytes)
-        {
-            int lineEnd = 0;
-            while (lineEnd < bytes.Length && bytes[lineEnd] != 0x0a && bytes[lineEnd] != 0x0d)
-            {
-                if (bytes[lineEnd] > 0x7f)
-                    return false;
-                lineEnd++;
-            }
-
-            string firstLine = Encoding.ASCII.GetString(bytes, 0, lineEnd).Trim();
-            return firstLine == "TMRHIRO-SRP-TEXT/1" ||
-                   firstLine == "TMRHIRO-SRP-TEXT/2" ||
-                   firstLine == "TMRHIRO-VAR-TEXT/1" ||
-                   firstLine == "TMRHIRO-VAR-TEXT/2" ||
-                   firstLine == "TMRHIRO-SRP-TEXT/3" ||
-                   firstLine == "TMRHIRO-VAR-TEXT/3";
+            // Keep every import path consistent with the shared BOM-aware reader.
+            return ScriptTextFileCodec.ReadText(path);
         }
 
         private static void ValidateRelativeOutputPath(string relativePath)

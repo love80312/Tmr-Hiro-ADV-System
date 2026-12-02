@@ -30,7 +30,7 @@
                             <Grid>
                                 <Grid.ColumnDefinitions>
                                     <ColumnDefinition Width="Auto" />
-                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="*" MaxWidth="620" />
                                     <ColumnDefinition Width="Auto" />
                                 </Grid.ColumnDefinitions>
                                 <Grid.RowDefinitions>
@@ -56,7 +56,7 @@
                             <Grid>
                                 <Grid.ColumnDefinitions>
                                     <ColumnDefinition Width="Auto" />
-                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="*" MaxWidth="620" />
                                     <ColumnDefinition Width="Auto" />
                                 </Grid.ColumnDefinitions>
                                 <Grid.RowDefinitions>
@@ -86,7 +86,7 @@
                     <StackPanel Margin="14">
                     <TextBlock Text="GRD → PNG" FontWeight="SemiBold" FontSize="15" Foreground="#1F4650" Margin="4,4,4,8" />
                     <Grid>
-                        <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+                        <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*" MaxWidth="620"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
                         <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
                         <Label Grid.Row="0" Grid.Column="0" Content="GRD 檔案／資料夾" />
                         <TextBox x:Name="GrdExtractInput" Grid.Row="0" Grid.Column="1" />
@@ -102,7 +102,7 @@
                     <Separator Margin="0,4,0,16" />
                     <TextBlock Text="PNG → GRD" FontWeight="SemiBold" FontSize="15" Foreground="#1F4650" Margin="4,4,4,8" />
                     <Grid>
-                        <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+                        <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*" MaxWidth="620"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
                         <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
                         <Label Grid.Row="0" Grid.Column="0" Content="PNG 檔案／資料夾" />
                         <TextBox x:Name="GrdBuildInput" Grid.Row="0" Grid.Column="1" />
@@ -125,7 +125,7 @@
                     <StackPanel Margin="14">
                     <TextBlock Text="二進位資源 → UTF-8 文字" FontWeight="SemiBold" FontSize="15" Foreground="#1F4650" Margin="4,4,4,8" />
                     <Grid>
-                        <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+                        <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*" MaxWidth="620"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
                         <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
                         <Label Grid.Row="0" Grid.Column="0" Content="SRP／VAR 檔案／資料夾" />
                         <TextBox x:Name="ScriptExportInput" Grid.Row="0" Grid.Column="1" />
@@ -157,7 +157,7 @@
                     <Separator Margin="0,4,0,14" />
                     <TextBlock Text="UTF-8 文字 → 二進位資源" FontWeight="SemiBold" FontSize="15" Foreground="#1F4650" Margin="4,4,4,8" />
                     <Grid>
-                        <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+                        <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*" MaxWidth="620"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
                         <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
                         <Label Grid.Row="0" Grid.Column="0" Content="TXT 檔案／資料夾" />
                         <TextBox x:Name="ScriptBuildInput" Grid.Row="0" Grid.Column="1" />
