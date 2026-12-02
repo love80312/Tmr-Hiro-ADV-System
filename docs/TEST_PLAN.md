@@ -4,40 +4,58 @@
 
 GitHub Actions 會依序還原主程式與測試專案、建置 Release x64、執行回歸測試，最後才建立並上傳免安裝 Artifact。任一建置或測試階段失敗，都不會執行成功的 Artifact 上傳步驟。
 
-目前已驗證的 Actions 執行：
+### 最近一次成功驗證
 
-- Workflow：`Build TmrHiroStudio`
-- Run：[#26](https://github.com/love80312/Tmr-Hiro-ADV-System/actions/runs/45211092068)
-- Commit：`952f28cb2796bf1d55b35e8bf24ac65bc45813d8`
-- 結果：Release x64 主程式建置成功、測試專案建置成功、20 項回歸測試全部通過、免安裝 Artifact 上傳成功。
-- C# 建置輸出：0 Warning、0 Error。Workflow 使用的舊版 GitHub Actions 另有 Node.js 20 棄用提醒；該提醒不是 C# 編譯警告，後續已安排更新 Workflow Action 主版本。
+- Workflow：Build TmrHiroStudio
+- Run：[#31](https://github.com/love80312/Tmr-Hiro-ADV-System/actions/runs/46921412941)
+- Commit：97311bd8050b28f31250b64497394ab67fa0e1e0
+- 觸發方式：push 至 main
+- 結果：Release x64 主程式建置成功、測試專案建置成功、23 項回歸測試全部通過、免安裝 Artifact 上傳成功。
+- C# 建置輸出：0 Warning、0 Error。
+- Artifact：TmrHiroStudio-Win10-x64（由該次 Actions 執行產生）。
 
-### 自動測試項目（20 項）
+### 自動測試項目（23 項）
 
 1. SRP TXT v4 以 UTF-8 讀取後，依標頭 GBK 編碼正確回封。
 2. VAR TXT v3 以 UTF-8 讀取。
 3. 使用者提供的三組 GBK SRP Data 可正確解碼。
-4. opcode `0x00150050` 訊息指令可辨識並往返。
-5. opcode `0x00140010` 選項前綴與正文可往返。
+4. opcode 0x00150050 訊息指令可辨識並往返。
+5. opcode 0x00140010 選項前綴與正文可往返。
 6. Type 0 旁白依完整 opcode 規則辨識。
 7. 未知 opcode 的原始 Data bytes 可保留。
 8. 不含固定 footer 的有效 SRP 可解析。
-9. HeaderCount 與實際筆數不一致時保留來源值與完整資料。
-10. 新增或刪除指令後會更新 HeaderCount。
-11. PAC 層 nibble swap 只處理 Data，且轉換可逆。
-12. 截斷的 SRP 資料會拒絕解析。
-13. GBK 無法解碼的 bytes 會以 `\xHH` 保留。
-14. GBK／CP936 VAR 可往返。
-15. CP932 VAR 可往返。
-16. UTF-8 VAR 可往返。
-17. RAW VAR 可往返。
-18. 舊版 SRP TXT v3 可匯入。
-19. 舊版 SRP TXT v3 的 Type 2／3 仍依舊格式保留二進位規則。
-20. 舊版 VAR TXT v2 可匯入。
+9. 舊版 SRP TXT 資料夾掃描不要求固定 footer。
+10. TXT 格式標頭掃描支援 UTF-8 BOM、UTF-16 LE BOM、UTF-16 BE BOM。
+11. HeaderCount 與實際筆數不一致時，保留來源值與完整資料。
+12. 新增或刪除指令後會更新 HeaderCount。
+13. PAC 層 nibble swap 只處理 Data，且轉換可逆。
+14. 真實 Festival SRP 樣本可辨識、解碼及 PAC 往返。
+15. 截斷的 SRP 資料會拒絕解析。
+16. GBK 無法解碼的 bytes 會以 `\xHH` 保留。
+17. GBK／CP936 VAR 可往返。
+18. CP932 VAR 可往返。
+19. UTF-8 VAR 可往返。
+20. RAW VAR 可往返。
+21. 舊版 SRP TXT v3 可匯入。
+22. 舊版 SRP TXT v3 的 Type 2／3 仍依舊格式保留二進位規則。
+23. 舊版 VAR TXT v2 可匯入。
+
+### Festival SRP 自動測試範圍
+
+測試使用 Repository 內的真實資源樣本 `test/90_06_Festival.bin`：
+
+- 驗證 533 筆指令與 HeaderCount。
+- 驗證第一筆 FES_START 起始標記。
+- 驗證訊息 opcode、Festival 控制 opcode 與預期結尾記錄。
+- 驗證 GBK 訊息文字「行动选择」可正確解碼。
+- 驗證已解包 SRP → TXT → SRP 可逐位元組還原。
+- 將真實樣本包進測試用的單筆 PAC V1 封包，實際執行 PAC Extract 與 Pack，確認辨識為 `.srp` 而不是 `.bin`，且測試封包回封後逐位元組一致。
+
+**範圍限制：**目前測試的是從 `spr.pac` 取出的真實 Festival SRP 資源，以及由測試程式建立的單筆 PAC 包裝；不是對原始完整 `spr.pac` 執行全封包回封，也不是完整遊戲載入測試。
 
 ### 自動測試範圍限制
 
-這 20 項主要驗證 SRP／VAR 文字容器、opcode 分類、位元組保留、編碼及 PAC 層 nibble swap。**它們不代表已自動完成整份 `test/cn.pac`／`test/jp.pac` 的逐筆掃描，也不代表 GRD PackType 1／`0xA1`／`0xA2` 的所有變體都已由 CI 覆蓋。** PAC／GRD 完整封包往返與遊戲載入仍需依下列手動清單驗證。
+目前 23 項主要驗證 SRP／VAR 文字容器、opcode 分類、位元組保留、編碼、PAC 層 nibble swap，以及 Festival 樣本的單筆 PAC 往返。這不代表已自動完成整份 `test/cn.pac`、`test/jp.pac` 的逐筆掃描，也不代表 GRD PackType 1、`0xA1`、`0xA2` 的所有變體都已由 CI 覆蓋。完整 PAC／GRD 封包往返與遊戲載入仍需依下列手動清單驗證。
 
 ## 手動回歸測試
 
@@ -53,6 +71,8 @@ GitHub Actions 會依序還原主程式與測試專案、建置 Release x64、�
 
 - [ ] 使用日文版及簡體中文版 PAC 副本分別解包，確認資源數、檔名及 manifest 正常。
 - [ ] 將原始資源未修改地回封，與來源封包比對並以遊戲副本測試。
+- [ ] 使用實際含 Festival 資源的完整 `spr.pac` 副本解包，確認目標資源輸出為 `.srp`，而不是 `.bin`。
+- [ ] 對完整 `spr.pac` 副本進行未修改回封，確認 PAC 索引、檔名、資源順序及檔案內容；再使用遊戲副本確認可正常載入。
 - [ ] 日文 SRP 使用 CP932；簡體中文 SRP 使用 GBK／CP936。不要只依 `jp`／`cn` 檔名推定每筆 Data 的編碼。
 - [ ] 確認訊息 opcode `0x00150050`、旁白及選項 opcode `0x00140010` 可正確顯示。
 - [ ] 確認選項前三個控制 bytes、跳轉標籤與未知 opcode Data 沒有遺失或被改寫。
@@ -75,7 +95,7 @@ GitHub Actions 會依序還原主程式與測試專案、建置 Release x64、�
 ## 已知尚待完成的驗證
 
 - [ ] 對完整 `test/cn.pac`、`test/jp.pac` 執行逐筆資源及 opcode／編碼統計。
-- [ ] 以完整 PAC 副本執行未修改回封與遊戲載入測試。
+- [ ] 對完整原始 PAC 副本執行未修改回封與遊戲載入測試，包含實際 `spr.pac`。
 - [ ] 以實際遊戲樣本確認不同版本的 GRD 壓縮類型相容性。
 - [ ] 確認尚未辨識的 SRP opcode、特殊文字控制碼及私用造字資料。
 

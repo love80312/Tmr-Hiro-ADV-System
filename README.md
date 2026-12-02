@@ -27,6 +27,8 @@ TmrHiroStudio 是供 **Tmr-Hiro ADV System** 遊戲資源使用的 Windows x64 �
 
 - SRP 使用完整 32-bit opcode 判斷訊息、旁白、選項及其他指令。
 - 選項前綴、跳轉標籤與未知二進位 Data 會保留；未知 Data 以 `\xHH` 表示。
+- 支援 Festival SRP 變體辨識：依 FES_START 起始記錄、必要 opcode 與結尾記錄共同確認；一般 SRP 不會被強制套用 Festival footer 規則。
+- 未知 opcode 的 Data 仍以 `\xHH` 保留，不會因為解碼失敗而丟棄或猜測成文字。
 - 新版 SRP TXT 使用 `TMRHIRO-SRP-TEXT/4`，VAR TXT 使用 `TMRHIRO-VAR-TEXT/3`；TXT 檔案本身以 UTF-8 讀取。
 - SRP／VAR Data 可選 CP932（Shift-JIS）、GBK／CP936、UTF-8 或 RAW。編碼資訊寫在 TXT 標頭，回封時依標頭處理。
 - AUTO 僅供參考。CP932 與 GBK 有共用字元碼位，不能保證自動判斷正確；重要檔案請明確選擇編碼。
@@ -109,6 +111,7 @@ TmrHiroStudio 是供 **Tmr-Hiro ADV System** 遊戲資源使用的 Windows x64 �
 - [第三方參考專案、研究範圍與授權狀態](THIRD_PARTY_NOTICES.md)
 - [參考專案檢視與整合決策](docs/REFERENCE_REVIEW.md)
 - [SRP opcode 參考資料補充](docs/REFERENCE_REVIEW_SRP_UPDATE_1.0.4.md)
+- [SRP opcode 與 Type／Flags 用途指南](docs/SRP_OPCODE_GUIDE.md)
 - [PAC／GRD／SRP／VAR 格式實作筆記](docs/FORMAT_NOTES.md)
 - [自動與手動回歸測試計畫](docs/TEST_PLAN.md)
 - [文件索引與歷史紀錄](docs/README.md)

@@ -6,8 +6,9 @@
 
 | 文件 | 說明 |
 |---|---|
-| [`FORMAT_NOTES.md`](FORMAT_NOTES.md) | PAC、SRP、VAR 格式結構、opcode、TXT 標頭與回封規則 |
-| [`TEST_PLAN.md`](TEST_PLAN.md) | 目前 CI 自動測試項目、手動實機測試清單及已知驗證範圍 |
+| [`FORMAT_NOTES.md`](FORMAT_NOTES.md) | PAC、SRP、VAR 格式結構、opcode、Festival SRP 變體、TXT 標頭與回封規則 |
+| [`TEST_PLAN.md`](TEST_PLAN.md) | 目前 CI 自動測試項目、Festival SRP 實際樣本測試、手動實機測試清單及驗證範圍 |
+| [`SRP_OPCODE_GUIDE.md`](SRP_OPCODE_GUIDE.md) | Type／Flags 完整 opcode 分類、已確認用途與後續分析利用方式 |
 | [`REFERENCE_REVIEW.md`](REFERENCE_REVIEW.md) | 主要參考專案的程式碼檢視與獨立實作決策 |
 | [`REFERENCE_REVIEW_SRP_UPDATE_1.0.4.md`](REFERENCE_REVIEW_SRP_UPDATE_1.0.4.md) | SRP opcode、PAC nibble swap 及來源比對補充 |
 | [`ENCODING_AND_SRP_FIXES_1.0.3.md`](ENCODING_AND_SRP_FIXES_1.0.3.md) | 1.0.3 編碼策略與後續修正背景；現行規則以 `FORMAT_NOTES.md` 為準 |

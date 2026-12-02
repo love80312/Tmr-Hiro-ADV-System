@@ -35,6 +35,19 @@ SRP 由 UInt32 count 欄位開始，後續每筆指令格式如下：
 
 Length 計算 Type、Flags 與 Data 的總長度，不包含前方 Length 本身。
 
+### Festival SRP 變體
+
+目前程式另外辨識一種以 FES_START 開頭的 Festival SRP 變體。它不是所有 SRP 共用的起始／結尾規則，辨識條件如下：
+
+- 第一筆記錄 Length = 13、Type = 16、Flags = 0，Data 長度為 9 bytes。
+- 第一筆 Data 在 PAC 儲存態經 nibble swap 還原後為 ASCII「FES_START」；已解包的 SRP 則直接保存該字串。
+- 完整指令流至少有 4 筆，並包含訊息 opcode 0x00150050 及 Festival 控制 opcode 0x00140050。
+- 最後一筆為 Type = 16、Flags = 3、空 Data。
+
+這些條件是目前辨識此變體的結構簽章。0x00140050 目前只用於 Festival 結構確認，尚未將其完整語意解碼成可編輯欄位。不要把它與選項 opcode 0x00140010 混為一談。
+
+PAC 儲存層仍只對每筆指令的 Data 執行 nibble swap；count、length、Type、Flags 不變。標準 SRP 的既有辨識規則維持不變，也不會要求一般 SRP 一定要有上述 Festival footer。
+
 ### Opcode
 
 Type 與 Flags 必須合併成一個 32-bit opcode：
