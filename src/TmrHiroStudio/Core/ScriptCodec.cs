@@ -17,8 +17,9 @@ namespace TmrHiroStudio.Core
 
     /// <summary>
     /// Tmr-Hiro SRP 結構與 PAC 儲存層轉換。
-    /// 每筆指令依 UInt16 length 解析至 EOF；不把特定 footer 當成所有版本的必要條件。
+    /// 每筆指令依 UInt16 length 解析至 EOF；一般 SRP 不強制要求特定 footer。
     /// PAC 層 nibble swap 只作用在各筆 Data，且與文字編碼完全分離。
+    /// 同時辨識標準 SRP 起始指令，以及 Festival 類型以 FES_START 開頭的變體。
     /// </summary>
     internal static class ScriptCodec
     {
@@ -26,25 +27,125 @@ namespace TmrHiroStudio.Core
         private const int RecordHeaderSize = 6;
         private const int MaximumInstructionCount = 1000000;
 
+        private static readonly byte[] FestivalStartMarker =
+        {
+            0x46, 0x45, 0x53, 0x5f, 0x53, 0x54, 0x41, 0x52, 0x54 // FES_START
+        };
+
+        /// <summary>
+        /// 快速辨識 PAC 內的 SRP 起始標記。
+        /// 標準變體以 Type 80／Flags 20 開頭；Festival 變體以 Type 16／Flags 0
+        /// 及經 PAC nibble swap 儲存的 FES_START 開頭。
+        /// 此方法只檢查前綴；完整記錄結構仍須由 LooksLikePacSrp 驗證。
+        /// </summary>
         public static bool HasPacSrpSignature(byte[] data)
+        {
+            if (data == null || data.Length < 10)
+                return false;
+
+            return HasStandardPacSrpPrefix(data) || HasFestivalSrpPrefix(data);
+        }
+
+        /// <summary>完整驗證 Festival SRP 變體；同時接受 PAC 儲存態及已還原態。</summary>
+        public static bool HasFestivalSrpSignature(byte[] data)
+        {
+            if (!HasFestivalSrpPrefix(data))
+                return false;
+
+            try
+            {
+                List<SrpInstruction> instructions = ReadSrpInstructions(data);
+                return IsFestivalSrpStructure(instructions);
+            }
+            catch
+            {
+                return false;
+            }
+        }
+
+        /// <summary>
+        /// 完整驗證 PAC 中的 SRP。一般格式沿用原本標記；Festival 格式要求
+        /// FES_START 起始標記、有效記錄結構、訊息／Festival 控制指令及空白結尾指令。
+        /// </summary>
+        public static bool LooksLikePacSrp(byte[] data)
+        {
+            if (!HasPacSrpSignature(data))
+                return false;
+
+            try
+            {
+                List<SrpInstruction> instructions = ReadSrpInstructions(data);
+                if (HasStandardPacSrpPrefix(data))
+                    return true;
+
+                return IsFestivalSrpStructure(instructions);
+            }
+            catch
+            {
+                return false;
+            }
+        }
+
+        private static bool HasStandardPacSrpPrefix(byte[] data)
         {
             return data != null && data.Length >= 10 &&
                    BinaryUtil.ReadUInt16(data, 4) == 6 &&
                    BinaryUtil.ReadUInt32(data, 6) == 0x00140050;
         }
 
-        public static bool LooksLikePacSrp(byte[] data)
+        /// <summary>
+        /// Festival 原始 PAC 資料的第一筆記錄為 Length=13、Type=16、Flags=0，
+        /// Data 經 nibble swap 後為 ASCII FES_START。已解包的 SRP 則直接保存該字串。
+        /// </summary>
+        private static bool HasFestivalSrpPrefix(byte[] data)
         {
-            if (!HasPacSrpSignature(data)) return false;
-            try
-            {
-                ReadSrpInstructions(data);
-                return true;
-            }
-            catch
-            {
+            if (data == null || data.Length < HeaderSize + RecordHeaderSize + FestivalStartMarker.Length)
                 return false;
+
+            if (BinaryUtil.ReadUInt16(data, 4) != 4 + FestivalStartMarker.Length ||
+                BinaryUtil.ReadUInt16(data, 6) != 16 ||
+                BinaryUtil.ReadUInt16(data, 8) != 0)
+                return false;
+
+            bool plainMatch = true;
+            bool swappedMatch = true;
+            int markerOffset = HeaderSize + RecordHeaderSize;
+            for (int i = 0; i < FestivalStartMarker.Length; i++)
+            {
+                byte value = data[markerOffset + i];
+                if (value != FestivalStartMarker[i])
+                    plainMatch = false;
+                if (BinaryUtil.SwapNibbles(value) != FestivalStartMarker[i])
+                    swappedMatch = false;
+                if (!plainMatch && !swappedMatch)
+                    return false;
             }
+
+            return plainMatch || swappedMatch;
+        }
+
+        private static bool IsFestivalSrpStructure(List<SrpInstruction> instructions)
+        {
+            if (instructions == null || instructions.Count < 4)
+                return false;
+
+            SrpInstruction first = instructions[0];
+            if (first.Type != 16 || first.Flags != 0 || first.Data.Length != FestivalStartMarker.Length)
+                return false;
+
+            bool hasMessage = false;
+            bool hasFestivalControl = false;
+            foreach (SrpInstruction instruction in instructions)
+            {
+                if (instruction.Opcode == 0x00150050u)
+                    hasMessage = true;
+                if (instruction.Opcode == 0x00140050u)
+                    hasFestivalControl = true;
+            }
+
+            SrpInstruction last = instructions[instructions.Count - 1];
+            bool hasExpectedFooter = last.Type == 16 && last.Flags == 3 && last.Data.Length == 0;
+            return hasMessage && hasFestivalControl && hasExpectedFooter;
         }
 
         /// <summary>只轉換每筆 Data；count、length、Type、Flags 均保持不變。</summary>

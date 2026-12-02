@@ -27,6 +27,7 @@ namespace TmrHiroStudio.Tests
                 Run("HeaderCount 不準確時仍保留原值與完整資料", TestMismatchedHeaderCount);
                 Run("指令增刪後更新 HeaderCount", TestCountUpdatedWhenStructureChanges);
                 Run("PAC 層 nibble swap 只處理 Data 並可逆", TestPacLayerReversible);
+                Run("Festival SRP 樣本可辨識、解碼及 PAC 往返", TestFestivalSrpPacRoundTrip);
                 Run("SRP 截斷資料拒絕解析", TestTruncatedSrpRejected);
                 Run("GBK 無法解碼的 bytes 以 \\xHH 保留", TestInvalidGbkBytesEscaped);
                 Run("GBK／CP936 VAR 往返", TestGbkVarRoundTrip);
@@ -247,6 +248,119 @@ namespace TmrHiroStudio.Tests
             Assert(stored[10] == 0x21 && stored[11] == 0x43, "首筆識別指令的 Data 也必須依規則交換 nibble。");
             byte[] restored = ScriptCodec.TransformPacScriptLayer(stored);
             AssertBytesEqual(original, restored, "PAC 層 nibble swap 兩次後未還原。");
+        }
+
+        private static void TestFestivalSrpPacRoundTrip()
+        {
+            string samplePath = FindFestivalSamplePath();
+            byte[] pacStoredSrp = File.ReadAllBytes(samplePath);
+
+            Assert(ScriptCodec.HasPacSrpSignature(pacStoredSrp),
+                "Festival SRP 的 FES_START 起始標記未被快速辨識。");
+            Assert(ScriptCodec.HasFestivalSrpSignature(pacStoredSrp),
+                "Festival SRP 完整結構驗證失敗。");
+
+            var storedInstructions = ScriptCodec.ReadSrpInstructions(pacStoredSrp);
+            Assert(storedInstructions.Count == 533, "Festival SRP 實際指令數不是 533。");
+            Assert(BinaryUtil.ReadUInt32(pacStoredSrp, 0) == 533, "Festival SRP HeaderCount 不是 533。");
+            Assert(storedInstructions[0].Type == 16 && storedInstructions[0].Flags == 0 &&
+                   storedInstructions[0].Data.Length == 9, "Festival SRP 起始指令結構不正確。");
+
+            byte[] decodedSrp = ScriptCodec.TransformPacScriptLayer(pacStoredSrp);
+            var decodedInstructions = ScriptCodec.ReadSrpInstructions(decodedSrp);
+            Assert(Encoding.ASCII.GetString(decodedInstructions[0].Data) == "FES_START",
+                "Festival SRP 第一筆 Data 沒有還原成 FES_START。");
+            Assert(ScriptCodec.HasFestivalSrpSignature(decodedSrp),
+                "已解包態 Festival SRP 未通過完整格式辨識。");
+            SrpInstruction footer = decodedInstructions[decodedInstructions.Count - 1];
+            Assert(footer.Type == 16 && footer.Flags == 3 && footer.Data.Length == 0,
+                "Festival SRP 結尾指令不符合預期。");
+            byte[] invalidFooter = (byte[])decodedSrp.Clone();
+            invalidFooter[footer.RecordOffset + 4] = 2; // Type 16／Flags 2 不可冒充 Festival footer。
+            Assert(!ScriptCodec.LooksLikePacSrp(invalidFooter),
+                "Festival SRP 缺少預期 footer 時不應被辨識為此變體。");
+
+            string text = ScriptTextCodec.DecompileSrp(decodedSrp, "GBK");
+            Assert(text.Contains("Encoding: GBK"), "Festival SRP 未依指定 GBK 編碼匯出。");
+            Assert(text.Contains("行动选择"), "Festival SRP 的 GBK 訊息沒有正確解碼。");
+            byte[] rebuiltSrp = ScriptTextCodec.CompileSrp(text);
+            AssertBytesEqual(decodedSrp, rebuiltSrp, "Festival SRP TXT 回編未能逐位元組還原已解包 SRP。");
+
+            string tempRoot = Path.Combine(Path.GetTempPath(),
+                "TmrHiroStudio-Festival-" + Guid.NewGuid().ToString("N"));
+            Directory.CreateDirectory(tempRoot);
+            try
+            {
+                string sourcePac = Path.Combine(tempRoot, "source.pac");
+                string extractedDirectory = Path.Combine(tempRoot, "extracted");
+                string repackedPac = Path.Combine(tempRoot, "repacked.pac");
+                byte[] sourcePacBytes = BuildSingleEntryPacV1("90_06_Festival", pacStoredSrp);
+                File.WriteAllBytes(sourcePac, sourcePacBytes);
+
+                // End-to-end：PAC 解包應命名為 .srp，並只在解包階段還原 nibble。
+                PacCodec.Extract(sourcePac, extractedDirectory);
+                string extractedSrp = Path.Combine(extractedDirectory, "90_06_Festival.srp");
+                Assert(File.Exists(extractedSrp), "PAC 解包未將 Festival 資源辨識為 .srp。");
+                Assert(!File.Exists(Path.Combine(extractedDirectory, "90_06_Festival.bin")),
+                    "Festival SRP 不應以 .bin 輸出。");
+                AssertBytesEqual(decodedSrp, File.ReadAllBytes(extractedSrp),
+                    "PAC 解包後的 Festival SRP 位元組不正確。");
+
+                // 將回編結果放回解包資料夾，再由 manifest 驅動 PAC 回封。
+                File.WriteAllBytes(extractedSrp, rebuiltSrp);
+                PacCodec.Pack(extractedDirectory, repackedPac, 0);
+                AssertBytesEqual(sourcePacBytes, File.ReadAllBytes(repackedPac),
+                    "Festival SRP 經 PAC 解包、TXT 回編及 PAC 回封後未能逐位元組還原。");
+            }
+            finally
+            {
+                try { if (Directory.Exists(tempRoot)) Directory.Delete(tempRoot, true); }
+                catch { }
+            }
+
+            // 直接對 PAC 儲存態再轉換一次，必須回到完全相同的原始資料。
+            AssertBytesEqual(pacStoredSrp, ScriptCodec.TransformPacScriptLayer(decodedSrp),
+                "Festival SRP 的 PAC nibble swap 往返不一致。");
+        }
+
+        private static string FindFestivalSamplePath()
+        {
+            string[] startPaths = { AppDomain.CurrentDomain.BaseDirectory, Environment.CurrentDirectory };
+            foreach (string startPath in startPaths)
+            {
+                DirectoryInfo? directory = new DirectoryInfo(startPath);
+                while (directory != null)
+                {
+                    string candidate = Path.Combine(directory.FullName, "test", "90_06_Festival.bin");
+                    if (File.Exists(candidate))
+                        return candidate;
+                    directory = directory.Parent;
+                }
+            }
+
+            throw new FileNotFoundException(
+                "找不到真實回歸樣本 test/90_06_Festival.bin；請保留 Repository 內的 test 樣本資料夾。");
+        }
+
+        private static byte[] BuildSingleEntryPacV1(string resourceName, byte[] resourceData)
+        {
+            byte[] encodedName = BinaryUtil.ShiftJisStrict.GetBytes(resourceName);
+            int nameLength = checked(encodedName.Length + 1);
+            uint dataOffset = checked((uint)(7 + nameLength + 8));
+
+            using (MemoryStream stream = new MemoryStream())
+            using (BinaryWriter writer = new BinaryWriter(stream))
+            {
+                writer.Write((short)1);
+                writer.Write((byte)nameLength);
+                writer.Write(dataOffset);
+                writer.Write(encodedName);
+                writer.Write((byte)0);
+                writer.Write((uint)0); // Version 1 resource offset, relative to dataOffset.
+                writer.Write(checked((uint)resourceData.Length));
+                writer.Write(resourceData);
+                return stream.ToArray();
+            }
         }
 
         private static void TestTruncatedSrpRejected()
