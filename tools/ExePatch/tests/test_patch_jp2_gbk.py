@@ -39,12 +39,26 @@ class PatchTests(unittest.TestCase):
     def setUp(self) -> None:
         self.original = make_test_exe()
 
-    def test_modifies_only_the_four_declared_ranges(self) -> None:
+    def test_modifies_only_declared_ranges(self) -> None:
         result = patcher.patch_bytes(self.original, require_exact_source=False)
         expected = bytearray(self.original)
         for offset, _old, new, _description in patcher.PATCHES:
             expected[offset:offset + len(new)] = new
         self.assertEqual(result, bytes(expected))
+
+    def test_five_dynamic_text_markers_are_transcoded_to_gbk(self) -> None:
+        expected = (
+            (0xD18B0, bytes.fromhex("81 90 83 C3"), bytes.fromhex("A1 E7 A6 C5")),
+            (0xD18B8, bytes.fromhex("81 90 83 C2"), bytes.fromhex("A1 E7 A6 C4")),
+            (0xD18C0, bytes.fromhex("81 90 83 C1"), bytes.fromhex("A1 E7 A6 C3")),
+            (0xD18C8, bytes.fromhex("81 90 83 C0"), bytes.fromhex("A1 E7 A6 C2")),
+            (0xD18D0, bytes.fromhex("81 90 83 BF"), bytes.fromhex("A1 E7 A6 C1")),
+        )
+        actual = tuple(
+            (offset, old, new)
+            for offset, old, new, _description in patcher.NAME_TOKEN_PATCHES
+        )
+        self.assertEqual(actual, expected)
 
     def test_keeps_original_resolver_call(self) -> None:
         result = patcher.patch_bytes(self.original, require_exact_source=False)

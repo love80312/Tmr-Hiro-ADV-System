@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Patch the verified JP2.exe build for the first-round GBK conversion."""
+"""Patch the verified JP2.exe build for the GBK conversion."""
 from __future__ import annotations
 
 import argparse
@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 from typing import Iterable
 
-TOOL_VERSION = "1.0.0"
+TOOL_VERSION = "1.1.0"
 
 EXPECTED_SIZE = 1_003_520
 EXPECTED_GIT_BLOB_SHA1 = "85971f6c3ef93a86b1550830056ded02e38d3736"
@@ -29,12 +29,24 @@ RESOLVER_CALL_OFFSET = 0xADCDE
 EXPECTED_RESOLVER_CALL = bytes.fromhex("E8 95 01 00 00")
 BROKEN_HARDCODED_CP936 = bytes.fromhex("B8 A8 03 00 00")
 
+# 這五個動態文字標記在原始 JP2.exe 中以 CP932 bytes 儲存。
+# EXE 的文字替換函式會直接比對 bytes，不會先轉成 Unicode；
+# 因此 GBK 劇本中的同一標記必須使用對應的 GBK bytes。
 # (file offset, original bytes, replacement bytes, description)
+NAME_TOKEN_PATCHES = (
+    (0xD18B0, bytes.fromhex("81 90 83 C3"), bytes.fromhex("A1 E7 A6 C5"), "動態文字標記：＄ε（CP932 → GBK）"),
+    (0xD18B8, bytes.fromhex("81 90 83 C2"), bytes.fromhex("A1 E7 A6 C4"), "動態文字標記：＄δ（CP932 → GBK）"),
+    (0xD18C0, bytes.fromhex("81 90 83 C1"), bytes.fromhex("A1 E7 A6 C3"), "動態文字標記：＄γ（CP932 → GBK）"),
+    (0xD18C8, bytes.fromhex("81 90 83 C0"), bytes.fromhex("A1 E7 A6 C2"), "自訂人名標記：＄β（CP932 → GBK）"),
+    (0xD18D0, bytes.fromhex("81 90 83 BF"), bytes.fromhex("A1 E7 A6 C1"), "動態文字標記：＄α（CP932 → GBK）"),
+)
+
 PATCHES = (
     (0x0DE23, bytes.fromhex("80"), bytes.fromhex("86"), "GDI 字型字元集：日文 → GB2312"),
     (0xD17D0, bytes.fromhex("81 40"), bytes.fromhex("A1 A1"), "全形空白對應"),
     (0xD1824, bytes.fromhex("81 75"), bytes.fromhex("A1 B8"), "左引號對應"),
     (0xD182C, bytes.fromhex("81 76"), bytes.fromhex("A1 B9"), "右引號對應"),
+    *NAME_TOKEN_PATCHES,
 )
 
 
@@ -129,7 +141,7 @@ def _validate_pe(data: bytes) -> None:
 def _check_patch_sites(data: bytes) -> None:
     current = [
         data[offset:offset + len(old)]
-        for offset, old, new, _ in PATCHES
+        for offset, old, new, _description in PATCHES
     ]
 
     originals = [old for _, old, _, _ in PATCHES]
@@ -290,7 +302,7 @@ def patch_file(
 
 def _build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        description="將指定版本的日版 JP2.exe 套用第一階段 GBK 位元組修改。"
+        description="將指定版本的日版 JP2.exe 套用 GBK 位元組及動態文字標記修正。"
     )
 
     parser.add_argument(
@@ -322,6 +334,7 @@ def main(argv: Iterable[str] | None = None) -> int:
         return 1
 
     print(f"[OK] 已輸出：{output}")
+    print("[INFO] 已轉換五個動態文字標記（＄α～＄ε），包含自訂人名標記＄β。")
     print("[INFO] 原始 JP2.exe 未修改；字碼頁解析函式呼叫保持不變。")
 
     return 0
