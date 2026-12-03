@@ -37,6 +37,7 @@ namespace TmrHiroStudio.Tests
                 Run("舊版 SRP TXT v3 相容", TestLegacySrpV3);
                 Run("舊版 SRP TXT v3 的 Type 2／3 保持二進位規則", TestLegacySrpV3KeepsNonTextRaw);
                 Run("舊版 VAR TXT v2 相容", TestLegacyVarV2);
+                Srp00BinVariantTests.RunAll(Run);
 
                 Console.WriteLine();
                 Console.WriteLine("全部測試通過：" + _passed);
