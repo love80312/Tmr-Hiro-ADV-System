@@ -1,4 +1,4 @@
-name: ExeTextLab - 手動測試
+name: Tmr-Hiro GBK Patcher - 手動測試
 
 on:
   workflow_dispatch:
@@ -11,8 +11,8 @@ env:
   PYTHONIOENCODING: "utf-8"
 
 jobs:
-  manual-test:
-    name: PE 分析器與修補核心測試
+  validate:
+    name: 引擎辨識、GBK 修補與六樣本回歸
     runs-on: windows-latest
     timeout-minutes: 10
 
@@ -34,10 +34,16 @@ jobs:
         shell: pwsh
         run: |
           $required = @(
-            "tools/ExeTextLab/exe_text_lab.py",
-            "tools/ExeTextLab/ExeTextLab.pyw",
-            "tools/ExeTextLab/tests/test_exe_text_lab.py",
-            "test/JP2.exe"
+            "tools/TmrHiroGBK/tmr_hiro_gbk_patcher.py",
+            "tools/TmrHiroGBK/TmrHiroGBK.pyw",
+            "tools/TmrHiroGBK/validate_repository_samples.py",
+            "tools/TmrHiroGBK/tests/test_tmr_hiro_gbk.py",
+            "test/jp.exe",
+            "test/JP2.exe",
+            "test/JP098.exe",
+            "test/JP77.exe",
+            "test/CN.exe",
+            "test/gbk改壞無自訂人名.exe"
           )
           foreach ($file in $required) {
             if (-not (Test-Path $file -PathType Leaf)) {
@@ -49,44 +55,28 @@ jobs:
         shell: pwsh
         run: >-
           python -m py_compile
-          tools/ExeTextLab/exe_text_lab.py
-          tools/ExeTextLab/ExeTextLab.pyw
-          tools/ExeTextLab/tests/test_exe_text_lab.py
+          tools/TmrHiroGBK/tmr_hiro_gbk_patcher.py
+          tools/TmrHiroGBK/TmrHiroGBK.pyw
+          tools/TmrHiroGBK/validate_repository_samples.py
+          tools/TmrHiroGBK/tests/test_tmr_hiro_gbk.py
 
-      - name: 執行單元測試
+      - name: 執行合成 PE 單元測試
         shell: pwsh
         run: >-
           python -m unittest discover
-          -s tools/ExeTextLab/tests
+          -s tools/TmrHiroGBK/tests
           -p "test_*.py"
           -v
 
-      - name: 分析 Repository 測試 EXE
+      - name: 驗證 Repository 六個 EXE 樣本並產生 GBK 版
         shell: pwsh
-        run: |
-          New-Item -ItemType Directory -Force "artifacts" | Out-Null
-          python tools/ExeTextLab/exe_text_lab.py analyze test/JP2.exe --out artifacts/JP2_ExeTextLab_Report.json
+        run: python tools/TmrHiroGBK/validate_repository_samples.py
 
-      - name: 驗證分析報告結構
-        shell: pwsh
-        run: |
-          @'
-          import json
-          from pathlib import Path
-          p = Path("artifacts/JP2_ExeTextLab_Report.json")
-          report = json.loads(p.read_text(encoding="utf-8"))
-          assert report["pe"]["format"] in ("PE32", "PE32+")
-          assert report["resource_count"] > 0
-          assert len(report["dialogs"]) > 0
-          assert report["candidate_count"] > 0
-          print("PASS: PE header, resources, Dialog resources, and text candidates verified")
-          '@ | python -
-
-      - name: 上傳分析報告
+      - name: 上傳四款 GBK 版 EXE 與驗證報告
         uses: actions/upload-artifact@v7
         with:
-          name: ExeTextLab-JP2-analysis
-          path: artifacts/JP2_ExeTextLab_Report.json
+          name: TmrHiro-GBK-Patcher-0.1.0
+          path: artifacts/TmrHiro-GBK-Patcher/*
           if-no-files-found: error
           retention-days: 14
 
@@ -94,9 +84,11 @@ jobs:
         if: success()
         shell: pwsh
         run: |
-          "## ExeTextLab 手動測試：PASS" >> $env:GITHUB_STEP_SUMMARY
-          "- Python：$(python --version)" >> $env:GITHUB_STEP_SUMMARY
-          "- 單元測試：20 項全部通過" >> $env:GITHUB_STEP_SUMMARY
-          "- PE 分析：test/JP2.exe" >> $env:GITHUB_STEP_SUMMARY
-          "- 資源／Dialog／字串候選分析：通過" >> $env:GITHUB_STEP_SUMMARY
-          "- Artifact：ExeTextLab-JP2-analysis" >> $env:GITHUB_STEP_SUMMARY
+          "## Tmr-Hiro GBK Patcher 0.1.0：PASS" >> $env:GITHUB_STEP_SUMMARY
+          "- PE32 x86 引擎辨識：通過" >> $env:GITHUB_STEP_SUMMARY
+          "- 合成 PE 單元測試：9 項" >> $env:GITHUB_STEP_SUMMARY
+          "- 日文原版 EXE：jp、JP2、JP098、JP77，全部完成 GBK 修補" >> $env:GITHUB_STEP_SUMMARY
+          "- JP 修補結果與 CN.exe：逐位元組完全一致" >> $env:GITHUB_STEP_SUMMARY
+          "- CN.exe：辨識為已修補，不重複修改" >> $env:GITHUB_STEP_SUMMARY
+          "- 固定 936 的錯誤樣本：拒絕修改" >> $env:GITHUB_STEP_SUMMARY
+          "- Artifact：TmrHiro-GBK-Patcher-0.1.0" >> $env:GITHUB_STEP_SUMMARY
