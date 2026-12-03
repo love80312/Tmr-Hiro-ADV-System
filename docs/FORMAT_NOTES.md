@@ -22,6 +22,18 @@ PAC 標頭共 7 bytes：
 
 SRP 的 PAC 儲存層 nibble swap 只作用在每筆指令 Data，不作用在 UInt32 count、UInt16 length、Type 或 Flags。解包與回封各執行一次相同的可逆 nibble swap。PAC 解包後的 `.srp` 已是完成這一層還原的資料，SRP → TXT 不應再執行第二次交換。
 
+### 獨立 PAC 儲存態 BIN → TXT
+
+除 PAC 封包內自動辨識與解包外，GUI 另有一條受控的直接 BIN 匯出路徑：
+
+- 單檔 `.bin` 只允許用於「SRP → TXT」或「SRP + VAR → TXT」；「VAR → TXT」不接受 BIN。
+- 資料夾模式遞迴掃描候選檔案，只納入通過 `ScriptCodec.LooksLikePacSrp` 完整 SRP 結構辨識的 `.bin`。無效或截斷候選會被排除；單檔模式則直接拒絕。
+- 匯出時會再次讀取並驗證 BIN，通過後呼叫 PAC 儲存層轉換，只對每筆指令 Data 還原 nibble swap。
+- 輸出檔名為來源檔名加 `.srp.txt`；TXT 使用 UTF-8 無 BOM，SRP Data 依使用者選定的編碼解碼，並將編碼資訊寫入 TXT 標頭。
+- 目前輸入契約是 **PAC 儲存態 SRP 候選**。已經由 PAC 解包流程輸出的 `.srp` 已完成 nibble 還原，應沿用一般 SRP 匯出，不要改名成 `.bin` 後再輸入。
+
+**狀態辨識限制：** 目前獨立 BIN 包裝器以完整 SRP 簽章判斷是否接受候選，接著一律執行一次 PAC Data nibble swap；它不是「自動判斷已儲存態或已解包態」的狀態偵測器。尤其受控 `00_00.bin` 結構辨識本身可能同時辨認儲存態與已解包態結構，因此不可將已解包 bytes 改副檔名成 `.bin` 後送入此流程。需要支援已解包態 BIN 時，必須先有能可靠區分兩種狀態的獨立證據與樣本，再新增明確處理，不可猜測。
+
 ## SRP
 
 SRP 由 UInt32 count 欄位開始，後續每筆指令格式如下：
@@ -66,7 +78,7 @@ Type 是 opcode 的低 16 位，Flags 是高 16 位。不可只依 Type 分組�
 | `(opcode & 0x0000FFFF) == 0` | 文字訊息（VNTextPatch 分類為 Message） | Data 依指定編碼解碼；Flags 的具體語意不由此條件判斷 |
 | `opcode == 0x00140010` | 選項 | 前 3 bytes 保留為控制欄位，其餘解碼為選項文字 |
 | `opcode == 0x00140050` | Festival SRP 變體的結構辨識條件之一 | 用來確認 Festival 結構；目前仍以未知／控制資料方式保留 |
-| 其他 opcode | 尚未確認或其他控制指令 | Data 以 `\\xHH` 表示，回編時還原原始 bytes |
+| 其他 opcode | 尚未確認或其他控制指令 | Data 以 `\xHH` 表示，回編時還原原始 bytes |
 
 注意：0x00140010（選項）與 0x00140050（Festival 結構辨識條件）不是同一種指令。兩者 Flags 都是 0x0014，但 Type 分別是 0x0010 與 0x0050，不能只靠單一欄位判斷功能。
 
@@ -124,7 +136,7 @@ Data:
 
 ### 選項指令的控制前綴
 
-0x00140010 的 Data 前 3 bytes 是控制欄位，不是選項文字。TXT 會將它們以 `\\xHH` 形式保留，後續 Data 才作為文字處理。翻譯時不應修改這 3 bytes；對後續文字中可能存在的標籤、跳轉目標或分隔符，也應先確認語法再修改。
+0x00140010 的 Data 前 3 bytes 是控制欄位，不是選項文字。TXT 會將它們以 `\xHH` 形式保留，後續 Data 才作為文字處理。翻譯時不應修改這 3 bytes；對後續文字中可能存在的標籤、跳轉目標或分隔符，也應先確認語法再修改。
 
 ### 記錄數與結尾
 
@@ -152,14 +164,14 @@ Data: 在迷迷糊糊中……
 - `ParsedCount`：實際依指令長度解析出的筆數。
 - TXT 檔案本身以 UTF-8 輸出；`Encoding` 指 SRP Data 編碼。
 - 不再有新格式 `Transform` 欄位。PAC 解包已處理儲存層 nibble swap。
-- 不能可靠解碼或不能同 bytes 往返的字元以 `\\xHH` 保留。
-- 選項前三個控制 bytes 以 `\\xHH` 保留。
-- 未知指令 Data 僅接受連續 `\\xHH` 表示，避免誤將二進位內容當成可編輯文字。
+- 不能可靠解碼或不能同 bytes 往返的字元以 `\xHH` 保留。
+- 選項前三個控制 bytes 以 `\xHH` 保留。
+- 未知指令 Data 僅接受連續 `\xHH` 表示，避免誤將二進位內容當成可編輯文字。
 
 ### 舊 SRP TXT 相容
 
 - `TMRHIRO-SRP-TEXT/1`、`/2`、`/3` 仍可匯入。
-- 舊 v2／v3 的 `Transform: NONE` 或 `NIBBLE_SWAP` 會依舊格式反向處理；其舊文字分類維持 Type 0／1，Type 2／3 仍要求 `\\xHH` 二進位表示。
+- 舊 v2／v3 的 `Transform: NONE` 或 `NIBBLE_SWAP` 會依舊格式反向處理；其舊文字分類維持 Type 0／1，Type 2／3 仍要求 `\xHH` 二進位表示。
 - 舊 v1 與沒有工具標頭的 croCKer TXT 保留各自舊版 Type 0／1／2／3 相容路徑；無標頭 croCKer TXT 仍採 CP932／nibble-swap 相容處理。
 - 新匯出一律使用 v4，不再輸出第二層 Transform 選項。
 
@@ -180,3 +192,5 @@ Data: 在迷迷糊糊中……
 - 不因 `Flags` 的樣本分布，就將旁白／主角／其他角色分類視為已確認的通用規則。
 - 不將 `Type 48／Flags 1` 的空 Data 指令直接定義為對話開始或結束標記。
 - 不將 `C...` 等尾端字串直接認定為語音檔名；確認前完整保留。
+- 不將所有 `.bin` 一律當作 SRP；直接 BIN → TXT 必須通過受控結構辨識，並遵守 PAC 儲存態輸入限制。
+- 不把已解包 `.srp` 改名成 `.bin` 後再執行直接 BIN 的 nibble swap。

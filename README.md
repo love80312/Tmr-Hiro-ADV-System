@@ -33,6 +33,17 @@ TmrHiroStudio 是供 **Tmr-Hiro ADV System** 遊戲資源使用的 Windows x64 �
 - SRP／VAR Data 可選 CP932（Shift-JIS）、GBK／CP936、UTF-8 或 RAW。編碼資訊寫在 TXT 標頭，回封時依標頭處理。
 - AUTO 僅供參考。CP932 與 GBK 有共用字元碼位，不能保證自動判斷正確；重要檔案請明確選擇編碼。
 - 支援批次匯出 SRP + VAR，以及先完整解析再提交的 TXT → SRP + VAR 批次回封。
+- **新增受控的獨立 `.bin` → TXT 匯出**：只接受通過既有 SRP 完整結構簽章驗證的 BIN 候選，不會把所有 `.bin` 都當成 SRP。
+
+### 受控 BIN 直接匯出
+
+1. 在「SRP → TXT」或「SRP + VAR → TXT」功能中，輸入單一 `.bin` 或包含資源的資料夾。
+2. 單檔會先執行完整 SRP 結構驗證；資料夾模式會遞迴掃描，只收錄通過驗證的 `.bin`。一般 `.srp`、`.var` 仍依原有規則處理。
+3. 通過驗證的 BIN 會被視為 **PAC 儲存態 SRP 候選**，匯出時還原一次 PAC Data nibble swap，再依選定的 CP932、GBK／CP936、UTF-8 或 RAW 規則轉成 TXT。
+4. 輸出檔名為原檔名加 `.srp.txt`，TXT 容器使用 UTF-8（無 BOM）；SRP Data 的文字編碼記錄在 TXT 標頭。
+5. 「VAR → TXT」不接受 `.bin`。未通過完整驗證的 BIN 會被拒絕或在資料夾掃描時排除。
+
+**重要限制：** 直接 BIN 路徑預期輸入為尚未還原 PAC nibble 的儲存態資料。已由 PAC 解包器輸出的 `.srp` 已完成該層還原，應直接使用一般 `.srp → TXT` 流程；不要把已解包 SRP 改名成 `.bin` 再送入直接 BIN 路徑，否則可能重複轉換 Data。此功能不是通用 BIN 解碼器，也不代表所有 Tmr-Hiro 遊戲版本的 BIN 都受支援。
 
 ## 修圖流程：PAC → GRD → PNG → GRD → PAC
 
@@ -100,11 +111,14 @@ TmrHiroStudio 是供 **Tmr-Hiro ADV System** 遊戲資源使用的 Windows x64 �
 - 調整主視窗最小尺寸，讓較小解析度的螢幕也能操作。
 - PAC、GRD 與 SRP／VAR 頁面加入捲動區，避免視窗高度或寬度不足時控制項無法操作。
 - 執行記錄區調整為較精簡的預設高度，並加入可拖曳分隔線以調整記錄區大小。
+- 新增受控獨立 BIN → TXT 匯出路徑，並加入日文、簡中及 Festival 樣本的回歸測試。
 - 更新版本顯示與專案版本資訊。
 
 ## 相容性與風險提示
 
 本工具會處理二進位封包及遊戲腳本。即使檔案可成功解包或回封，也不代表所有內容都能被每個遊戲版本正確讀取。建議以複製檔案進行測試，確認遊戲可正常啟動、切換場景、顯示文字與圖像後，再替換正式資源。任何格式不明或未經實測的資源，都應保留原始備份。
+
+直接 BIN 匯出會依目前辨識結果將輸入視為 PAC 儲存態資料並還原一次 Data nibble swap；已解包態 `.srp` 不應改名成 `.bin` 再匯出。未知 `.bin` 仍應保留原始檔案，不要為了讓工具接受而手動修改前綴或結構。
 
 ## 參考資料與專案文件
 
@@ -113,5 +127,7 @@ TmrHiroStudio 是供 **Tmr-Hiro ADV System** 遊戲資源使用的 Windows x64 �
 - [SRP opcode 參考資料補充](docs/REFERENCE_REVIEW_SRP_UPDATE_1.0.4.md)
 - [SRP opcode 與 Type／Flags 用途指南](docs/SRP_OPCODE_GUIDE.md)
 - [PAC／GRD／SRP／VAR 格式實作筆記](docs/FORMAT_NOTES.md)
+- [00_00 與受控 BIN → TXT 辨識規則](docs/SRP_BIN_VARIANT_00_00.md)
+- [跨版本 `_system.var.txt` 座標觀察](docs/SYSTEM_VAR_COORDINATE_VARIANTS.md)
 - [自動與手動回歸測試計畫](docs/TEST_PLAN.md)
 - [文件索引與歷史紀錄](docs/README.md)
