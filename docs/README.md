@@ -13,6 +13,7 @@
 | [`REFERENCE_REVIEW.md`](REFERENCE_REVIEW.md) | 主要參考專案的程式碼檢視與獨立實作決策 |
 | [`REFERENCE_REVIEW_SRP_UPDATE_1.0.4.md`](REFERENCE_REVIEW_SRP_UPDATE_1.0.4.md) | SRP opcode、PAC nibble swap 及來源比對補充 |
 | [`ENCODING_AND_SRP_FIXES_1.0.3.md`](ENCODING_AND_SRP_FIXES_1.0.3.md) | 1.0.3 編碼策略與後續修正背景；現行規則以 `FORMAT_NOTES.md` 為準 |
+| [`SRP_BIN_VARIANT_00_00.md`](SRP_BIN_VARIANT_00_00.md) | 00_00.bin 受控 SRP-like 變體辨識、nibble swap 與無損回歸驗收 |
 
 第三方參考來源、參考範圍及授權狀態集中記錄於 Repository 根目錄的 [`THIRD_PARTY_NOTICES.md`](../THIRD_PARTY_NOTICES.md)。
 
