@@ -185,7 +185,9 @@ class PatcherTests(unittest.TestCase):
             original = build_sample_pe()
             source.write_bytes(original)
             result_path, report = patch_file(source, output)
-            self.assertEqual(result_path, output)
+            # Windows may resolve the same temporary folder through an 8.3 short path.
+            # Compare file identity instead of the textual spelling of the paths.
+            self.assertTrue(result_path.samefile(output))
             self.assertEqual(source.read_bytes(), original)
             patched = output.read_bytes()
             self.assertEqual(len(patched), len(original))
