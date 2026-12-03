@@ -31,8 +31,9 @@ class JP2PatchApp:
         description = (
             "• 僅支援 Repository 指定 SHA-1 的原始 JP2.exe\n"
             "• 套用 GBK 字元對應及五個動態文字標記（含自訂人名）\n"
-            "• 將 15 個顯示／畫面設定 Dialog 翻譯為台灣正體中文\n"
-            "• 設定視窗文字保留 UTF-16 LE，不轉成 GBK\n"
+            "• 將 27 段顯示設定流程文字轉成 GBK（CP936）\n"
+            "• 15 個顯示／畫面設定 Dialog 翻譯為台灣正體中文（UTF-16 LE）\n"
+            "• 所有流程字串保留原始位元組區長度，不移動其他資料\n"
             "• 保留 Dialog ID、控制項 ID、位置、大小及原始字碼頁函式\n"
             "• 另存新檔，不會覆蓋或修改來源 EXE"
         )
@@ -54,7 +55,7 @@ class JP2PatchApp:
         )
         if selected:
             self.source_var.set(selected)
-            self.status_var.set("已選擇來源檔。執行前會再次檢查版本、原始位元組及 Dialog 資源。")
+            self.status_var.set("已選擇來源檔。執行前會再次檢查版本、原始位元組、顯示設定流程字串及 Dialog 資源。")
 
     def run_patch(self) -> None:
         source_text = self.source_var.get().strip()
@@ -88,7 +89,7 @@ class JP2PatchApp:
         self.status_var.set(f"修改完成：{output}")
         messagebox.showinfo(
             "修改完成",
-            f"已建立 GBK／正體中文修改版：\n{output}\n\n原始 JP2.exe 保持不變。",
+            f"已建立 GBK／正體中文修改版：\n{output}\n\n已處理 27 段 GBK 顯示設定文字及 UTF-16 LE Dialog 資源。\n原始 JP2.exe 保持不變。",
         )
 
 

@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 from typing import Iterable
 
-TOOL_VERSION = "1.2.0"
+TOOL_VERSION = "1.4.0"
 
 EXPECTED_SIZE = 1_003_520
 EXPECTED_GIT_BLOB_SHA1 = "85971f6c3ef93a86b1550830056ded02e38d3736"
@@ -50,6 +50,194 @@ DIALOG_IDS_TO_TRANSLATE = (116, 118, 119, 120, 121, 122, 124, 125, 126, 127, 128
 DIALOG_LANGUAGE_ID = 1041  # Japanese resource language; template strings themselves are UTF-16 LE.
 
 # 以完整原文比對，避免誤改遊戲劇本或其他資源。
+# 啟動設定精靈有三段動態提示不在 Dialog 資源中，而是放在 .data 的 CP932 C 字串。
+# 它們由 CreateDialogParamA 建立的 ANSI 對話框流程在執行時取用，
+# 因此必須改成 CP936/GBK 位元組；只翻譯 UTF-16 LE Dialog 資源不會碰到這些字串。
+# 格式：(file offset, 原始日文, 台灣正體中文, 說明)。
+DYNAMIC_PROMPT_TEXTS = (
+    (
+        0xD3F70,
+        "画面上にキャラクターと背景が正常に表示されていますか？　表示されていたら『はい』ボタンを、表示されていなければ『いいえ』ボタンをクリックしてください。",
+        "畫面上的角色與背景是否都能正常顯示？若能正常顯示，請按「是」；若無法正常顯示，請按「否」。",
+        "顯示設定：角色與背景顯示確認",
+    ),
+    (
+        0xD4018,
+        "ディスプレイ設定はこれで終了です。　この設定でよろしいですか？\n※『いいえ』の場合は再設定を行います。",
+        "顯示設定已完成。要使用目前的設定嗎？\n※選擇「否」將重新進行設定。",
+        "顯示設定：完成確認",
+    ),
+    (
+        0xD4088,
+        "画面を設定選択画面に戻ります。",
+        "返回畫面設定選擇頁面。",
+        "顯示設定：返回選擇頁面提示",
+    ),
+    (
+        0xD40B0,
+        "画面クオリティの設定を行います。\n画面のクオリティ設定時に、一時的にフル画面モードになり、画面がちらつくことがありますので、ご注意ください。",
+        "接下來將設定畫面品質。\n設定時畫面可能會暫時切換為全螢幕並閃爍，請留意。",
+        "顯示設定：畫面品質說明",
+    ),
+    (
+        0xD4160,
+        "次回起動設定を選択してください。",
+        "請選擇下次啟動時的設定。",
+        "顯示設定：下次啟動選項",
+    ),
+    (
+        0xD418C,
+        "次回起動時にも画面表示設定ダイアログを表示しますか？\n現在正常に表示されている場合は必要ありません。\n※コンフィグ画面で再表示する設定が可能です",
+        "下次啟動時也要顯示畫面設定視窗嗎？\n如果目前畫面顯示正常，就不需要再次設定。\n※也可以在設定畫面中重新開啟此視窗。",
+        "顯示設定：下次是否顯示設定視窗",
+    ),
+    (
+        0xD421C,
+        "フルスクリーン処理設定を選択してください。\u3000\u3000\u3000\u3000タイプ１：ディスプレイの解像度を変更ます。\u3000\u3000\u3000\u3000タイプ２：画像を画面サイズに拡大します。",
+        "請選擇全螢幕處理方式。\n類型 1：變更顯示器解析度。\n類型 2：將圖片放大至畫面尺寸。",
+        "顯示設定：全螢幕處理方式說明",
+    ),
+    (
+        0xD42BC,
+        "画面の左上にサムネイル画像が正常に表示されていますか？",
+        "畫面左上角的縮圖是否正常顯示？",
+        "顯示設定：縮圖顯示確認",
+    ),
+    (
+        0xD4308,
+        "サムネイル取得テスト。",
+        "縮圖取得測試。",
+        "顯示設定：縮圖測試標題",
+    ),
+    (
+        0xD4328,
+        "システム画面は正常に表示されていますか？",
+        "系統畫面是否正常顯示？",
+        "顯示設定：系統畫面顯示確認",
+    ),
+    (
+        0xD4354,
+        "システム画面表示テスト。",
+        "系統畫面顯示測試。",
+        "顯示設定：系統畫面測試標題",
+    ),
+    (
+        0xD4378,
+        "画面上に背景とロゴが正常に表示されていますか？",
+        "畫面上的背景與標誌是否正常顯示？",
+        "顯示設定：背景與標誌顯示確認",
+    ),
+    (
+        0xD43B0,
+        "解像度を選択後『解像度の切り替え』ボタンをクリックし、解像度を設定してください。解像度を設定したら、『次へ』ボタンをクリックしてください。",
+        "選擇解析度後，按下「套用解析度」按鈕即可設定。\n設定完成後，請按「下一步」。",
+        "顯示設定：解析度操作說明",
+    ),
+    (
+        0xD443C,
+        "これから、画像処理のテストを行います。\n画面上に、背景・ロゴ・テキストウィンドウ・テキストが表示されます。\nこれから行う設定できれいに表示されるものを選択してください。",
+        "接下來將進行圖片處理測試。\n畫面上會顯示背景、標誌、文字視窗及文字。\n請選擇能讓這些內容顯示最清晰的設定。",
+        "顯示設定：圖片處理測試說明",
+    ),
+    (
+        0xD44F4,
+        "ディスプレイ設定を行いますか？\n\n※『はい』を選択されますと、描画設定は初期化されますのでご注意ください。",
+        "要進行顯示設定嗎？\n\n※請注意：選擇「是」後，繪圖設定將會恢復預設值。",
+        "顯示設定：顯示設定確認提示",
+    ),
+    (
+        0xD4570,
+        "タイプ３（標準）",
+        "類型 3（標準）",
+        "顯示設定：類型 3 標準選項",
+    ),
+    (
+        0xD4584,
+        "タイプ１",
+        "類型 1",
+        "顯示設定：類型 1 選項",
+    ),
+    (
+        0xD4590,
+        "タイプ３",
+        "類型 3",
+        "顯示設定：類型 3 選項",
+    ),
+    (
+        0xD459C,
+        "タイプ２",
+        "類型 2",
+        "顯示設定：類型 2 選項",
+    ),
+    (
+        0xD45A8,
+        "タイプ１（標準）",
+        "類型 1（標準）",
+        "顯示設定：類型 1 標準選項",
+    ),
+    (
+        0xD45BC,
+        "タイプ９",
+        "類型 9",
+        "顯示設定：類型 9 選項",
+    ),
+    (
+        0xD45C8,
+        "タイプ８",
+        "類型 8",
+        "顯示設定：類型 8 選項",
+    ),
+    (
+        0xD45D4,
+        "タイプ７",
+        "類型 7",
+        "顯示設定：類型 7 選項",
+    ),
+    (
+        0xD45E0,
+        "タイプ６",
+        "類型 6",
+        "顯示設定：類型 6 選項",
+    ),
+    (
+        0xD45EC,
+        "タイプ５",
+        "類型 5",
+        "顯示設定：類型 5 選項",
+    ),
+    (
+        0xD45F8,
+        "タイプ４",
+        "類型 4",
+        "顯示設定：類型 4 選項",
+    ),
+    (
+        0xD4604,
+        "タイプ１０",
+        "類型 10",
+        "顯示設定：類型 10 選項",
+    ),
+)
+
+
+def _build_dynamic_prompt_patches() -> tuple[tuple[int, bytes, bytes, str], ...]:
+    patches = []
+    for offset, original_text, translated_text, description in DYNAMIC_PROMPT_TEXTS:
+        original = original_text.encode("cp932", errors="strict")
+        translated = translated_text.encode("gbk", errors="strict")
+        if len(translated) > len(original):
+            raise RuntimeError(
+                f"{description} 的 GBK 翻譯長度 {len(translated)} 超過原始字串容量 {len(original)}。"
+            )
+        # 原始區域長度固定；以 NUL 填滿縮短後的空間，維持 C 字串終止及後續位址不變。
+        replacement = translated + (b"\0" * (len(original) - len(translated)))
+        patches.append((offset, original, replacement, description))
+    return tuple(patches)
+
+
+DYNAMIC_PROMPT_PATCHES = _build_dynamic_prompt_patches()
+
+
 DIALOG_TRANSLATIONS = {
     "描画設定": "顯示設定",
     "ウィンドウ解像度設定": "視窗解析度設定",
@@ -192,6 +380,21 @@ def _check_byte_patch_sites(data: bytes) -> None:
             if found != old:
                 raise PatchError(
                     f"修改位置 0x{offset:X} 的原始位元組不符（{description}）。\n"
+                    f"讀到：{found.hex(' ').upper()}；預期：{old.hex(' ').upper()}。"
+                )
+
+
+def _check_dynamic_prompt_sites(data: bytes) -> None:
+    current = [data[offset:offset + len(old)] for offset, old, _new, _desc in DYNAMIC_PROMPT_PATCHES]
+    originals = [old for _offset, old, _new, _desc in DYNAMIC_PROMPT_PATCHES]
+    replacements = [new for _offset, _old, new, _desc in DYNAMIC_PROMPT_PATCHES]
+    if current == replacements:
+        raise PatchError("顯示設定流程文字看起來已經轉成 GBK，拒絕重複處理。")
+    if current != originals:
+        for (offset, old, _new, description), found in zip(DYNAMIC_PROMPT_PATCHES, current):
+            if found != old:
+                raise PatchError(
+                    f"動態提示字串位置 0x{offset:X} 的原始內容不符（{description}）。\n"
                     f"讀到：{found.hex(' ').upper()}；預期：{old.hex(' ').upper()}。"
                 )
 
@@ -493,6 +696,7 @@ def patch_bytes(data: bytes, *, require_exact_source: bool = True, patch_dialogs
         raise PatchError("JP2.exe 的字碼頁解析函式呼叫不符，為避免破壞自訂人名及其他編碼路徑，已停止修改。")
 
     _check_byte_patch_sites(data)
+    _check_dynamic_prompt_sites(data)
     if require_exact_source:
         actual_hash = git_blob_sha1(data)
         if actual_hash.lower() != EXPECTED_GIT_BLOB_SHA1:
@@ -504,6 +708,8 @@ def patch_bytes(data: bytes, *, require_exact_source: bool = True, patch_dialogs
 
     result = bytearray(data)
     for offset, _old, new, _description in BYTE_PATCHES:
+        result[offset:offset + len(new)] = new
+    for offset, _old, new, _description in DYNAMIC_PROMPT_PATCHES:
         result[offset:offset + len(new)] = new
 
     if result[RESOLVER_CALL_OFFSET:RESOLVER_CALL_OFFSET + 5] != EXPECTED_RESOLVER_CALL:
@@ -571,9 +777,10 @@ def main(argv: Iterable[str] | None = None) -> int:
         print(f"[ERROR] {exc}", file=sys.stderr)
         return 1
     print(f"[OK] 已輸出：{output}")
-    print("[INFO] GBK 位元組修正及五個動態文字標記已套用。")
-    print(f"[INFO] 已翻譯 {len(DIALOG_IDS_TO_TRANSLATE)} 個設定相關 Dialog 資源，保留 UTF-16 LE。")
-    print("[INFO] 原始字碼頁解析函式、Dialog 控制項 ID 與配置均保留。")
+    print("[INFO] GBK 位元組修正及五個動態人名標記已套用。")
+    print(f"[INFO] 已將 {len(DYNAMIC_PROMPT_PATCHES)} 段顯示設定流程文字轉成 GBK（CP936）。")
+    print(f"[INFO] 已翻譯 {len(DIALOG_IDS_TO_TRANSLATE)} 個 Dialog 資源，保留 UTF-16 LE。")
+    print("[INFO] 原始字碼頁解析函式、對話框控制項 ID 與配置均保留。")
     print("[INFO] 原始 JP2.exe 未修改。")
     return 0
 

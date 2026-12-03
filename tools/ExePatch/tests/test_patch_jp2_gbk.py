@@ -33,6 +33,8 @@ def make_test_exe() -> bytes:
     data[patcher.RESOLVER_CALL_OFFSET:patcher.RESOLVER_CALL_OFFSET + 5] = patcher.EXPECTED_RESOLVER_CALL
     for offset, old, _new, _description in patcher.PATCHES:
         data[offset:offset + len(old)] = old
+    for offset, old, _new, _description in patcher.DYNAMIC_PROMPT_PATCHES:
+        data[offset:offset + len(old)] = old
     return bytes(data)
 
 
@@ -146,6 +148,8 @@ class PatchTests(unittest.TestCase):
         expected = bytearray(self.original)
         for offset, _old, new, _description in patcher.PATCHES:
             expected[offset:offset + len(new)] = new
+        for offset, _old, new, _description in patcher.DYNAMIC_PROMPT_PATCHES:
+            expected[offset:offset + len(new)] = new
         self.assertEqual(result, bytes(expected))
 
     def test_five_dynamic_text_markers_are_transcoded_to_gbk(self) -> None:
@@ -158,6 +162,53 @@ class PatchTests(unittest.TestCase):
         )
         actual = tuple((offset, old, new) for offset, old, new, _description in patcher.NAME_TOKEN_PATCHES)
         self.assertEqual(actual, expected)
+
+    def test_startup_dynamic_prompts_are_transcoded_to_gbk(self) -> None:
+        result = patcher.patch_bytes(self.original, require_exact_source=False, patch_dialogs=False)
+        self.assertEqual(len(patcher.DYNAMIC_PROMPT_PATCHES), 27)
+        for (offset, original_text, translated_text, _description), patch in zip(
+            patcher.DYNAMIC_PROMPT_TEXTS, patcher.DYNAMIC_PROMPT_PATCHES
+        ):
+            patch_offset, original, padded, _desc = patch
+            self.assertEqual(offset, patch_offset)
+            self.assertEqual(original, original_text.encode("cp932"))
+            encoded = translated_text.encode("gbk")
+            self.assertLessEqual(len(encoded), len(original))
+            self.assertEqual(padded, encoded + b"\0" * (len(original) - len(encoded)))
+            self.assertEqual(result[offset:offset + len(original)], padded)
+            self.assertEqual(result[offset:offset + len(encoded)].decode("gbk"), translated_text)
+            self.assertEqual(result[offset + len(original)], self.original[offset + len(original)])
+
+    def test_dynamic_prompt_patch_rejects_unexpected_original_bytes(self) -> None:
+        data = bytearray(self.original)
+        offset, _old, _new, _description = patcher.DYNAMIC_PROMPT_PATCHES[0]
+        data[offset] ^= 0x01
+        with self.assertRaisesRegex(patcher.PatchError, "動態提示字串位置"):
+            patcher.patch_bytes(bytes(data), require_exact_source=False, patch_dialogs=False)
+
+    def test_dynamic_prompt_patch_rejects_already_transcoded_text(self) -> None:
+        once = patcher.patch_bytes(self.original, require_exact_source=False, patch_dialogs=False)
+        # Restore the fixed byte patches to isolate the dynamic prompt re-entry check.
+        data = bytearray(once)
+        for offset, old, _new, _description in patcher.PATCHES:
+            data[offset:offset + len(old)] = old
+        with self.assertRaisesRegex(patcher.PatchError, "顯示設定流程文字看起來已經轉成 GBK"):
+            patcher.patch_bytes(bytes(data), require_exact_source=False, patch_dialogs=False)
+
+    def test_dynamic_prompt_patch_ranges_do_not_overlap(self) -> None:
+        ranges = sorted(
+            (offset, offset + len(original), description)
+            for offset, original, _new, description in patcher.DYNAMIC_PROMPT_PATCHES
+        )
+        for previous, current in zip(ranges, ranges[1:]):
+            self.assertLessEqual(previous[1], current[0], f"{previous[2]} overlaps {current[2]}")
+
+    def test_dynamic_prompt_texts_fit_original_cp932_storage(self) -> None:
+        for offset, original_text, translated_text, _description in patcher.DYNAMIC_PROMPT_TEXTS:
+            original = original_text.encode("cp932")
+            translated = translated_text.encode("gbk")
+            self.assertLessEqual(len(translated), len(original), hex(offset))
+            self.assertEqual(translated.decode("gbk"), translated_text)
 
     def test_keeps_original_resolver_call(self) -> None:
         result = patcher.patch_bytes(self.original, require_exact_source=False, patch_dialogs=False)
