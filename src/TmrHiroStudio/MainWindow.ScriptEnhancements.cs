@@ -38,8 +38,8 @@ namespace TmrHiroStudio
                 if (files.Count == 0)
                 {
                     throw new InvalidDataException(both
-                        ? "指定位置中找不到 .srp 或 .var 檔案。"
-                        : "找不到 " + (srpOnly ? "SRP" : "VAR") + " 檔案。");
+                        ? "指定位置中找不到 .srp、.var 或符合受控 SRP 簽章的 .bin 檔案。"
+                        : "找不到 " + (srpOnly ? ".srp 或符合受控 SRP 簽章的 .bin" : ".var") + " 檔案。");
                 }
 
                 bool folderMode = Directory.Exists(input);
@@ -49,19 +49,33 @@ namespace TmrHiroStudio
                     foreach (string file in files)
                     {
                         string extension = Path.GetExtension(file);
-                        bool isSrp = string.Equals(extension, ".srp", StringComparison.OrdinalIgnoreCase);
+                        bool isStandaloneBin = string.Equals(extension, ".bin", StringComparison.OrdinalIgnoreCase);
+                        bool isSrp = string.Equals(extension, ".srp", StringComparison.OrdinalIgnoreCase) || isStandaloneBin;
                         string relative = folderMode
                             ? BinaryUtil.GetRelativePathCompat(input, file)
                             : Path.GetFileName(file);
-                        string outputRelative = Path.ChangeExtension(relative, isSrp ? ".srp.txt" : ".var.txt");
 
                         byte[] sourceBytes = File.ReadAllBytes(file);
+                        if (isStandaloneBin)
+                        {
+                            if (!StandalonePacStoredSrpBin.TryDecode(sourceBytes, out byte[] decodedSrp))
+                            {
+                                // 資料夾模式在掃描階段已過濾；這裡再次驗證，避免檔案在掃描後被替換。
+                                throw new InvalidDataException("BIN 在匯出前未通過完整 SRP 結構驗證，已停止以免錯誤轉換：" + file);
+                            }
+
+                            sourceBytes = decodedSrp;
+                            LogLine("受控 BIN SRP → SRP（已還原 PAC Data nibble）：「" + relative + "」");
+                        }
+
+                        string outputRelative = Path.ChangeExtension(relative, isSrp ? ".srp.txt" : ".var.txt");
                         string decoded = isSrp
                             ? ScriptTextCodec.DecompileSrp(sourceBytes)
                             : ScriptTextCodec.DecompileVar(sourceBytes);
                         byte[] textBytes = new UTF8Encoding(false).GetBytes(decoded);
                         stager.WriteAllBytes(outputRelative, textBytes);
-                        LogLine("SRP／VAR → TXT（暫存完成）：「" + relative + "」");
+                        LogLine((isStandaloneBin ? "BIN SRP" : (isSrp ? "SRP" : "VAR")) +
+                                " → TXT（暫存完成）：「" + relative + "」");
                     }
 
                     stager.Commit();
@@ -78,9 +92,25 @@ namespace TmrHiroStudio
                 string extension = Path.GetExtension(path);
                 bool isSrp = string.Equals(extension, ".srp", StringComparison.OrdinalIgnoreCase);
                 bool isVar = string.Equals(extension, ".var", StringComparison.OrdinalIgnoreCase);
-                bool accepted = both ? (isSrp || isVar) : (srpOnly ? isSrp : isVar);
+                bool isBin = string.Equals(extension, ".bin", StringComparison.OrdinalIgnoreCase);
+                bool isStandaloneBin = false;
+
+                if (isBin)
+                {
+                    if (!srpOnly && !both)
+                        throw new InvalidDataException(".bin 只允許在 SRP → TXT 或 SRP + VAR → TXT 中作為受控 SRP 候選，不可當作 VAR。");
+                    if (!StandalonePacStoredSrpBin.IsSupportedFile(path))
+                        throw new InvalidDataException("此 .bin 未通過完整 SRP 結構驗證，不會當作 SRP 匯出：" + path);
+                    isStandaloneBin = true;
+                }
+
+                bool accepted = both
+                    ? (isSrp || isVar || isStandaloneBin)
+                    : (srpOnly ? (isSrp || isStandaloneBin) : isVar);
+
                 if (!accepted)
                     throw new InvalidDataException("請選擇符合目前功能的 .srp 或 .var 檔案：" + path);
+
                 return new List<string> { path };
             }
 
@@ -93,7 +123,13 @@ namespace TmrHiroStudio
                     string extension = Path.GetExtension(file);
                     bool isSrp = string.Equals(extension, ".srp", StringComparison.OrdinalIgnoreCase);
                     bool isVar = string.Equals(extension, ".var", StringComparison.OrdinalIgnoreCase);
-                    return both ? (isSrp || isVar) : (srpOnly ? isSrp : isVar);
+                    bool isStandaloneBin = string.Equals(extension, ".bin", StringComparison.OrdinalIgnoreCase) &&
+                                           (srpOnly || both) &&
+                                           StandalonePacStoredSrpBin.IsSupportedFile(file);
+
+                    return both
+                        ? (isSrp || isVar || isStandaloneBin)
+                        : (srpOnly ? (isSrp || isStandaloneBin) : isVar);
                 })
                 .OrderBy(file => file, StringComparer.OrdinalIgnoreCase)
                 .ToList();
@@ -182,5 +218,6 @@ namespace TmrHiroStudio
                 return false;
             }
         }
+
     }
 }
