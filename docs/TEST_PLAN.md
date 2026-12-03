@@ -14,7 +14,7 @@ GitHub Actions 會依序還原主程式與測試專案、建置 Release x64、�
 - C# 建置輸出：0 Warning、0 Error。
 - Artifact：TmrHiroStudio-Win10-x64（由該次 Actions 執行產生）。
 
-### 自動測試項目（23 項）
+### 自動測試項目（ 24 項）
 
 1. SRP TXT v4 以 UTF-8 讀取後，依標頭 GBK 編碼正確回封。
 2. VAR TXT v3 以 UTF-8 讀取。
@@ -39,6 +39,7 @@ GitHub Actions 會依序還原主程式與測試專案、建置 Release x64、�
 21. 舊版 SRP TXT v3 可匯入。
 22. 舊版 SRP TXT v3 的 Type 2／3 仍依舊格式保留二進位規則。
 23. 舊版 VAR TXT v2 可匯入。
+24. `00_00.bin` 受控變體辨識、Data-only nibble swap、CP932 解碼、TXT 往返及單筆 PAC Extract／Pack 逐 byte 相同。
 
 ### Festival SRP 自動測試範圍
 
@@ -56,6 +57,9 @@ GitHub Actions 會依序還原主程式與測試專案、建置 Release x64、�
 ### 自動測試範圍限制
 
 目前 23 項主要驗證 SRP／VAR 文字容器、opcode 分類、位元組保留、編碼、PAC 層 nibble swap，以及 Festival 樣本的單筆 PAC 往返。這不代表已自動完成整份 `test/cn.pac`、`test/jp.pac` 的逐筆掃描，也不代表 GRD PackType 1、`0xA1`、`0xA2` 的所有變體都已由 CI 覆蓋。完整 PAC／GRD 封包往返與遊戲載入仍需依下列手動清單驗證。
+
+- `test/00_00.bin` 目前以單一樣本及嚴格簽章進行受控辨識；不代表所有 BIN 或其他遊戲變體均受支援。
+
 
 ## 手動回歸測試
 
