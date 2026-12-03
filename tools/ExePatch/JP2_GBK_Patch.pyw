@@ -1,4 +1,4 @@
-"""Double-click GUI for the JP2 GBK EXE patcher. Uses only Python's standard library."""
+"""Double-click GUI for the JP2 GBK + Traditional Chinese dialog patcher."""
 from __future__ import annotations
 
 import tkinter as tk
@@ -11,9 +11,9 @@ from patch_jp2_gbk import PatchError, patch_file
 class JP2PatchApp:
     def __init__(self, root: tk.Tk) -> None:
         self.root = root
-        self.root.title("JP2 日版 EXE → GBK 修改工具")
-        self.root.geometry("620x300")
-        self.root.minsize(560, 270)
+        self.root.title("JP2 日版 EXE → GBK／正體中文修改工具")
+        self.root.geometry("680x350")
+        self.root.minsize(610, 320)
 
         self.source_var = tk.StringVar()
         self.status_var = tk.StringVar(value="請選擇專案 test 資料夾中的原始 JP2.exe。")
@@ -27,13 +27,13 @@ class JP2PatchApp:
         ttk.Button(frame, text="瀏覽…", command=self.choose_source).grid(row=0, column=2, pady=(0, 8))
 
         ttk.Separator(frame).grid(row=1, column=0, columnspan=3, sticky="ew", pady=10)
-
         ttk.Label(frame, text="修改內容").grid(row=2, column=0, sticky="nw")
         description = (
-            "• 僅支援已確認雜湊值的 JP2.exe\n"
-            "• 修改字型字元集與三組日文／GBK 字元對應\n"
-            "• 轉換五個動態文字標記（＄α～＄ε），包含自訂人名＄β\n"
-            "• 保留原始字碼頁解析函式，不改成固定 CP936\n"
+            "• 僅支援 Repository 指定 SHA-1 的原始 JP2.exe\n"
+            "• 套用 GBK 字元對應及五個動態文字標記（含自訂人名）\n"
+            "• 將 15 個顯示／畫面設定 Dialog 翻譯為台灣正體中文\n"
+            "• 設定視窗文字保留 UTF-16 LE，不轉成 GBK\n"
+            "• 保留 Dialog ID、控制項 ID、位置、大小及原始字碼頁函式\n"
             "• 另存新檔，不會覆蓋或修改來源 EXE"
         )
         ttk.Label(frame, text=description, justify="left").grid(
@@ -41,9 +41,9 @@ class JP2PatchApp:
         )
 
         ttk.Button(frame, text="選擇輸出位置並開始修改", command=self.run_patch).grid(
-            row=3, column=0, columnspan=3, sticky="ew", pady=(22, 12)
+            row=3, column=0, columnspan=3, sticky="ew", pady=(24, 12)
         )
-        ttk.Label(frame, textvariable=self.status_var, wraplength=570, foreground="#444444").grid(
+        ttk.Label(frame, textvariable=self.status_var, wraplength=635, foreground="#444444").grid(
             row=4, column=0, columnspan=3, sticky="w"
         )
 
@@ -54,7 +54,7 @@ class JP2PatchApp:
         )
         if selected:
             self.source_var.set(selected)
-            self.status_var.set("已選擇來源檔。執行前會再次檢查版本與原始位元組。")
+            self.status_var.set("已選擇來源檔。執行前會再次檢查版本、原始位元組及 Dialog 資源。")
 
     def run_patch(self) -> None:
         source_text = self.source_var.get().strip()
@@ -67,7 +67,7 @@ class JP2PatchApp:
             messagebox.showerror("找不到檔案", f"找不到來源檔案：\n{source}")
             return
 
-        default_output = source.with_name("JP2_GBK.exe")
+        default_output = source.with_name("JP2_GBK_TC.exe")
         selected = filedialog.asksaveasfilename(
             title="另存修改後的 EXE",
             initialdir=str(source.parent),
@@ -88,7 +88,7 @@ class JP2PatchApp:
         self.status_var.set(f"修改完成：{output}")
         messagebox.showinfo(
             "修改完成",
-            f"已建立 GBK 修改版：\n{output}\n\n原始 JP2.exe 保持不變。",
+            f"已建立 GBK／正體中文修改版：\n{output}\n\n原始 JP2.exe 保持不變。",
         )
 
 
