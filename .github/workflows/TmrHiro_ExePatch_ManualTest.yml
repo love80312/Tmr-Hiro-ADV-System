@@ -6,6 +6,12 @@ on:
 permissions:
   contents: read
 
+# Windows Runner 預設主控台可能使用 cp1252。
+# 強制 Python 標準輸出與錯誤輸出使用 UTF-8，避免驗證訊息中的繁體中文造成失敗。
+env:
+  PYTHONUTF8: "1"
+  PYTHONIOENCODING: "utf-8"
+
 jobs:
   manual-test:
     name: JP2 GBK／正體中文工具測試
@@ -69,6 +75,15 @@ jobs:
           @'
           from pathlib import Path
           import sys
+
+          # 防止不同 Runner 主控台編碼造成 PASS 訊息輸出失敗。
+          reconfigure = getattr(sys.stdout, "reconfigure", None)
+          if callable(reconfigure):
+              reconfigure(encoding="utf-8", errors="replace")
+          reconfigure = getattr(sys.stderr, "reconfigure", None)
+          if callable(reconfigure):
+              reconfigure(encoding="utf-8", errors="replace")
+
           sys.path.insert(0, "tools/ExePatch")
           import patch_jp2_gbk as patcher
 
