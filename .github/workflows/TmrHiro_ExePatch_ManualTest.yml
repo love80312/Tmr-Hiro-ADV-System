@@ -50,7 +50,7 @@ jobs:
           tools/ExePatch/JP2_GBK_Patch.pyw
           tools/ExePatch/tests/test_patch_jp2_gbk.py
 
-      - name: 執行 13 項單元測試
+      - name: 執行 14 項單元測試
         shell: pwsh
         run: >-
           python -m unittest discover
@@ -98,7 +98,7 @@ jobs:
               raise SystemExit("FAIL: 字碼頁解析函式呼叫遭到改動")
 
           print(f"PASS: 輸出大小 {len(output):,} bytes")
-          print("PASS: 僅修改 4 處預定位元組")
+          print("PASS: 僅修改 9 處預定位元組")
           print("PASS: 原始字碼頁解析函式保持不變")
           print("PASS: 原始 test/JP2.exe 未被覆寫")
           '@ | python -
@@ -117,7 +117,7 @@ jobs:
         run: |
           "## ExePatch 手動測試：PASS" >> $env:GITHUB_STEP_SUMMARY
           "- Python：$(python --version)" >> $env:GITHUB_STEP_SUMMARY
-          "- 單元測試：13 項全部通過" >> $env:GITHUB_STEP_SUMMARY
+          "- 單元測試：14 項全部通過" >> $env:GITHUB_STEP_SUMMARY
           "- Repository 原始檔：test/JP2.exe" >> $env:GITHUB_STEP_SUMMARY
           "- 實際修改與位元組驗證：通過" >> $env:GITHUB_STEP_SUMMARY
           "- 測試產物：JP2_GBK.exe（Actions Artifact）" >> $env:GITHUB_STEP_SUMMARY
