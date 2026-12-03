@@ -1,0 +1,123 @@
+name: ExePatch - 手動測試
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  manual-test:
+    name: JP2 GBK 工具測試
+    runs-on: windows-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: 取得 Repository
+        uses: actions/checkout@v7
+
+      - name: 設定 Python 3.14
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          architecture: "x64"
+
+      - name: 顯示 Python 版本
+        shell: pwsh
+        run: python --version
+
+      - name: 確認必要檔案
+        shell: pwsh
+        run: |
+          $required = @(
+            "tools/ExePatch/patch_jp2_gbk.py",
+            "tools/ExePatch/JP2_GBK_Patch.pyw",
+            "tools/ExePatch/tests/test_patch_jp2_gbk.py",
+            "test/JP2.exe"
+          )
+
+          foreach ($file in $required) {
+            if (-not (Test-Path $file -PathType Leaf)) {
+              throw "找不到必要檔案：$file"
+            }
+          }
+
+      - name: Python 語法檢查
+        shell: pwsh
+        run: >-
+          python -m py_compile
+          tools/ExePatch/patch_jp2_gbk.py
+          tools/ExePatch/JP2_GBK_Patch.pyw
+          tools/ExePatch/tests/test_patch_jp2_gbk.py
+
+      - name: 執行 13 項單元測試
+        shell: pwsh
+        run: >-
+          python -m unittest discover
+          -s tools/ExePatch/tests
+          -p "test_*.py"
+          -v
+
+      - name: 使用 Repository 的 JP2.exe 實際執行修改
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force "artifacts" | Out-Null
+          python tools/ExePatch/patch_jp2_gbk.py test/JP2.exe artifacts/JP2_GBK.exe
+
+      - name: 驗證輸出 EXE 僅包含預定修改
+        shell: pwsh
+        run: |
+          @'
+          from pathlib import Path
+          import sys
+
+          sys.path.insert(0, "tools/ExePatch")
+          import patch_jp2_gbk as patcher
+
+          source_path = Path("test/JP2.exe")
+          output_path = Path("artifacts/JP2_GBK.exe")
+          source = source_path.read_bytes()
+          output = output_path.read_bytes()
+
+          if patcher.git_blob_sha1(source) != patcher.EXPECTED_GIT_BLOB_SHA1:
+              raise SystemExit("FAIL: Repository JP2.exe 的 Git blob SHA-1 不符")
+
+          expected = bytearray(source)
+          for offset, original, replacement, description in patcher.PATCHES:
+              actual = source[offset:offset + len(original)]
+              if actual != original:
+                  raise SystemExit(f"FAIL: 原始位元組不符：{description}")
+              expected[offset:offset + len(replacement)] = replacement
+
+          if output != bytes(expected):
+              raise SystemExit("FAIL: 輸出 EXE 存在預定修改範圍以外的差異")
+
+          start = patcher.RESOLVER_CALL_OFFSET
+          resolver = output[start:start + len(patcher.EXPECTED_RESOLVER_CALL)]
+          if resolver != patcher.EXPECTED_RESOLVER_CALL:
+              raise SystemExit("FAIL: 字碼頁解析函式呼叫遭到改動")
+
+          print(f"PASS: 輸出大小 {len(output):,} bytes")
+          print("PASS: 僅修改 4 處預定位元組")
+          print("PASS: 原始字碼頁解析函式保持不變")
+          print("PASS: 原始 test/JP2.exe 未被覆寫")
+          '@ | python -
+
+      - name: 上傳測試產物
+        uses: actions/upload-artifact@v7
+        with:
+          name: JP2_GBK-manual-test
+          path: artifacts/JP2_GBK.exe
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: 測試摘要
+        if: success()
+        shell: pwsh
+        run: |
+          "## ExePatch 手動測試：PASS" >> $env:GITHUB_STEP_SUMMARY
+          "- Python：$(python --version)" >> $env:GITHUB_STEP_SUMMARY
+          "- 單元測試：13 項全部通過" >> $env:GITHUB_STEP_SUMMARY
+          "- Repository 原始檔：test/JP2.exe" >> $env:GITHUB_STEP_SUMMARY
+          "- 實際修改與位元組驗證：通過" >> $env:GITHUB_STEP_SUMMARY
+          "- 測試產物：JP2_GBK.exe（Actions Artifact）" >> $env:GITHUB_STEP_SUMMARY
