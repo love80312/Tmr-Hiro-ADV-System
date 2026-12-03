@@ -12,7 +12,7 @@ env:
 
 jobs:
   validate:
-    name: 引擎辨識、GBK 修補與六樣本回歸
+    name: 引擎辨識、姓名標記、Dialog 與六樣本回歸
     runs-on: windows-latest
     timeout-minutes: 10
 
@@ -60,7 +60,7 @@ jobs:
           tools/TmrHiroGBK/validate_repository_samples.py
           tools/TmrHiroGBK/tests/test_tmr_hiro_gbk.py
 
-      - name: 執行合成 PE 單元測試
+      - name: 執行合成單元測試
         shell: pwsh
         run: >-
           python -m unittest discover
@@ -68,14 +68,14 @@ jobs:
           -p "test_*.py"
           -v
 
-      - name: 驗證 Repository 六個 EXE 樣本並產生 GBK 版
+      - name: 驗證 Repository 六個 EXE 樣本並產生完整 GBK 版
         shell: pwsh
         run: python tools/TmrHiroGBK/validate_repository_samples.py
 
-      - name: 上傳四款 GBK 版 EXE 與驗證報告
+      - name: 上傳五款 GBK 版 EXE 與相容性報告
         uses: actions/upload-artifact@v7
         with:
-          name: TmrHiro-GBK-Patcher-0.1.0
+          name: TmrHiro-GBK-Patcher-0.2.0
           path: artifacts/TmrHiro-GBK-Patcher/*
           if-no-files-found: error
           retention-days: 14
@@ -84,11 +84,13 @@ jobs:
         if: success()
         shell: pwsh
         run: |
-          "## Tmr-Hiro GBK Patcher 0.1.0：PASS" >> $env:GITHUB_STEP_SUMMARY
-          "- PE32 x86 引擎辨識：通過" >> $env:GITHUB_STEP_SUMMARY
-          "- 合成 PE 單元測試：9 項" >> $env:GITHUB_STEP_SUMMARY
-          "- 日文原版 EXE：jp、JP2、JP098、JP77，全部完成 GBK 修補" >> $env:GITHUB_STEP_SUMMARY
-          "- JP 修補結果與 CN.exe：逐位元組完全一致" >> $env:GITHUB_STEP_SUMMARY
-          "- CN.exe：辨識為已修補，不重複修改" >> $env:GITHUB_STEP_SUMMARY
+          "## Tmr-Hiro GBK Patcher 0.2.0：PASS" >> $env:GITHUB_STEP_SUMMARY
+          "- 引擎字型字元集與 TWB 標點表：完成" >> $env:GITHUB_STEP_SUMMARY
+          '- 動態人名標記：5 個（包含自訂姓名 $β）' >> $env:GITHUB_STEP_SUMMARY
+          "- 系統 UI 字串：68 種；jp 67、JP2 68、JP098／JP77 各 62" >> $env:GITHUB_STEP_SUMMARY
+          "- 姓名 Dialog：103、104、132、133、134" >> $env:GITHUB_STEP_SUMMARY
+          "- 設定流程 Dialog：依各 EXE 版本重建資源" >> $env:GITHUB_STEP_SUMMARY
+          "- 日文原版 jp、JP2、JP098、JP77 與部分 GBK 版 CN.exe：完整修補" >> $env:GITHUB_STEP_SUMMARY
+          "- ACP/OEMCP 解析函式：逐位元組保持不變" >> $env:GITHUB_STEP_SUMMARY
           "- 固定 936 的錯誤樣本：拒絕修改" >> $env:GITHUB_STEP_SUMMARY
-          "- Artifact：TmrHiro-GBK-Patcher-0.1.0" >> $env:GITHUB_STEP_SUMMARY
+          "- Artifact：TmrHiro-GBK-Patcher-0.2.0" >> $env:GITHUB_STEP_SUMMARY
