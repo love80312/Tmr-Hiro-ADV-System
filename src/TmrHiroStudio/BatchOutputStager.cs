@@ -19,13 +19,22 @@ namespace TmrHiroStudio
 
         private readonly string _outputRoot;
         private readonly string _stageRoot;
+        private readonly Action<string, string, bool>? _beforeFileMove;
         private readonly List<StagedFile> _files = new List<StagedFile>();
         private readonly HashSet<string> _relativePaths = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         private bool _committed;
         private bool _preserveStageForRecovery;
 
         public BatchOutputStager(string outputRoot)
+            : this(outputRoot, null)
         {
+        }
+
+        // Internal seam for deterministic filesystem-failure regression tests.
+        // Production callers use the public one-argument constructor.
+        internal BatchOutputStager(string outputRoot, Action<string, string, bool>? beforeFileMove)
+        {
+            _beforeFileMove = beforeFileMove;
             if (string.IsNullOrWhiteSpace(outputRoot))
                 throw new ArgumentException("輸出資料夾不可為空白。", nameof(outputRoot));
 
@@ -106,6 +115,7 @@ namespace TmrHiroStudio
             }
 
             List<Tuple<string, string>> moved = new List<Tuple<string, string>>();
+            List<string> createdDirectories = new List<string>();
             try
             {
                 foreach (StagedFile file in _files)
@@ -113,9 +123,9 @@ namespace TmrHiroStudio
                     string destination = Path.GetFullPath(Path.Combine(_outputRoot, file.RelativePath));
                     string? destinationDirectory = Path.GetDirectoryName(destination);
                     if (!string.IsNullOrEmpty(destinationDirectory))
-                        Directory.CreateDirectory(destinationDirectory);
+                        EnsureDestinationDirectory(destinationDirectory, createdDirectories);
 
-                    File.Move(file.StagedPath, destination);
+                    MoveFile(file.StagedPath, destination, false);
                     moved.Add(Tuple.Create(destination, file.StagedPath));
                 }
             }
@@ -132,13 +142,16 @@ namespace TmrHiroStudio
                         if (!string.IsNullOrEmpty(stagedDirectory))
                             Directory.CreateDirectory(stagedDirectory);
                         if (File.Exists(destination) && !File.Exists(stagedPath))
-                            File.Move(destination, stagedPath);
+                            MoveFile(destination, stagedPath, true);
                     }
                     catch
                     {
                         rollbackSucceeded = false;
                     }
                 }
+
+                // Do not leave empty output subdirectories behind after an aborted batch.
+                RemoveCreatedDirectories(createdDirectories);
 
                 if (!rollbackSucceeded)
                 {
@@ -160,6 +173,54 @@ namespace TmrHiroStudio
         {
             if (!_committed && !_preserveStageForRecovery)
                 TryDeleteStageDirectory();
+        }
+
+        private void MoveFile(string source, string destination, bool isRollback)
+        {
+            _beforeFileMove?.Invoke(source, destination, isRollback);
+            File.Move(source, destination);
+        }
+
+        private void EnsureDestinationDirectory(string directory, List<string> createdDirectories)
+        {
+            string root = _outputRoot.TrimEnd(
+                Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar);
+            string current = Path.GetFullPath(directory);
+            List<string> missing = new List<string>();
+
+            while (!string.Equals(current, root, StringComparison.OrdinalIgnoreCase))
+            {
+                if (Directory.Exists(current))
+                    break;
+
+                missing.Add(current);
+                string? parent = Path.GetDirectoryName(current);
+                if (string.IsNullOrEmpty(parent) ||
+                    !parent.StartsWith(root + Path.DirectorySeparatorChar, StringComparison.OrdinalIgnoreCase))
+                    break;
+
+                current = parent;
+            }
+
+            Directory.CreateDirectory(directory);
+            for (int i = missing.Count - 1; i >= 0; i--)
+                createdDirectories.Add(missing[i]);
+        }
+
+        private static void RemoveCreatedDirectories(List<string> createdDirectories)
+        {
+            for (int i = createdDirectories.Count - 1; i >= 0; i--)
+            {
+                try
+                {
+                    if (Directory.Exists(createdDirectories[i]))
+                        Directory.Delete(createdDirectories[i], false);
+                }
+                catch
+                {
+                    // Keep non-empty or externally modified directories intact.
+                }
+            }
         }
 
         private string NormalizeRelativePath(string relativePath)

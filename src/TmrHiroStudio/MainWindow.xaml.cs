@@ -192,7 +192,7 @@ namespace TmrHiroStudio
             {
                 string initialDirectory = PathHistory.GetInitialDirectory(target.Text, true);
                 string? selected = NativeFolderPicker.Show(this, description, initialDirectory);
-                if (string.IsNullOrWhiteSpace(selected))
+                if (selected == null || string.IsNullOrWhiteSpace(selected))
                     return;
 
                 target.Text = selected;
