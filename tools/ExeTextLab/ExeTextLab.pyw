@@ -138,7 +138,7 @@ class ExeTextLabApp:
                 f"資源 {self.report['resource_count']}；原始字串候選 {self.report['candidate_count']}；"
                 f"清單 {len(self.all_rows)} 筆。SHA-256：{self.report['sha256']}"
             )
-        except (ExeTextLabError, OSError, ValueError) as exc:
+        except (ExeTextLabError, OSError, ValueError, TypeError) as exc:
             self.status_var.set("分析失敗。")
             messagebox.showerror("分析失敗", str(exc))
 
@@ -241,7 +241,7 @@ class ExeTextLabApp:
             build_patch_profile(self.source_path, [patch], include_sha256=False)
             self.pending_patches.append(patch)
             self.status_var.set(f"已加入修補設定：{len(self.pending_patches)} 筆。儲存設定後再套用。")
-        except (ExeTextLabError, OSError, ValueError) as exc:
+        except (ExeTextLabError, OSError, ValueError, KeyError, TypeError) as exc:
             messagebox.showerror("無法加入修補", str(exc))
 
     def save_profile(self) -> None:
@@ -262,7 +262,7 @@ class ExeTextLabApp:
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_text(json.dumps(profile, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
             self.status_var.set(f"修補設定已儲存：{target}")
-        except (ExeTextLabError, OSError, ValueError) as exc:
+        except (ExeTextLabError, OSError, ValueError, KeyError, TypeError) as exc:
             messagebox.showerror("儲存設定失敗", str(exc))
 
     def open_profile(self) -> None:
@@ -273,28 +273,35 @@ class ExeTextLabApp:
             profile = load_patch_profile(path)
             self.pending_patches = profile["patches"]
             self.status_var.set(f"已載入修補設定：{len(self.pending_patches)} 筆。")
-        except ExeTextLabError as exc:
+        except (ExeTextLabError, OSError, ValueError, KeyError, TypeError) as exc:
             messagebox.showerror("載入設定失敗", str(exc))
 
     def apply_profile(self) -> None:
-        if not self.input_var.get().strip():
+        source_text = self.input_var.get().strip()
+        if not source_text:
             messagebox.showwarning("尚未選擇來源", "請先選擇來源 EXE。")
             return
         if not self.pending_patches:
             messagebox.showwarning("沒有修補項目", "請先建立或載入修補設定。")
             return
-        profile = build_patch_profile(self.input_var.get(), self.pending_patches, include_sha256=True)
-        output = filedialog.asksaveasfilename(
-            title="另存修補後 EXE", defaultextension=".exe", initialfile=Path(self.input_var.get()).stem + "_patched.exe",
-            filetypes=(("Windows 執行檔", "*.exe"), ("所有檔案", "*.*")),
-        )
-        if not output:
-            return
+
+        # Validation is deliberately inside try: loaded profiles or a changed source
+        # file may be invalid, and Tkinter callbacks must report that instead of
+        # leaking an unhandled exception to the console.
         try:
-            result = apply_patch_profile(self.input_var.get(), profile, output)
+            profile = build_patch_profile(source_text, self.pending_patches, include_sha256=True)
+            output = filedialog.asksaveasfilename(
+                title="另存修補後 EXE", defaultextension=".exe",
+                initialfile=Path(source_text).stem + "_patched.exe",
+                filetypes=(("Windows 執行檔", "*.exe"), ("所有檔案", "*.*")),
+            )
+            if not output:
+                return
+            result = apply_patch_profile(source_text, profile, output)
             self.status_var.set(f"修補完成：{result}")
             messagebox.showinfo("完成", f"已建立新檔：\n{result}\n\n來源 EXE 未被覆蓋。")
-        except (ExeTextLabError, OSError, ValueError) as exc:
+        except (ExeTextLabError, OSError, ValueError, KeyError, TypeError) as exc:
+            self.status_var.set("修補失敗；來源 EXE 未修改。")
             messagebox.showerror("修補失敗", str(exc))
 
 

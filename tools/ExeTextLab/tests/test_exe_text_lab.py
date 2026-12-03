@@ -69,6 +69,23 @@ def make_pe64() -> bytes:
     return bytes(data)
 
 
+def make_pe_with_optional_header(optional_magic: int, declared_size: int, available_size: int) -> bytes:
+    """Build a small PE header for truncation and minimum-size regression tests."""
+    data = bytearray(0x80 + 24 + available_size)
+    data[:2] = b"MZ"
+    data[0x3C:0x40] = (0x80).to_bytes(4, "little")
+    pe_offset = 0x80
+    data[pe_offset:pe_offset + 4] = b"PE\0\0"
+    coff = pe_offset + 4
+    data[coff:coff + 2] = (0x14C if optional_magic == 0x10B else 0x8664).to_bytes(2, "little")
+    data[coff + 2:coff + 4] = (0).to_bytes(2, "little")
+    data[coff + 16:coff + 18] = declared_size.to_bytes(2, "little")
+    optional = coff + 20
+    if available_size >= 2:
+        data[optional:optional + 2] = optional_magic.to_bytes(2, "little")
+    return bytes(data)
+
+
 def var_string(text: str) -> bytes:
     return text.encode("utf-16le") + b"\0\0"
 
@@ -114,6 +131,26 @@ class PEParsingTests(unittest.TestCase):
         self.assertEqual(pe.pe_kind, "PE32+")
         self.assertEqual(pe.machine, 0x8664)
         self.assertEqual(pe.image_base, 0x140000000)
+
+    def test_rejects_truncated_pe32_optional_header_without_struct_error(self):
+        data = make_pe_with_optional_header(0x10B, declared_size=0xE0, available_size=30)
+        with self.assertRaisesRegex(lab.ExeTextLabError, "Optional Header 超出檔案範圍"):
+            lab.PEImage(data)
+
+    def test_rejects_truncated_pe32_plus_optional_header_without_struct_error(self):
+        data = make_pe_with_optional_header(0x20B, declared_size=0xF0, available_size=30)
+        with self.assertRaisesRegex(lab.ExeTextLabError, "Optional Header 超出檔案範圍"):
+            lab.PEImage(data)
+
+    def test_rejects_pe32_optional_header_shorter_than_required_fields(self):
+        data = make_pe_with_optional_header(0x10B, declared_size=95, available_size=95)
+        with self.assertRaisesRegex(lab.ExeTextLabError, "長度不足"):
+            lab.PEImage(data)
+
+    def test_rejects_pe32_plus_optional_header_shorter_than_required_fields(self):
+        data = make_pe_with_optional_header(0x20B, declared_size=111, available_size=111)
+        with self.assertRaisesRegex(lab.ExeTextLabError, "長度不足"):
+            lab.PEImage(data)
 
     def test_rejects_bad_section_range(self):
         data = bytearray(make_pe32())

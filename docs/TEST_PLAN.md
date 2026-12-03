@@ -7,14 +7,14 @@ GitHub Actions 會依序還原主程式與測試專案、建置 Release x64、�
 ### 最近一次成功驗證
 
 - Workflow：Build TmrHiroStudio
-- Run：[#31](https://github.com/love80312/Tmr-Hiro-ADV-System/actions/runs/46921412941)
-- Commit：97311bd8050b28f31250b64497394ab67fa0e1e0
+- Run：[#66](https://github.com/love80312/Tmr-Hiro-ADV-System/actions/runs/47150497851)
+- Commit：8f435c074fa24afbbbe6eaa588b208210f7ad3d0
 - 觸發方式：push 至 main
-- 結果：Release x64 主程式建置成功、測試專案建置成功、23 項回歸測試全部通過、免安裝 Artifact 上傳成功。
+- 結果：Release x64 主程式建置成功、測試專案建置成功、24 項 C# 回歸測試全部通過、免安裝 Artifact 上傳成功。
 - C# 建置輸出：0 Warning、0 Error。
 - Artifact：TmrHiroStudio-Win10-x64（由該次 Actions 執行產生）。
 
-### 自動測試項目（ 24 項）
+### 自動測試項目（24 項）
 
 1. SRP TXT v4 以 UTF-8 讀取後，依標頭 GBK 編碼正確回封。
 2. VAR TXT v3 以 UTF-8 讀取。
@@ -56,10 +56,19 @@ GitHub Actions 會依序還原主程式與測試專案、建置 Release x64、�
 
 ### 自動測試範圍限制
 
-目前 23 項主要驗證 SRP／VAR 文字容器、opcode 分類、位元組保留、編碼、PAC 層 nibble swap，以及 Festival 樣本的單筆 PAC 往返。這不代表已自動完成整份 `test/cn.pac`、`test/jp.pac` 的逐筆掃描，也不代表 GRD PackType 1、`0xA1`、`0xA2` 的所有變體都已由 CI 覆蓋。完整 PAC／GRD 封包往返與遊戲載入仍需依下列手動清單驗證。
+目前 24 項 C# 回歸測試主要驗證 SRP／VAR 文字容器、opcode 分類、位元組保留、編碼、PAC 層 nibble swap，以及 Festival 與 `00_00.bin` 樣本的單筆 PAC 往返。這不代表已自動完成整份 `test/cn.pac`、`test/jp.pac` 的逐筆掃描，也不代表 GRD PackType 1、`0xA1`、`0xA2` 的所有變體都已由 CI 覆蓋。完整 PAC／GRD 封包往返與遊戲載入仍需依下列手動清單驗證。
 
 - `test/00_00.bin` 目前以單一樣本及嚴格簽章進行受控辨識；不代表所有 BIN 或其他遊戲變體均受支援。
 
+## ExeTextLab Python 回歸測試（獨立執行）
+
+此測試集不屬於 `Build TmrHiroStudio` 的 #66 C# Actions 工作流程，需在有 Python 3.10+ 的環境另行執行：
+
+```powershell
+python -m unittest discover -s tools/ExeTextLab/tests -p "test_*.py" -v
+```
+
+測試涵蓋 PE32／PE32+ 標頭讀取、截斷及長度不足的 Optional Header 拒絕、資源／字串解析、文字候選掃描，以及修補設定的位元組驗證、輸出保護與往返。PE Optional Header 的錯誤輸入必須轉成 `ExeTextLabError`，不可讓 `struct.error` 洩漏到 GUI 回呼。
 
 ## 手動回歸測試
 

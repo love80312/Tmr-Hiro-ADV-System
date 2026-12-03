@@ -189,29 +189,50 @@ class PEImage:
         self.timestamp = _u32(data, coff + 4)
         self.optional_size = _u16(data, coff + 16)
         self.optional_offset = coff + 20
+
+        # Validate the complete declared Optional Header before reading fields from it.
+        # Otherwise a truncated PE32/PE32+ file can leak struct.error from unpack_from().
+        if self.optional_size < 2:
+            raise ExeTextLabError("PE Optional Header 長度不足，無法讀取 Magic 欄位。")
+        optional_end = self.optional_offset + self.optional_size
+        if optional_end > len(data):
+            raise ExeTextLabError("Optional Header 超出檔案範圍。")
+
         self.optional_magic = _u16(data, self.optional_offset)
         if self.optional_magic == 0x10B:
             self.pe_kind = "PE32"
-            self.image_base = _u32(data, self.optional_offset + 28)
+            minimum_optional_size = 96  # through NumberOfRvaAndSizes
+            self.image_base = None  # assigned after the complete minimum-size check
             self.directory_offset = self.optional_offset + 96
             self.directory_count_offset = self.optional_offset + 92
         elif self.optional_magic == 0x20B:
             self.pe_kind = "PE32+"
-            self.image_base = struct.unpack_from("<Q", data, self.optional_offset + 24)[0]
+            minimum_optional_size = 112  # through NumberOfRvaAndSizes
+            self.image_base = None
             self.directory_offset = self.optional_offset + 112
             self.directory_count_offset = self.optional_offset + 108
         else:
             raise ExeTextLabError(f"不支援的 Optional Header Magic：0x{self.optional_magic:X}")
-        if self.optional_offset + self.optional_size > len(data):
-            raise ExeTextLabError("Optional Header 超出檔案範圍。")
+
+        if self.optional_size < minimum_optional_size:
+            raise ExeTextLabError(
+                "PE Optional Header 長度不足："
+                f"目前 {self.optional_size} bytes，至少需要 {minimum_optional_size} bytes。"
+            )
+
+        if self.pe_kind == "PE32":
+            self.image_base = _u32(data, self.optional_offset + 28)
+        else:
+            self.image_base = struct.unpack_from("<Q", data, self.optional_offset + 24)[0]
+
         self.entry_point = _u32(data, self.optional_offset + 16)
         self.subsystem = _u16(data, self.optional_offset + 68)
         n_dirs = _u32(data, self.directory_count_offset)
         self.directories: list[tuple[int, int]] = []
-        max_dirs = min(n_dirs, max(0, (self.optional_offset + self.optional_size - self.directory_offset) // 8))
+        max_dirs = min(n_dirs, max(0, (optional_end - self.directory_offset) // 8))
         for i in range(max_dirs):
             self.directories.append((_u32(data, self.directory_offset + i * 8), _u32(data, self.directory_offset + i * 8 + 4)))
-        section_table = self.optional_offset + self.optional_size
+        section_table = optional_end
         if section_table + self.section_count * 40 > len(data):
             raise ExeTextLabError("Section Table 超出檔案範圍。")
         self.sections: list[Section] = []
@@ -728,7 +749,7 @@ def apply_patch_profile(source_path: Path | str, profile: dict[str, Any], output
         offset = _parse_offset(item["offset"])
         original = _hex_bytes(item["original_hex"], "original_hex")
         if "replacement_hex" in item:
-            replacement = _hex_bytes(item["replacement_hex"], "replacement_hex")
+            replacement = _hex_bytes(str(item["replacement_hex"]), "replacement_hex")
         else:
             encoding = str(item.get("encoding", "gbk"))
             terminator = _hex_bytes(str(item.get("terminator_hex", "00")), "terminator_hex")
@@ -821,7 +842,7 @@ def main(argv: Iterable[str] | None = None) -> int:
             output = apply_patch_profile(args.input, profile, args.output)
             print(f"[OK] 已輸出修補檔：{output}")
         return 0
-    except (ExeTextLabError, OSError, KeyError, ValueError) as exc:
+    except (ExeTextLabError, OSError, KeyError, ValueError, TypeError) as exc:
         print(f"[ERROR] {exc}", file=sys.stderr)
         return 1
 
