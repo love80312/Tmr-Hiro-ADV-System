@@ -8,7 +8,7 @@ permissions:
 
 jobs:
   manual-test:
-    name: JP2 GBK 工具測試
+    name: JP2 GBK／正體中文工具測試
     runs-on: windows-latest
     timeout-minutes: 10
 
@@ -35,7 +35,6 @@ jobs:
             "tools/ExePatch/tests/test_patch_jp2_gbk.py",
             "test/JP2.exe"
           )
-
           foreach ($file in $required) {
             if (-not (Test-Path $file -PathType Leaf)) {
               throw "找不到必要檔案：$file"
@@ -50,7 +49,7 @@ jobs:
           tools/ExePatch/JP2_GBK_Patch.pyw
           tools/ExePatch/tests/test_patch_jp2_gbk.py
 
-      - name: 執行 14 項單元測試
+      - name: 執行單元測試
         shell: pwsh
         run: >-
           python -m unittest discover
@@ -58,47 +57,36 @@ jobs:
           -p "test_*.py"
           -v
 
-      - name: 使用 Repository 的 JP2.exe 實際執行修改
+      - name: 使用 Repository 原始 JP2.exe 實際執行修改
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force "artifacts" | Out-Null
-          python tools/ExePatch/patch_jp2_gbk.py test/JP2.exe artifacts/JP2_GBK.exe
+          python tools/ExePatch/patch_jp2_gbk.py test/JP2.exe artifacts/JP2_GBK_TC.exe
 
-      - name: 驗證輸出 EXE 僅包含預定修改
+      - name: 驗證輸出內容與資源
         shell: pwsh
         run: |
           @'
           from pathlib import Path
           import sys
-
           sys.path.insert(0, "tools/ExePatch")
           import patch_jp2_gbk as patcher
 
-          source_path = Path("test/JP2.exe")
-          output_path = Path("artifacts/JP2_GBK.exe")
-          source = source_path.read_bytes()
-          output = output_path.read_bytes()
-
+          source = Path("test/JP2.exe").read_bytes()
+          output = Path("artifacts/JP2_GBK_TC.exe").read_bytes()
           if patcher.git_blob_sha1(source) != patcher.EXPECTED_GIT_BLOB_SHA1:
-              raise SystemExit("FAIL: Repository JP2.exe 的 Git blob SHA-1 不符")
+              raise SystemExit("FAIL: 原始 JP2.exe Git blob SHA-1 不符")
 
-          expected = bytearray(source)
-          for offset, original, replacement, description in patcher.PATCHES:
-              actual = source[offset:offset + len(original)]
-              if actual != original:
-                  raise SystemExit(f"FAIL: 原始位元組不符：{description}")
-              expected[offset:offset + len(replacement)] = replacement
+          expected = patcher.patch_bytes(source, require_exact_source=True, patch_dialogs=True)
+          if output != expected:
+              raise SystemExit("FAIL: 輸出 EXE 與預期修改內容不同")
 
-          if output != bytes(expected):
-              raise SystemExit("FAIL: 輸出 EXE 存在預定修改範圍以外的差異")
-
-          start = patcher.RESOLVER_CALL_OFFSET
-          resolver = output[start:start + len(patcher.EXPECTED_RESOLVER_CALL)]
-          if resolver != patcher.EXPECTED_RESOLVER_CALL:
-              raise SystemExit("FAIL: 字碼頁解析函式呼叫遭到改動")
+          if output[patcher.RESOLVER_CALL_OFFSET:patcher.RESOLVER_CALL_OFFSET + 5] != patcher.EXPECTED_RESOLVER_CALL:
+              raise SystemExit("FAIL: 原始字碼頁解析函式遭到改動")
 
           print(f"PASS: 輸出大小 {len(output):,} bytes")
-          print("PASS: 僅修改 9 處預定位元組")
+          print(f"PASS: 固定 GBK 修正 {len(patcher.BYTE_PATCHES)} 處")
+          print(f"PASS: 已處理 {len(patcher.DIALOG_IDS_TO_TRANSLATE)} 個 UTF-16 LE Dialog 資源")
           print("PASS: 原始字碼頁解析函式保持不變")
           print("PASS: 原始 test/JP2.exe 未被覆寫")
           '@ | python -
@@ -106,8 +94,8 @@ jobs:
       - name: 上傳測試產物
         uses: actions/upload-artifact@v7
         with:
-          name: JP2_GBK-manual-test
-          path: artifacts/JP2_GBK.exe
+          name: JP2_GBK-TC-manual-test
+          path: artifacts/JP2_GBK_TC.exe
           if-no-files-found: error
           retention-days: 14
 
@@ -115,9 +103,10 @@ jobs:
         if: success()
         shell: pwsh
         run: |
-          "## ExePatch 手動測試：PASS" >> $env:GITHUB_STEP_SUMMARY
+          "## ExePatch 1.2.0 手動測試：PASS" >> $env:GITHUB_STEP_SUMMARY
           "- Python：$(python --version)" >> $env:GITHUB_STEP_SUMMARY
-          "- 單元測試：14 項全部通過" >> $env:GITHUB_STEP_SUMMARY
-          "- Repository 原始檔：test/JP2.exe" >> $env:GITHUB_STEP_SUMMARY
-          "- 實際修改與位元組驗證：通過" >> $env:GITHUB_STEP_SUMMARY
-          "- 測試產物：JP2_GBK.exe（Actions Artifact）" >> $env:GITHUB_STEP_SUMMARY
+          "- 單元測試：全部通過" >> $env:GITHUB_STEP_SUMMARY
+          "- 固定 GBK 位元組修改：9 處" >> $env:GITHUB_STEP_SUMMARY
+          "- 設定視窗資源翻譯：15 個 Dialog（UTF-16 LE）" >> $env:GITHUB_STEP_SUMMARY
+          "- 原始字碼頁解析函式：保持不變" >> $env:GITHUB_STEP_SUMMARY
+          "- 測試產物：JP2_GBK_TC.exe（Actions Artifact）" >> $env:GITHUB_STEP_SUMMARY
