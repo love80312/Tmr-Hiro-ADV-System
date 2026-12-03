@@ -3,17 +3,11 @@ using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using System.Text;
-using System.Threading.Tasks;
 using System.Windows;
-using System.Windows.Controls;
 using TmrHiroStudio.Core;
 
 namespace TmrHiroStudio
 {
-    /// <summary>
-    /// SRP／VAR 操作直接由 XAML 綁定，不再於 OnContentRendered 搜尋／替換舊按鈕事件。
-    /// 批次作業先解析所有來源，再寫入同層 staging 目錄，預設不覆蓋既有輸出。
-    /// </summary>
     public partial class MainWindow
     {
         private async void SrpExportMapped_Click(object sender, RoutedEventArgs e)
@@ -29,16 +23,6 @@ namespace TmrHiroStudio
         private async void BothExport_Click(object sender, RoutedEventArgs e)
         {
             await RunOperation("SRP + VAR 批次匯出", () => PrepareScriptExport(srpOnly: false, both: true));
-        }
-
-        private async void SrpBuildMapped_Click(object sender, RoutedEventArgs e)
-        {
-            await RunOperation("SRP 回封", () => PrepareScriptBuild(srp: true));
-        }
-
-        private async void VarBuildMapped_Click(object sender, RoutedEventArgs e)
-        {
-            await RunOperation("VAR 回封", () => PrepareScriptBuild(srp: false));
         }
 
         private Action PrepareScriptExport(bool srpOnly, bool both)
@@ -59,81 +43,31 @@ namespace TmrHiroStudio
                 }
 
                 bool folderMode = Directory.Exists(input);
-                List<Tuple<string, byte[]>> pending = new List<Tuple<string, byte[]>>();
-                HashSet<string> destinations = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
-
-                // 先解析所有來源及目的路徑；任何來源錯誤都不會先寫出部分 TXT。
-                foreach (string file in files)
+                using (BatchOutputStager stager = new BatchOutputStager(output))
                 {
-                    string extension = Path.GetExtension(file);
-                    bool isSrp = string.Equals(extension, ".srp", StringComparison.OrdinalIgnoreCase);
-                    string relative = folderMode
-                        ? BinaryUtil.GetRelativePathCompat(input, file)
-                        : Path.GetFileName(file);
-                    string outputRelative = Path.ChangeExtension(relative, isSrp ? ".srp.txt" : ".var.txt");
+                    // 每次只解碼一個來源並立即寫入磁碟暫存，不累積整批 TXT bytes。
+                    foreach (string file in files)
+                    {
+                        string extension = Path.GetExtension(file);
+                        bool isSrp = string.Equals(extension, ".srp", StringComparison.OrdinalIgnoreCase);
+                        string relative = folderMode
+                            ? BinaryUtil.GetRelativePathCompat(input, file)
+                            : Path.GetFileName(file);
+                        string outputRelative = Path.ChangeExtension(relative, isSrp ? ".srp.txt" : ".var.txt");
 
-                    ValidateRelativeOutputPath(outputRelative);
-                    if (!destinations.Add(outputRelative))
-                        throw new InvalidDataException("不同來源檔案會產生相同 TXT 路徑，已停止以避免覆蓋：" + outputRelative);
+                        byte[] sourceBytes = File.ReadAllBytes(file);
+                        string decoded = isSrp
+                            ? ScriptTextCodec.DecompileSrp(sourceBytes)
+                            : ScriptTextCodec.DecompileVar(sourceBytes);
+                        byte[] textBytes = new UTF8Encoding(false).GetBytes(decoded);
+                        stager.WriteAllBytes(outputRelative, textBytes);
+                        LogLine("SRP／VAR → TXT（暫存完成）：「" + relative + "」");
+                    }
 
-                    byte[] sourceBytes = File.ReadAllBytes(file);
-                    string decoded = isSrp
-                        ? ScriptTextCodec.DecompileSrp(sourceBytes)
-                        : ScriptTextCodec.DecompileVar(sourceBytes);
-                    pending.Add(Tuple.Create(outputRelative, new UTF8Encoding(false).GetBytes(decoded)));
+                    stager.Commit();
                 }
 
-                CommitBatchNoOverwrite(output, pending);
-
-                foreach (Tuple<string, byte[]> item in pending)
-                    LogLine("SRP／VAR → TXT：" + item.Item1);
-                LogLine("批次匯出完成：" + pending.Count + " 個檔案。輸出既有檔案不會被覆蓋。");
-            };
-        }
-
-        private Action PrepareScriptBuild(bool srp)
-        {
-            string input = RequirePath(ScriptBuildInput, "腳本文字檔／資料夾");
-            string output = RequirePath(ScriptBuildOutput, "腳本輸出資料夾");
-            PathHistory.RememberInputPath(input);
-            PathHistory.RememberOutputDirectory(output);
-
-            return () =>
-            {
-                List<string> files = GetScriptTextFilesEnhanced(input, srp);
-                if (files.Count == 0)
-                    throw new InvalidDataException("找不到可辨識的 " + (srp ? "SRP" : "VAR") +
-                        " 文字檔。請確認副檔名、格式標頭或舊版 Type／Flags／Data 結構。");
-
-                bool folderMode = Directory.Exists(input);
-                List<Tuple<string, byte[]>> pending = new List<Tuple<string, byte[]>>();
-                HashSet<string> destinations = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
-                string resourceExtension = srp ? ".srp" : ".var";
-
-                // 先完成整批文字解析與二進位編譯，再開始寫入。
-                foreach (string file in files)
-                {
-                    string relative = folderMode
-                        ? BinaryUtil.GetRelativePathCompat(input, file)
-                        : Path.GetFileName(file);
-                    string outputRelative = GetCompiledResourcePath(relative, resourceExtension);
-                    ValidateRelativeOutputPath(outputRelative);
-
-                    if (!destinations.Add(outputRelative))
-                        throw new InvalidDataException("不同 TXT 來源會產生相同二進位輸出路徑：" + outputRelative);
-
-                    string sourceText = ReadScriptTextForCompile(file);
-                    byte[] compiled = srp
-                        ? ScriptTextCodec.CompileSrp(sourceText)
-                        : ScriptTextCodec.CompileVar(sourceText);
-                    pending.Add(Tuple.Create(outputRelative, compiled));
-                }
-
-                CommitBatchNoOverwrite(output, pending);
-
-                foreach (Tuple<string, byte[]> item in pending)
-                    LogLine("TXT → " + (srp ? "SRP：" : "VAR：") + item.Item1);
-                LogLine("回封完成：" + pending.Count + " 個檔案。輸出既有檔案不會被覆蓋。");
+                LogLine("批次匯出完成：" + files.Count + " 個檔案。輸出既有檔案不會被覆蓋。");
             };
         }
 
@@ -181,8 +115,8 @@ namespace TmrHiroStudio
             string v2Header = srp ? "TMRHIRO-SRP-TEXT/2" : "TMRHIRO-VAR-TEXT/2";
             string v3Header = srp ? "TMRHIRO-SRP-TEXT/3" : "TMRHIRO-VAR-TEXT/3";
             string suffix = srp ? ".srp.txt" : ".var.txt";
-            List<string> results = new List<string>();
 
+            List<string> results = new List<string>();
             foreach (string file in Directory.EnumerateFiles(path, "*.txt", SearchOption.AllDirectories))
             {
                 string name = Path.GetFileName(file);
@@ -221,9 +155,6 @@ namespace TmrHiroStudio
                     string type = reader.ReadLine() ?? string.Empty;
                     string flags = reader.ReadLine() ?? string.Empty;
                     string data = reader.ReadLine() ?? string.Empty;
-
-                    // The SRP parser reads length-delimited records to EOF.
-                    // A fixed Type 16 / Flags 3 footer is not required for all variants.
                     return ScriptTextFileCodec.HasLegacySrpHeader(type, flags, data);
                 }
             }
@@ -250,151 +181,6 @@ namespace TmrHiroStudio
             {
                 return false;
             }
-        }
-
-        private static string ReadScriptTextForCompile(string path)
-        {
-            // Keep every import path consistent with the shared BOM-aware reader.
-            return ScriptTextFileCodec.ReadText(path);
-        }
-
-        private static void ValidateRelativeOutputPath(string relativePath)
-        {
-            if (string.IsNullOrWhiteSpace(relativePath) || Path.IsPathRooted(relativePath))
-                throw new InvalidDataException("輸出相對路徑無效：" + relativePath);
-
-            string normalized = relativePath.Replace(Path.AltDirectorySeparatorChar, Path.DirectorySeparatorChar);
-            string[] parts = normalized.Split(Path.DirectorySeparatorChar);
-            if (parts.Any(part => part == ".." || part == "." || string.IsNullOrWhiteSpace(part)))
-                throw new InvalidDataException("輸出路徑含有不安全的目錄區段：" + relativePath);
-        }
-
-        /// <summary>
-        /// 所有輸出先寫入輸出目錄旁的 staging 資料夾。
-        /// 新輸出目錄以 Directory.Move 一次提交；既有輸出目錄則逐檔 Move，失敗時回滾已提交檔案。
-        /// 既有檔案一律拒絕覆蓋，保護使用者已翻譯或編輯的 TXT／資源。
-        /// </summary>
-        private static void CommitBatchNoOverwrite(string outputRoot, List<Tuple<string, byte[]>> items)
-        {
-            if (items == null || items.Count == 0)
-                throw new InvalidDataException("沒有可寫入的輸出資料。");
-
-            string fullOutput = Path.GetFullPath(outputRoot);
-            if (File.Exists(fullOutput))
-                throw new IOException("輸出路徑目前是檔案，不是資料夾：" + fullOutput);
-
-            string? parent = Path.GetDirectoryName(fullOutput.TrimEnd(
-                Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar));
-            if (string.IsNullOrEmpty(parent))
-                throw new InvalidOperationException("無法判斷輸出資料夾的上層目錄。");
-            Directory.CreateDirectory(parent);
-
-            string normalizedOutput = fullOutput.TrimEnd(
-                Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar);
-            if (string.IsNullOrEmpty(normalizedOutput))
-                throw new InvalidOperationException("輸出資料夾不能是磁碟根目錄。");
-            string stageRoot = normalizedOutput + ".tmrhiro-staging-" + Guid.NewGuid().ToString("N");
-            List<Tuple<string, string>> movedFiles = new List<Tuple<string, string>>();
-            bool preserveStageForRecovery = false;
-
-            try
-            {
-                Directory.CreateDirectory(stageRoot);
-                foreach (Tuple<string, byte[]> item in items)
-                {
-                    ValidateRelativeOutputPath(item.Item1);
-                    string stagedPath = Path.GetFullPath(Path.Combine(stageRoot, item.Item1));
-                    EnsureInsideDirectory(stageRoot, stagedPath);
-                    string? stagedDirectory = Path.GetDirectoryName(stagedPath);
-                    if (!string.IsNullOrEmpty(stagedDirectory))
-                        Directory.CreateDirectory(stagedDirectory);
-                    File.WriteAllBytes(stagedPath, item.Item2);
-                }
-
-                if (!Directory.Exists(fullOutput))
-                {
-                    Directory.Move(stageRoot, fullOutput);
-                    return;
-                }
-
-                // 先檢查整批衝突，避免已存在的翻譯檔遭覆蓋。
-                foreach (Tuple<string, byte[]> item in items)
-                {
-                    string destination = Path.GetFullPath(Path.Combine(fullOutput, item.Item1));
-                    EnsureInsideDirectory(fullOutput, destination);
-                    if (File.Exists(destination) || Directory.Exists(destination))
-                        throw new IOException("輸出檔案或資料夾已存在，為保護既有資料而停止：" + destination);
-                }
-
-                foreach (Tuple<string, byte[]> item in items)
-                {
-                    string stagedPath = Path.GetFullPath(Path.Combine(stageRoot, item.Item1));
-                    string destination = Path.GetFullPath(Path.Combine(fullOutput, item.Item1));
-                    string? destinationDirectory = Path.GetDirectoryName(destination);
-                    if (!string.IsNullOrEmpty(destinationDirectory))
-                        Directory.CreateDirectory(destinationDirectory);
-
-                    File.Move(stagedPath, destination);
-                    movedFiles.Add(Tuple.Create(destination, stagedPath));
-                }
-            }
-            catch (Exception commitException)
-            {
-                // 若提交中途失敗，將已移動檔案移回 staging。
-                // 回滾也失敗時保留 staging，避免清理流程把唯一可救回的副本刪掉。
-                bool rollbackSucceeded = true;
-                for (int i = movedFiles.Count - 1; i >= 0; i--)
-                {
-                    try
-                    {
-                        string destination = movedFiles[i].Item1;
-                        string stagedPath = movedFiles[i].Item2;
-                        string? stagedDirectory = Path.GetDirectoryName(stagedPath);
-                        if (!string.IsNullOrEmpty(stagedDirectory))
-                            Directory.CreateDirectory(stagedDirectory);
-                        if (File.Exists(destination) && !File.Exists(stagedPath))
-                            File.Move(destination, stagedPath);
-                    }
-                    catch
-                    {
-                        rollbackSucceeded = false;
-                    }
-                }
-
-                if (!rollbackSucceeded)
-                {
-                    preserveStageForRecovery = true;
-                    throw new IOException(
-                        "批次提交失敗，且自動回復未能全部完成。暫存資料保留於：" + stageRoot +
-                        "。請勿刪除該資料夾，先檢查其中可救回的檔案。原始錯誤：" + commitException.Message,
-                        commitException);
-                }
-                throw;
-            }
-            finally
-            {
-                if (!preserveStageForRecovery)
-                {
-                    try
-                    {
-                        if (Directory.Exists(stageRoot))
-                            Directory.Delete(stageRoot, true);
-                    }
-                    catch
-                    {
-                        // 清理失敗不覆蓋真正的轉換或提交錯誤。
-                    }
-                }
-            }
-        }
-
-        private static void EnsureInsideDirectory(string root, string path)
-        {
-            string fullRoot = Path.GetFullPath(root).TrimEnd(
-                Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar) + Path.DirectorySeparatorChar;
-            string fullPath = Path.GetFullPath(path);
-            if (!fullPath.StartsWith(fullRoot, StringComparison.OrdinalIgnoreCase))
-                throw new InvalidDataException("輸出路徑超出指定資料夾：" + path);
         }
     }
 }

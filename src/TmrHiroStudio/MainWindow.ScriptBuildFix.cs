@@ -2,17 +2,11 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
-using System.Threading.Tasks;
 using System.Windows;
 using TmrHiroStudio.Core;
 
 namespace TmrHiroStudio
 {
-    /// <summary>
-    /// Corrected TXT -> SRP/VAR batch builders.
-    /// Uses ScriptTextFileCodec so TXT v4 is read as UTF-8, while the Encoding
-    /// field inside the TXT controls only the SRP payload encoding.
-    /// </summary>
     public partial class MainWindow
     {
         private async void SrpBuildFixed_Click(object sender, RoutedEventArgs e)
@@ -27,7 +21,7 @@ namespace TmrHiroStudio
 
         private async void BothBuildFixed_Click(object sender, RoutedEventArgs e)
         {
-            await RunOperation("SRP + VAR 批次回封", PrepareCombinedScriptBuildFixed);
+            await RunOperation("SRP + VAR 一起回封", PrepareCombinedScriptBuildFixed);
         }
 
         private Action PrepareScriptBuildFixed(bool srp)
@@ -41,36 +35,35 @@ namespace TmrHiroStudio
             {
                 List<string> files = GetScriptTextFilesForBuildFixed(input, srp);
                 if (files.Count == 0)
+                {
                     throw new InvalidDataException("找不到可辨識的 " + (srp ? "SRP" : "VAR") +
                         " 文字檔。請確認副檔名、格式標頭或舊版 Type／Flags／Data 結構。");
-
-                bool folderMode = Directory.Exists(input);
-                List<Tuple<string, byte[]>> pending = new List<Tuple<string, byte[]>>();
-                HashSet<string> destinations = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
-                string resourceExtension = srp ? ".srp" : ".var";
-
-                // Parse and compile every input before creating any output.
-                foreach (string file in files)
-                {
-                    string relative = folderMode
-                        ? BinaryUtil.GetRelativePathCompat(input, file)
-                        : Path.GetFileName(file);
-                    string outputRelative = GetCompiledResourcePath(relative, resourceExtension);
-                    ValidateRelativeOutputPath(outputRelative);
-                    if (!destinations.Add(outputRelative))
-                        throw new InvalidDataException("不同 TXT 來源會產生相同二進位輸出路徑：" + outputRelative);
-
-                    string sourceText = ScriptTextFileCodec.ReadText(file);
-                    byte[] compiled = srp
-                        ? ScriptTextCodec.CompileSrp(sourceText)
-                        : ScriptTextCodec.CompileVar(sourceText);
-                    pending.Add(Tuple.Create(outputRelative, compiled));
                 }
 
-                CommitBatchNoOverwrite(output, pending);
-                foreach (Tuple<string, byte[]> item in pending)
-                    LogLine("TXT → " + (srp ? "SRP：" : "VAR：") + item.Item1);
-                LogLine((srp ? "SRP" : "VAR") + " 回封完成：" + pending.Count +
+                bool folderMode = Directory.Exists(input);
+                string resourceExtension = srp ? ".srp" : ".var";
+                using (BatchOutputStager stager = new BatchOutputStager(output))
+                {
+                    // 逐檔編譯並立即寫入 staging；任何一檔失敗都不會提交部分輸出。
+                    foreach (string file in files)
+                    {
+                        string relative = folderMode
+                            ? BinaryUtil.GetRelativePathCompat(input, file)
+                            : Path.GetFileName(file);
+                        string outputRelative = GetCompiledResourcePath(relative, resourceExtension);
+                        string sourceText = ScriptTextFileCodec.ReadText(file);
+                        byte[] compiled = srp
+                            ? ScriptTextCodec.CompileSrp(sourceText)
+                            : ScriptTextCodec.CompileVar(sourceText);
+
+                        stager.WriteAllBytes(outputRelative, compiled);
+                        LogLine("TXT → " + (srp ? "SRP" : "VAR") + "（暫存完成）：「" + relative + "」");
+                    }
+
+                    stager.Commit();
+                }
+
+                LogLine((srp ? "SRP" : "VAR") + " 回封完成：" + files.Count +
                     " 個檔案。既有輸出不會被覆蓋。");
             };
         }
@@ -89,55 +82,49 @@ namespace TmrHiroStudio
             {
                 List<string> srpFiles = GetScriptTextFilesForBuildFixed(input, true);
                 List<string> varFiles = GetScriptTextFilesForBuildFixed(input, false);
-
                 if (srpFiles.Count == 0 || varFiles.Count == 0)
+                {
                     throw new InvalidDataException(
                         "SRP + VAR 一起回封需要同時找到 SRP 與 VAR TXT。" +
                         "目前找到 SRP " + srpFiles.Count + " 個、VAR " + varFiles.Count + " 個。");
+                }
 
                 List<Tuple<string, bool>> sources = new List<Tuple<string, bool>>();
                 sources.AddRange(srpFiles.Select(file => Tuple.Create(file, true)));
                 sources.AddRange(varFiles.Select(file => Tuple.Create(file, false)));
 
-                List<Tuple<string, byte[]>> pending = new List<Tuple<string, byte[]>>();
-                HashSet<string> destinations = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
-
-                // Compile all SRP and VAR TXT first. A bad file prevents the whole batch
-                // from being committed, so no partial SRP-only output is left behind.
-                foreach (Tuple<string, bool> source in sources.OrderBy(
-                    item => item.Item1, StringComparer.OrdinalIgnoreCase))
+                using (BatchOutputStager stager = new BatchOutputStager(output))
                 {
-                    string relative = BinaryUtil.GetRelativePathCompat(input, source.Item1);
-                    string outputRelative = GetCompiledResourcePath(relative, source.Item2 ? ".srp" : ".var");
-                    ValidateRelativeOutputPath(outputRelative);
-                    if (!destinations.Add(outputRelative))
-                        throw new InvalidDataException("不同 TXT 來源會產生相同二進位輸出路徑：" + outputRelative);
+                    // 全部 SRP／VAR 均成功編譯至暫存後，才一次提交。
+                    foreach (Tuple<string, bool> source in sources.OrderBy(
+                        item => item.Item1, StringComparer.OrdinalIgnoreCase))
+                    {
+                        string relative = BinaryUtil.GetRelativePathCompat(input, source.Item1);
+                        string outputRelative = GetCompiledResourcePath(relative, source.Item2 ? ".srp" : ".var");
+                        string sourceText = ScriptTextFileCodec.ReadText(source.Item1);
+                        byte[] compiled = source.Item2
+                            ? ScriptTextCodec.CompileSrp(sourceText)
+                            : ScriptTextCodec.CompileVar(sourceText);
 
-                    string sourceText = ScriptTextFileCodec.ReadText(source.Item1);
-                    byte[] compiled = source.Item2
-                        ? ScriptTextCodec.CompileSrp(sourceText)
-                        : ScriptTextCodec.CompileVar(sourceText);
-                    pending.Add(Tuple.Create(outputRelative, compiled));
+                        stager.WriteAllBytes(outputRelative, compiled);
+                        LogLine("TXT → " + (source.Item2 ? "SRP" : "VAR") + "（暫存完成）：「" + relative + "」");
+                    }
+
+                    stager.Commit();
                 }
 
-                CommitBatchNoOverwrite(output, pending);
-                foreach (Tuple<string, byte[]> item in pending)
-                    LogLine("TXT → " + (item.Item1.EndsWith(".srp", StringComparison.OrdinalIgnoreCase) ? "SRP：" : "VAR：") + item.Item1);
                 LogLine("SRP + VAR 一起回封完成：SRP " + srpFiles.Count + " 個、VAR " + varFiles.Count +
-                    " 個，共 " + pending.Count + " 個檔案。既有輸出不會被覆蓋。");
+                    " 個，共 " + (srpFiles.Count + varFiles.Count) + " 個檔案。既有輸出不會被覆蓋。");
             };
         }
 
         private static List<string> GetScriptTextFilesForBuildFixed(string path, bool srp)
         {
-            // Keep all existing legacy/header/suffix recognition rules.
             List<string> files = GetScriptTextFilesEnhanced(path, srp);
             if (!Directory.Exists(path))
                 return files;
 
-            // The v4 header may be found even when the exported suffix was renamed.
-            // Header detection uses StreamReader BOM detection, just like the TXT reader.
-            string expected = srp ? "TMRHIRO-SRP-TEXT/4" : "TMRHIRO-VAR-TEXT/4";
+            string expected = srp ? "TMRHIRO-SRP-TEXT/4" : "TMRHIRO-VAR-TEXT/3";
             HashSet<string> seen = new HashSet<string>(files, StringComparer.OrdinalIgnoreCase);
             foreach (string file in Directory.EnumerateFiles(path, "*.txt", SearchOption.AllDirectories))
             {
@@ -155,8 +142,7 @@ namespace TmrHiroStudio
         {
             try
             {
-                // StreamReader BOM detection handles UTF-8 and UTF-16 LE / BE.
-                // Discovery must agree with ScriptTextFileCodec.ReadText().
+                // 共用 BOM 感知掃描器，支援 UTF-8、UTF-8 BOM、UTF-16 LE／BE BOM。
                 using (FileStream stream = File.OpenRead(path))
                     return ScriptTextFileCodec.HasFirstLine(stream, expected);
             }
