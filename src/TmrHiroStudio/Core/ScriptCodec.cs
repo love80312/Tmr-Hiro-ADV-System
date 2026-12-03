@@ -71,7 +71,7 @@ namespace TmrHiroStudio.Core
         /// 完整驗證 PAC 中的 SRP。一般格式沿用原本標記；Festival 格式要求
         /// FES_START 起始標記、有效記錄結構、訊息／Festival 控制指令及空白結尾指令。
         /// 00_00 BIN 變體必須同時符合前三筆固定結構、完整指令邊界，以及
-        /// nibble swap 後可識別的 ASCII 資源標籤與 CP932 文字樣本。
+        /// nibble swap 後可識別的 ASCII 資源標籤與 CP932／CP936 文字樣本。
         /// </summary>
         public static bool LooksLikePacSrp(byte[] data)
         {
@@ -87,7 +87,7 @@ namespace TmrHiroStudio.Core
                 if (IsFestivalSrpStructure(instructions))
                     return true;
 
-                // 目前僅有一份經驗證的 00_00 樣本；此變體採更嚴格條件，
+                // 目前有日文與簡體中文兩份經驗證的 00_00 樣本；此變體仍採嚴格條件，
                 // HeaderCount 必須與完整解析出的筆數一致，避免把其他 count 不準的 BIN 誤收。
                 if (BinaryUtil.ReadUInt32(data, 0) != (uint)instructions.Count)
                     return false;
@@ -156,6 +156,7 @@ namespace TmrHiroStudio.Core
             int asciiLabels = 0;
             int assetLabels = 0;
             int cp932Messages = 0;
+            int cp936Messages = 0;
             int type32Labels = 0;
 
             foreach (SrpInstruction instruction in instructions)
@@ -173,10 +174,13 @@ namespace TmrHiroStudio.Core
                 {
                     assetLabels++;
                 }
-                else if (instruction.Type == 0 && instruction.Flags == 0 &&
-                         IsCp932RoundTrip(payload))
+                else if (instruction.Type == 0 && instruction.Flags == 0)
                 {
-                    cp932Messages++;
+                    // 兩筆訊息必須至少共同符合其中一種編碼，避免把不同編碼的零散資料混合計數。
+                    if (IsEncodingRoundTrip(payload, BinaryUtil.ShiftJisStrict))
+                        cp932Messages++;
+                    if (IsEncodingRoundTrip(payload, BinaryUtil.GbkStrict))
+                        cp936Messages++;
                 }
                 else if (instruction.Type == 32 && instruction.Flags == 0 &&
                          payload.Length > 2 && IsAsciiIdentifier(payload, 2))
@@ -185,9 +189,10 @@ namespace TmrHiroStudio.Core
                 }
             }
 
-            // 多個互相獨立的內容特徵，避免只憑前三筆標頭就把一般 BIN 誤認成 SRP。
+            // 至少兩筆訊息必須共同符合 CP932 或 CP936 其中一種編碼；
+            // 其餘互相獨立的結構特徵維持原有門檻，避免誤收一般 BIN。
             return asciiLabels >= 3 && assetLabels >= 3 &&
-                   cp932Messages >= 2 && type32Labels >= 1;
+                   (cp932Messages >= 2 || cp936Messages >= 2) && type32Labels >= 1;
         }
 
         private static byte[] NormalizeVariantDataForProbe(byte[] data, bool dataIsPacStored)
@@ -219,15 +224,19 @@ namespace TmrHiroStudio.Core
             return true;
         }
 
-        private static bool IsCp932RoundTrip(byte[] data)
+        /// <summary>
+        /// 00_00 變體的 Type 0／Flags 0 訊息可使用 CP932（日文）或 CP936／GBK（簡中）編碼。
+        /// 必須嚴格解碼，且重新編碼後逐 byte 相同，不能只以「解碼沒有丟例外」判斷。
+        /// </summary>
+        private static bool IsEncodingRoundTrip(byte[] data, Encoding encoding)
         {
             if (data == null || data.Length == 0)
                 return false;
 
             try
             {
-                string decoded = BinaryUtil.ShiftJisStrict.GetString(data);
-                byte[] encoded = BinaryUtil.ShiftJisStrict.GetBytes(decoded);
+                string decoded = encoding.GetString(data);
+                byte[] encoded = encoding.GetBytes(decoded);
                 if (encoded.Length != data.Length)
                     return false;
                 for (int i = 0; i < data.Length; i++)
