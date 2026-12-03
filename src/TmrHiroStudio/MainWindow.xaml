@@ -63,17 +63,20 @@
                                     <RowDefinition Height="Auto" />
                                     <RowDefinition Height="Auto" />
                                 </Grid.RowDefinitions>
-                                <Label Grid.Row="0" Grid.Column="0" Content="解包資料夾" />
+                                <Label Grid.Row="0" Grid.Column="0" Content="回封資料夾" />
                                 <TextBox x:Name="PacPackInput" Grid.Row="0" Grid.Column="1" />
                                 <Button Grid.Row="0" Grid.Column="2" Content="瀏覽" Click="PacPackInput_Click" />
                                 <Label Grid.Row="1" Grid.Column="0" Content="PAC 版本" />
-                                <ComboBox x:Name="PacVersion" Grid.Row="1" Grid.Column="1" Width="180" HorizontalAlignment="Left" Margin="4" SelectedIndex="0">
+                                <ComboBox x:Name="PacVersion" Grid.Row="1" Grid.Column="1" Width="260" MinWidth="260" HorizontalAlignment="Left" Margin="4" SelectedIndex="0"
+                                          ToolTip="自動：從目前回封資料夾內的 .tmrhiro.pac.json 讀取原始版本；Version 1／2：強制使用指定版本。">
                                     <ComboBoxItem Content="自動（優先使用 manifest）" Tag="0" />
                                     <ComboBoxItem Content="Version 1" Tag="1" />
                                     <ComboBoxItem Content="Version 2" Tag="2" />
                                 </ComboBox>
                                 <Button Grid.Row="1" Grid.Column="2" Content="選擇輸出 PAC" Click="PacPack_Click" />
-                                <TextBlock Grid.Row="2" Grid.Column="1" Grid.ColumnSpan="2" Margin="6,5" Foreground="#65777D" Text="回封時會保留原始索引順序、Shift-JIS 名稱位元組及版本。沒有 manifest 時才依選項建立新封包。" TextWrapping="Wrap" />
+                                <TextBlock Grid.Row="2" Grid.Column="1" Grid.ColumnSpan="2" Margin="6,5" Foreground="#65777D"
+                                           Text="要沿用原 PAC 的索引資訊，只需將原解包資料夾內的 .tmrhiro.pac.json 複製到此回封資料夾，與重新編碼後的 .srp／.var 檔案放在同一層。自動模式會沿用原始 PAC 版本、索引順序及 Shift-JIS 名稱位元組；不需要複製原始 SRP／VAR。沒有 manifest 時，才依選項建立新索引。"
+                                           TextWrapping="Wrap" />
                             </Grid>
                         </GroupBox>
                     </StackPanel>
@@ -169,7 +172,7 @@
                                 <ComboBoxItem Content="自動偵測（僅供參考）" Tag="AUTO" />
                             </ComboBox>
                         </StackPanel>
-                        <StackPanel Orientation="Horizontal" Margin="0,5,0,18">
+                        <StackPanel Orientation="Horizontal" Margin="4,5,4,18">
                             <Button Content="SRP → TXT" Click="SrpExportMapped_Click" />
                             <Button Content="VAR → TXT" Click="VarExportMapped_Click" />
                             <Button Content="SRP + VAR → TXT" Click="BothExport_Click" ToolTip="遞迴匯出所有 SRP 與 VAR，並保留子資料夾結構。" />
