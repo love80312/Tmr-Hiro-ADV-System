@@ -129,7 +129,7 @@ namespace TmrHiroStudio.Tests
 
         private static void TestInvalidAndTruncatedBinsRejected()
         {
-            Assert(!StandalonePacStoredSrpBin.IsSupported(null),
+            Assert(!StandalonePacStoredSrpBin.IsSupported(null!),
                 "null 不應通過 BIN 驗證。");
             Assert(!StandalonePacStoredSrpBin.IsSupported(Array.Empty<byte>()),
                 "空 BIN 不應通過驗證。");
