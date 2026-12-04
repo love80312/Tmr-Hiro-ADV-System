@@ -336,7 +336,7 @@ namespace TmrHiroStudio.Core
                 case 0x00460040u:
                     return "Type 64 / Flags 70：圖片資源清單候選";
                 default:
-                    return null;
+                    return string.Empty;
             }
         }
 

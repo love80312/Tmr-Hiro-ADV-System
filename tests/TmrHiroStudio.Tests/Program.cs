@@ -39,6 +39,7 @@ namespace TmrHiroStudio.Tests
                 Run("舊版 VAR TXT v2 相容", TestLegacyVarV2);
                 Srp00BinVariantTests.RunAll(Run);
                 StandalonePacStoredSrpBinTests.RunAll(Run);
+                SrpTextAnnotationTests.RunAll(Run);
 
                 Console.WriteLine();
                 Console.WriteLine("全部測試通過：" + _passed);
