@@ -81,6 +81,20 @@ python tmr_hiro_gbk_patcher.py patch "game.exe"
 python tmr_hiro_gbk_patcher.py patch "game.exe" "game_GBK.exe"
 ```
 
+## 二進位保留性稽核
+
+`validate_repository_samples.py` 會在每個 Repository 樣本修補後，將輸出與來源 EXE 進行逐 byte 比對。此稽核不只檢查 ACP／OEMCP 函式，而是檢查整份來源檔案：
+
+- 原始檔長度範圍內，只有分析報告列出的等長位元組修補範圍可以改變。
+- Dialog Resource Data Entry 只允許更新對應資源的 RVA 與大小，並逐筆驗證新指標。
+- PE 只允許更新 `.rsrc` 的 VirtualSize／SizeOfRawData、`SizeOfInitializedData`、Resource Data Directory Size 及 `SizeOfImage`；每個欄位都會驗證預期值。
+- 原始檔尾端新增的資料，必須精確等於已翻譯 Dialog 範本、4-byte 對齊空隙及 FileAlignment padding；不允許混入其他資料。
+- 原始檔中所有不屬於上述白名單的位元組必須完全相同。只要偵測到一個非目標位元組變更，整個樣本回歸就會失敗。
+
+`jp.exe` 與 `CN.exe` 的來源 Git Blob SHA-1 不同，但目前產生的 GBK 輸出 SHA-256 相同。回歸程式會進一步逐 byte 比較兩份來源與輸出，確認來源差異是否全部由各自明確列出的修補範圍正常化；若存在未被修補解釋的差異，會直接失敗，不會只憑相同雜湊就視為正常。
+
+這項檢查是對「工具修改範圍」的二進位保留性證明；它不等於已驗證遊戲能在所有 Windows 環境正常執行，仍需實際遊戲測試。
+
 ## 驗證項目
 
 修補前後會檢查：
@@ -92,26 +106,31 @@ python tmr_hiro_gbk_patcher.py patch "game.exe" "game_GBK.exe"
 - 姓名／設定 Dialog ID 是否存在、文字是否完成翻譯、Resource Data Entry 是否正確重定向。
 - 新輸出能否重新分析為 `already_gbk`。
 - ACP／OEMCP 解析函式 0x90 bytes 是否逐位元組保持不變。
+- 輸出 EXE 原始長度範圍內，所有白名單以外的 bytes 是否逐 byte 相同。
+- `.rsrc` 尾端新增內容及 PE 尺寸欄位是否完全符合預期。
+- `jp.exe`／`CN.exe` 輸出相同時，兩份來源間的差異是否全部由修補正常化。
 
 ## 測試
 
-合成 PE 單元測試：
+合成 PE 與真實樣本單元測試：
 
 ```powershell
 python -m unittest discover -s tests -p "test_*.py" -v
 ```
 
-Repository 六樣本回歸：
+TmrHiroGBK 單元測試目前共 10 項；其中真實樣本測試會在 Repository 樣本存在時驗證 JP2 的二進位保留性，以及 `jp.exe`／`CN.exe` 相同輸出的正常化原因。
+
+Repository 六樣本完整回歸：
 
 ```powershell
 python tools/TmrHiroGBK/validate_repository_samples.py
 ```
 
-三套 Python 單元測試會由 `.github/workflows/python-tool-tests.yml` 自動執行；TmrHiroGBK 的六樣本回歸則仍由 `.github/workflows/TmrHiroGBK_ManualTest.yml` 手動觸發。該手動回歸會對四款日文原版及既有 `CN.exe` 產生完整輸出，並確認錯誤固定 936 樣本被拒絕。Artifact 會包含五份輸出 EXE 與 JSON 相容性報告。
+三套 Python 單元測試會由 `.github/workflows/python-tool-tests.yml` 自動執行；TmrHiroGBK 的六樣本回歸則仍由 `.github/workflows/TmrHiroGBK_ManualTest.yml` 手動觸發。該手動回歸會對四款日文原版及既有 `CN.exe` 產生完整輸出，並確認錯誤固定 936 樣本被拒絕。Artifact 會包含五份輸出 EXE 與 JSON 相容性報告，當中會記錄每個樣本的二進位保留性統計及 jp／CN 輸出比較。
 
 ## 實際遊戲測試
 
-CI 可以驗證 PE 結構、資源重建、標記轉換及代碼頁解析函式未被修改，但不能替代遊戲內測試。請在遊戲副本中檢查：
+CI 可以驗證 PE 結構、資源重建、標記轉換及二進位修改範圍，但不能替代遊戲內測試。請在遊戲副本中檢查：
 
 1. 首次啟動設定精靈及後續彈窗。
 2. 自訂姓名視窗：姓、名、暱稱與角色專屬稱呼欄位。

@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 import tmr_hiro_gbk_patcher as patcher
+import validate_repository_samples as sample_validator
 
 
 def make_dialog_template(title: str, caption: str) -> bytes:
@@ -106,24 +107,65 @@ class DialogTranslationTests(unittest.TestCase):
 
 
 class RealSampleRegressionTests(unittest.TestCase):
-    def test_repository_jp2_full_patch(self) -> None:
-        repo_root = next(
+    @staticmethod
+    def repository_root() -> Path | None:
+        return next(
             (parent for parent in Path(__file__).resolve().parents if (parent / "test" / "JP2.exe").is_file()),
             None,
         )
+
+    def test_repository_jp2_full_patch_and_non_target_binary_preservation(self) -> None:
+        repo_root = self.repository_root()
         if repo_root is None:
             self.skipTest("Repository test/JP2.exe is not present in this local test checkout.")
         sample = repo_root / "test" / "JP2.exe"
         original = sample.read_bytes()
+        analysis = patcher.analyze_bytes(original, str(sample))
         output, report = patcher.patch_bytes(original, str(sample))
+        preservation = sample_validator.audit_binary_preservation(original, output, analysis)
+
         self.assertGreater(len(output), len(original))
         self.assertTrue(report["resolver_unchanged"])
+        self.assertTrue(preservation["non_target_bytes_preserved"])
+        self.assertEqual(preservation["unexpected_changed_bytes"], 0)
         self.assertEqual(report["dynamic_prompts"]["matched_text_kinds"], report["dynamic_prompts"]["total_text_kinds"])
         self.assertGreaterEqual(report["dialog_resources"]["translated_strings"], 80)
         self.assertTrue({103, 104, 132, 133, 134}.issubset(
             set(report["dialog_resources"]["found_ids"])
         ))
         self.assertEqual(patcher.analyze_bytes(output)["status"], "already_gbk")
+
+    def test_jp_and_cn_identical_outputs_are_explained_by_normalized_source_bytes(self) -> None:
+        repo_root = self.repository_root()
+        if repo_root is None:
+            self.skipTest("Repository test/JP2.exe is not present in this local test checkout.")
+        jp_path = repo_root / "test" / "jp.exe"
+        cn_path = repo_root / "test" / "CN.exe"
+        if not jp_path.is_file() or not cn_path.is_file():
+            self.skipTest("Repository test/jp.exe and test/CN.exe are not both present.")
+
+        jp_source = jp_path.read_bytes()
+        cn_source = cn_path.read_bytes()
+        jp_analysis = patcher.analyze_bytes(jp_source, str(jp_path))
+        cn_analysis = patcher.analyze_bytes(cn_source, str(cn_path))
+        jp_output, _jp_report = patcher.patch_bytes(jp_source, str(jp_path))
+        cn_output, _cn_report = patcher.patch_bytes(cn_source, str(cn_path))
+
+        jp_preservation = sample_validator.audit_binary_preservation(jp_source, jp_output, jp_analysis)
+        cn_preservation = sample_validator.audit_binary_preservation(cn_source, cn_output, cn_analysis)
+        comparison = sample_validator.compare_normalized_outputs(
+            jp_source, jp_output, cn_source, cn_output
+        )
+
+        self.assertTrue(jp_preservation["non_target_bytes_preserved"])
+        self.assertTrue(cn_preservation["non_target_bytes_preserved"])
+        self.assertTrue(comparison["outputs_byte_identical"])
+        self.assertGreater(comparison["source_different_bytes"], 0)
+        self.assertEqual(
+            comparison["source_differences_normalized_by_patch"],
+            comparison["source_different_bytes"],
+        )
+        self.assertEqual(comparison["unexplained_source_differences"], 0)
 
 
 if __name__ == "__main__":
