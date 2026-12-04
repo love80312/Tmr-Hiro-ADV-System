@@ -1,0 +1,69 @@
+name: Python Tool Unit Tests
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+      - master
+    paths:
+      - 'tools/ExePatch/**'
+      - 'tools/ExeTextLab/**'
+      - 'tools/TmrHiroGBK/**'
+      - 'test/JP2.exe'
+      - '.github/workflows/python-tool-tests.yml'
+  pull_request:
+    branches:
+      - main
+      - master
+    paths:
+      - 'tools/ExePatch/**'
+      - 'tools/ExeTextLab/**'
+      - 'tools/TmrHiroGBK/**'
+      - 'test/JP2.exe'
+      - '.github/workflows/python-tool-tests.yml'
+
+permissions:
+  contents: read
+
+env:
+  PYTHONUTF8: "1"
+  PYTHONIOENCODING: "utf-8"
+
+jobs:
+  unit-tests:
+    name: ${{ matrix.name }}
+    runs-on: windows-2022
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: ExePatch（23 項）
+            test_directory: tools/ExePatch/tests
+          - name: ExeTextLab（24 項）
+            test_directory: tools/ExeTextLab/tests
+          - name: TmrHiroGBK（9 項）
+            test_directory: tools/TmrHiroGBK/tests
+
+    steps:
+      - name: 取得 Repository
+        uses: actions/checkout@v7
+
+      - name: 設定 Python 3.14 x64
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          architecture: x64
+
+      - name: 顯示 Python 版本
+        shell: pwsh
+        run: python --version
+
+      - name: 執行單元測試
+        shell: pwsh
+        run: >-
+          python -m unittest discover
+          -s "${{ matrix.test_directory }}"
+          -p "test_*.py"
+          -v
