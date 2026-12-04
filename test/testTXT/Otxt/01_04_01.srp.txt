@@ -1,0 +1,425 @@
+TMRHIRO-SRP-TEXT/4
+Encoding: GBK
+HeaderCount: 105
+ParsedCount: 105
+
+Type: 80
+Flags: 20
+Data: \x68\x00
+
+Type: 80
+Flags: 21
+Data: 又在偷偷自慰！？
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x34
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x30\x35\x30\x30\x5F\x62
+
+Type: 0
+Flags: 2
+Data: 奏介,好了，和之前说的一样，今天要进行一场面向期末考试的测验
+
+Type: 48
+Flags: 200
+Data: \x00\x00\x0F\x27\x53\x45\x5F\x62\x30\x33\x5F\x30\x30\x30\x34
+
+Type: 0
+Flags: 0
+Data: 我的话音刚落，班里就响起了不出所料的哀嚎。
+
+Type: 0
+Flags: 2
+Data: 奏介,好啦，别发牢骚了。这次测验里的题目都是我精心挑选的，刚好能让你们认清自己现在的弱点
+
+Type: 0
+Flags: 2
+Data: 奏介,文化祭结束之后，离下次考试就没多少时间了，所以早点开始准备会比较好吧？
+
+Type: 0
+Flags: 2
+Data: 奏介,所以，这次就算考得不好也没什么大不了的，都放宽心去做。好了，卷子传下去就可以开始了—
+
+Type: 48
+Flags: 202
+Data: 
+
+Type: 48
+Flags: 200
+Data: \x00\x00\x0F\x27\x53\x45\x5F\x62\x30\x31\x5F\x30\x38\x30\x31
+
+Type: 0
+Flags: 0
+Data: 很快，教室里的嘈杂就平息了，开始响起了笔尖划过纸张的声音。
+
+Type: 0
+Flags: 0
+Data: 这样一来，今天的课剩下的时间只要监考就行了……不过，老师可没有那么闲。
+
+Type: 0
+Flags: 0
+Data: 趁着这个时间，我开始批改其他班级已经考完的试卷。
+
+Type: 0
+Flags: 0
+Data: 此后的片刻，教室内被一片安静的紧张感所笼罩。
+
+Type: 48
+Flags: 2
+Data: \xB8\x0B
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x62\x6C\x61\x63\x6B\x6F\x75\x74\x5F\x73\x68\x6F\x72\x74
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x30\x35\x30\x30\x5F\x62
+
+Type: 48
+Flags: 200
+Data: \x00\x00\x0F\x27\x53\x45\x5F\x62\x30\x31\x5F\x30\x38\x30\x31
+
+Type: 0
+Flags: 2
+Data: 奏介,嗯——……还剩３０分钟
+
+Type: 0
+Flags: 0
+Data: 在时间差不多过半的时候，我出声提醒了一句。
+
+Type: 48
+Flags: 200
+Data: \x00\x00\x0F\x27\x53\x45\x5F\x62\x30\x31\x5F\x30\x38\x30\x31
+
+Type: 0
+Flags: 0
+Data: 虽然笔尖划过纸张的声音仍在持续，但手快的学生差不多也该做完题目，开始检查了。
+
+Type: 0
+Flags: 6
+Data: 奏介,阳葵的话，现代文是她的强项……差不多也该做完了吧……
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x31\x30
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x33\x34\x5F\x32\x30\x30\x31
+
+Type: 48
+Flags: 301
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x4B\x5F\x30\x30\x31
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x31\x5F\x58\x30\x31\x5F\x41
+
+Type: 0
+Flags: 2
+Data: 奏介,噗！
+
+Type: 48
+Flags: 302
+Data: 
+
+Type: 48
+Flags: 402
+Data: 
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x69\x74\x65\x6E\x5F\x6B\x69\x72\x69\x6B\x61\x65
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x30\x35\x30\x30\x5F\x62
+
+Type: 0
+Flags: 0
+Data: 我不禁在讲台上呛了一下，有几名学生不明所以地抬起了头。
+
+Type: 0
+Flags: 2
+Data: 奏介,……咳，嗯哼……
+
+Type: 0
+Flags: 0
+Data: 我顺势继续清了清嗓子，装作喉咙不舒服的样子，总算是蒙混了过去。
+
+Type: 0
+Flags: 0
+Data: 但毫无疑问，这状况还是让我头疼得想抱住脑袋。
+
+Type: 0
+Flags: 6
+Data: 奏介,总之先冷静下来。刚刚可能是我看错了，而且我最近也挺累的……说不定是一瞬间看到了幻觉……
+
+Type: 48
+Flags: 2
+Data: \xB8\x0B
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x69\x74\x65\x6E\x5F\x6B\x69\x72\x69\x6B\x61\x65
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x31\x33
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x33\x34\x5F\x32\x30\x30\x31
+
+Type: 48
+Flags: 301
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x4B\x5F\x30\x30\x31
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x31\x5F\x58\x30\x31\x5F\x41
+
+Type: 0
+Flags: 0
+Data: ——根本就不是幻觉，阳葵这完全和上次一样，手正在桌子下面抚摸着自己的私处。
+
+Type: 0
+Flags: 6
+Data: 奏介,就算她提前做完了试卷闲着没事干……但也不至于这样吧……
+
+Type: 0
+Flags: 0
+Data: 回想起来，上次我最终还是没能开口提醒她，就这么含糊过去了。
+
+Type: 0
+Flags: 0
+Data: 而且，这次还是在周围更加安静的考试当中。明明哪怕只有一点点声音，都可能会显得很突兀。
+
+Type: 0
+Flags: 3
+Data: 阳葵,……嗯……呼……唔…………,C01a01040001
+
+Type: 0
+Flags: 0
+Data: 即使从我这里看过去，也能清楚地看到她眼角湿润、神情难耐，明白她绝不是普通的状态。
+
+Type: 0
+Flags: 0
+Data: 当然，如果不是有意识地往那方面想，大概只会担心她是不是身体不舒服……可一旦把注意力转向她的下半身，那就基本真相大白了。
+
+Type: 0
+Flags: 6
+Data: 奏介,……看样子是兴致上来了……不会吧，她该不会想在这里直接高潮吧……
+
+Type: 0
+Flags: 3
+Data: 阳葵,……嗯呜……嗯、唔……嗯啊……,C01a01040002
+
+Type: 0
+Flags: 0
+Data: 她的动作绝不算夸张。
+
+Type: 0
+Flags: 0
+Data: 但是，她潮红的脸颊、不安分的小小颤抖，以及暗中紊乱的呼吸，都昭示着阳葵正处于兴奋状态。
+
+Type: 0
+Flags: 0
+Data: 这次可不能就这么视而不见了。要是发出声音的话，风险比上次大多了，既然如此……那就只好。
+
+Type: 0
+Flags: 2
+Data: 奏介,……嗯、咳咳
+
+Type: 0
+Flags: 0
+Data: 伴随着一声轻咳，我故意发出叩叩的脚步声，甚至显得有些刻意，装作环视四周的样子向阳葵走去。
+
+Type: 48
+Flags: 302
+Data: 
+
+Type: 48
+Flags: 402
+Data: 
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x33\x34\x5F\x32\x30\x30\x33
+
+Type: 0
+Flags: 3
+Data: 阳葵,啊…………,C01a01040003
+
+Type: 0
+Flags: 0
+Data: 我刚一走到她面前，阳葵就猛地回过神来，轻轻地抬起了头。
+
+Type: 0
+Flags: 2
+Data: 奏介,啊、啊—，你没事吧，浮间。看你好像不太舒服的样子……
+
+Type: 0
+Flags: 3
+Data: 阳葵,诶……那个……哥……不对，是浮间老师……我、我……,C01a01040004
+
+Type: 0
+Flags: 0
+Data: 面对着脸瞬间涨红的阳葵，我若无其事地将手贴在了她的额头上。
+
+Type: 0
+Flags: 2
+Data: 奏介,啊—，这是发烧了啊。总之，你还是去一趟保健室比较好
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x33\x34\x5F\x32\x30\x30\x34
+
+Type: 0
+Flags: 3
+Data: 阳葵,啊……是、是的……,C01a01040005
+
+Type: 48
+Flags: 2
+Data: \xB8\x0B
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x69\x74\x65\x6E\x5F\x6B\x69\x72\x69\x6B\x61\x65
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x34
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x30\x35\x30\x30\x5F\x62
+
+Type: 0
+Flags: 2
+Data: 奏介,呃……保健委员……哦，对了，松本今天请假了啊……
+
+Type: 0
+Flags: 2
+Data: 学生Ａ,老师，我觉得还是由老师您来照顾小阳葵比较好哦—
+
+Type: 0
+Flags: 2
+Data: 学生Ｂ,对啊对啊，反正现在也在考试。老师您就别客气了—
+
+Type: 0
+Flags: 2
+Data: 奏介,唔、唔嗯……那、那个……我说啊，大家都在考试呢，不要交头接耳！
+
+Type: 0
+Flags: 0
+Data: 不过我们是兄妹这件事大家早就知道了，所以这也算是例行公事般的调侃吧。
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x35\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 阳葵,………………,C01a01040006
+
+Type: 0
+Flags: 0
+Data: 我偷偷瞥了一眼阳葵，发现她已经用充满期待的眼神看着我，仿佛在说一切就拜托你了。
+
+Type: 0
+Flags: 2
+Data: 奏介,真拿你没办法……伊东，不好意思，老师不在的时候，你帮忙监考一下
+
+Type: 0
+Flags: 2
+Data: 学生Ｃ,明白了
+
+Type: 0
+Flags: 2
+Data: 奏介,即使提前做完了，也别忘了检查。还有……
+
+Type: 0
+Flags: 2
+Data: 学生Ａ,老师，这些我们大概都懂啦。比起这个，小阳葵还在等您呢？快带她过去吧
+
+Type: 0
+Flags: 2
+Data: 奏介,哦、哦哦。总之，别给其他班级添麻烦啊
+
+Type: 0
+Flags: 0
+Data: 我把后面的事托付给了班委，然后将视线转向阳葵。
+
+Type: 0
+Flags: 2
+Data: 奏介,……浮间，还能站起来吗？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x34\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 阳葵,是、是的。我没事……的,C01a01040007
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x38\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 阳葵,呀……？,C01a01040008
+
+Type: 0
+Flags: 2
+Data: 奏介,喔唷……
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x38\x2F\x33\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 0
+Data: 慢慢站起来的阳葵，脚下一个不稳，摇摇晃晃的。我连忙扶住了她的身体。
+
+Type: 0
+Flags: 0
+Data: 单看这副模样，就像是发高烧导致身体很不舒服……在外人眼中大概就是如此吧。
+
+Type: 0
+Flags: 2
+Data: 奏介,慢慢来就好
+
+Type: 0
+Flags: 0
+Data: 多亏了她这副样子，我扶着她的身体也没有人会感到奇怪，这可真是帮大忙了。
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x35\x2F\x33\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,………………,C01a01040009
+
+Type: 0
+Flags: 0
+Data: 被她紧紧握住的手滚烫无比，仿佛在告诉我她正处于发情状态。
+
+Type: 0
+Flags: 0
+Data: 就这样，我们悄悄地离开了教室。
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x63\x65\x6E\x65\x5F\x65\x6E\x64
+
+Type: 16
+Flags: 3
+Data: 
+

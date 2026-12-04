@@ -1,0 +1,221 @@
+TMRHIRO-SRP-TEXT/4
+Encoding: GBK
+HeaderCount: 54
+ParsedCount: 54
+
+Type: 80
+Flags: 20
+Data: \x07\x00
+
+Type: 80
+Flags: 21
+Data: 我又冒出这种念头了……
+
+Type: 48
+Flags: 200
+Data: \x00\x00\x0F\x27\x53\x45\x5F\x61\x30\x36\x5F\x30\x31\x30\x31
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x34
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x30\x35\x30\x30\x5F\x62
+
+Type: 0
+Flags: 2
+Data: 奏介,好了，那么今天就到这里。记得要好好复习哦—
+
+Type: 48
+Flags: 202
+Data: 
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x69\x74\x65\x6E\x5F\x6B\x69\x72\x69\x6B\x61\x65
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x30\x37\x30\x30\x5F\x62
+
+Type: 0
+Flags: 2
+Data: 奏介,呼……这样一来，下午的课就上完了。离放学还有一个小时吗
+
+Type: 0
+Flags: 2
+Data: 奏介,要准备明天的小测验……之后还有文化祭要用的材料要搬进来来着。还挺忙的啊
+
+Type: 0
+Flags: 0
+Data: 我这种新来的老师，在学院里就是最底层的。各种杂务一下子就轮到我头上，刚处理完一件，下一件马上就来了。
+
+Type: 0
+Flags: 2
+Data: 奏介,嘛，工作工作……就这样吧
+
+Type: 0
+Flags: 2
+Data: 奏介,……咦，阳葵？
+
+Type: 0
+Flags: 0
+Data: 我走到教职工办公室前，发现阳葵正坐立不安地东张西望着。
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x38\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 阳葵,啊，哥哥……！我找你半天了～,C01a00070001
+
+Type: 0
+Flags: 2
+Data: 奏介,啊—……是老师才对。虽然我平时也直呼你的名字确实不太好……所以，有什么事吗？
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x38
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x35\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯……那个，其实……又，开、开始了……,C01a00070002
+
+Type: 0
+Flags: 2
+Data: 奏介,开始了？……难道说，又是那个……？
+
+Type: 0
+Flags: 3
+Data: 阳葵,那个……嗯、嗯……胸部……,C01a00070003
+
+Type: 0
+Flags: 2
+Data: 奏介,不是吧……原来不是一次性的啊……
+
+Type: 0
+Flags: 0
+Data: 我本以为只是一次性的，看来是我想得太简单了。
+
+Type: 0
+Flags: 2
+Data: 奏介,有什么症状吗？没有感觉不舒服之类的吧？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x34\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 阳葵,那倒是还好……但是，完全冷静不下来……和上次的感觉差不多……,C01a00070004
+
+Type: 0
+Flags: 2
+Data: 奏介,……也就是说
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x31\x33
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x35\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 阳葵,那个，哥哥……我能再拜托你一次吗？,C01a00070005
+
+Type: 0
+Flags: 2
+Data: 奏介,你说的拜托……就是那个，要挤出来……对吧
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x34\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯……不、不行……吗？,C01a00070006
+
+Type: 0
+Flags: 0
+Data: 看到我脸上微妙的表情，阳葵向上看着我，眼眶也湿润了。
+
+Type: 0
+Flags: 2
+Data: 奏介,怎、怎么会不行呢。啊……不过，不能马上就……你大概能忍耐多久？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x35\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯……还不要紧。毕竟还有一节课……只要哥哥你肯帮我，我会好好等着你的,C01a00070007
+
+Type: 0
+Flags: 2
+Data: 奏介,是、是吗。那你就再忍耐一小时吧。放学后我马上就去接你……这样可以吗？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x31\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯……谢谢你，哥哥……我等着你呢,C01a00070008
+
+Type: 0
+Flags: 2
+Data: 奏介,嗯。不过，万一身体不舒服了，不用等我，要马上告诉别人，知道吗？
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯，我知道了,C01a00070009
+
+Type: 0
+Flags: 2
+Data: 奏介,好，真是个好孩子。那么，待会儿见了
+
+Type: 32
+Flags: 200
+Data: \x01\x00\x00
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x34
+
+Type: 0
+Flags: 0
+Data: 定下约定后，阳葵看起来松了口气，走回了教室。
+
+Type: 0
+Flags: 2
+Data: 奏介,唔嗯……我又答应下来了……
+
+Type: 0
+Flags: 0
+Data: 一想到又要进行那侵蚀我理性的榨乳，脸上便不由自主地发烫。
+
+Type: 0
+Flags: 2
+Data: 奏介,不，不过这也是为了阳葵……总之，趁现在把能做的事都做完！
+
+Type: 0
+Flags: 0
+Data: 我小声地喊了一下，接着呼地吐出一口气，重新鼓起了干劲。
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x63\x65\x6E\x65\x5F\x65\x6E\x64
+
+Type: 16
+Flags: 3
+Data: 
+

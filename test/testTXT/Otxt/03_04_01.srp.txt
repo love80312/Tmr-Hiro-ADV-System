@@ -1,0 +1,341 @@
+TMRHIRO-SRP-TEXT/4
+Encoding: GBK
+HeaderCount: 84
+ParsedCount: 84
+
+Type: 80
+Flags: 20
+Data: \x30\x01
+
+Type: 80
+Flags: 21
+Data: 传授秘诀时间
+
+Type: 48
+Flags: 200
+Data: \x00\x00\x0F\x27\x53\x45\x5F\x30\x30\x35
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x34
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x30\x37\x30\x30\x5F\x62
+
+Type: 0
+Flags: 0
+Data: 放学后，是学生们打扫校园的时间。
+
+Type: 0
+Flags: 0
+Data: 各个班级都有值日生，轮流打扫指定区域。
+
+Type: 0
+Flags: 0
+Data: 我现在的工作，就是监督他们打扫。
+
+Type: 0
+Flags: 0
+Data: ……话虽如此，也并不是要指导他们怎么打扫，说白了就是到处看看有没有人偷懒，有没有好好打扫。
+
+Type: 0
+Flags: 0
+Data: 我为了巡视在走廊上走着，正好看到四个拿着扫帚的女生。
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x69\x74\x65\x6E\x5F\x6B\x69\x72\x69\x6B\x61\x65
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x31\x30
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x30\x37\x30\x30\x5F\x62
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x33\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x31\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 2
+Data: 奏介,……这不是澪吗？
+
+Type: 0
+Flags: 0
+Data: 其中一人是澪……这倒没什么。但她们把打扫的事完全抛在脑后，似乎正聊得热火朝天。
+
+Type: 0
+Flags: 2
+Data: 奏介,哎呀哎呀……真没办法啊
+
+Type: 0
+Flags: 0
+Data: 虽然知道自己要当恶人，但也必须提醒她们一下。
+
+Type: 0
+Flags: 0
+Data: 我心想不能说得太难听，就随便提醒一句好了。我一边这么想着一边走近她们。
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x33\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x37\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 澪,诶，不会吧！然后就做了！？,C03a03040001
+
+Type: 0
+Flags: 2
+Data: 女孩Ａ,嘘——！小澪，你声音太大了啦！
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x33\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x35\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 澪,哇哇哇，抱歉抱歉……那、那个，怎么样？做了吗？,C03a03040002
+
+Type: 0
+Flags: 2
+Data: 女孩Ａ,那个……大概吧…………
+
+Type: 0
+Flags: 2
+Data: 女孩Ｂ,什么啊，什么叫大概啊，干嘛说得这么不清不楚的
+
+Type: 0
+Flags: 2
+Data: 女孩Ａ,那个……是做了哦？做是做了，但是……我不知道那样算不算好……
+
+Type: 0
+Flags: 2
+Data: 女孩Ｃ,什么意思？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x33\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x39\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 澪,什么，难道说进错地方了？,C03a03040003
+
+Type: 0
+Flags: 2
+Data: 女孩Ａ,不是啦——！那个……所以说，那个……就是很快就结束了，我都有点没搞明白……
+
+Type: 0
+Flags: 2
+Data: 女孩Ｃ,很快是多快？只进去个头然后５秒之类的
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x33\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x37\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 澪,秒杀嘛！,C03a03040004
+
+Type: 0
+Flags: 2
+Data: 女孩Ａ,才、才没那么快啦！但是，根本就不是那么回事……
+
+Type: 0
+Flags: 0
+Data: 她们聊的，似乎是比较早熟的女孩子之间才会聊的，那种Ｈ相关的话题。
+
+Type: 0
+Flags: 2
+Data: 奏介,这时间点可真不凑巧啊……
+
+Type: 0
+Flags: 0
+Data: 就算我若无其事地提醒她们，也可能会招来不必要的盘问……应该说，正因为实际听到了内容，所以才更加尴尬。
+
+Type: 0
+Flags: 2
+Data: 女孩Ｂ,啊，那个，难道是那个吗？你看，呃，就是那个很快就出来的……那个、那个
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x33\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x32\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 澪,早泄？,C03a03040005
+
+Type: 0
+Flags: 2
+Data: 女孩Ｂ,对对对，就是那个！小澪果然很懂嘛
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x33\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x39\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 澪,哼哼，我可没有疏于研究哦。不过，果然还是比不过有经验的人呢，来—快点一五一十地招了！,C03a03040006
+
+Type: 0
+Flags: 2
+Data: 女孩Ａ,啊……不，与其说是出来了……那个，没出来就……好像变小了……那个
+
+Type: 0
+Flags: 2
+Data: 女孩Ｃ,哎，那个……难道说……
+
+Type: 0
+Flags: 2
+Data: 女孩Ａ,不是的，他好像很紧张！所以呢，那个……根本就没进行下去……
+
+Type: 0
+Flags: 2
+Data: 女孩Ｂ,那……会不会痛之类的……？
+
+Type: 0
+Flags: 2
+Data: 女孩Ａ,我也不太……清楚
+
+Type: 0
+Flags: 2
+Data: 女孩Ｃ,也就是说，那个……？因为太紧张，在做之前就萎了？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x33\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x34\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 澪,哇啊，那样啊……不过，感觉他会很失落吧,C03a03040007
+
+Type: 0
+Flags: 2
+Data: 女孩Ａ,啊，所以……我就一直安慰他……说没关系……那个，还亲了很多次……
+
+Type: 0
+Flags: 2
+Data: 女孩Ｂ,呀—！搞什么嘛！结果不还是在秀恩爱嘛—！
+
+Type: 0
+Flags: 2
+Data: 女孩Ｃ,总～觉得，狗粮都吃撑了。是是是，是我们这些听的人太傻了，行了吧—？
+
+Type: 0
+Flags: 2
+Data: 女孩Ａ,真是的—！是大家说想听，我才说的嘛—！
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x33\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x39\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 澪,好啦好啦—，之后要是有什么新进展，还请务必再联系我们哦……,C03a03040008
+
+Type: 0
+Flags: 2
+Data: 女孩Ａ,唔—，人家这边也受到了不小的打击，你们就不能稍微关心一下我吗？
+
+Type: 0
+Flags: 2
+Data: 女孩Ｂ,哦—乖啦乖啦，不要因为这次就气馁了，下次再接再厉哦？
+
+Type: 0
+Flags: 2
+Data: 女孩Ａ,你这绝对不是在关心我吧—！
+
+Type: 48
+Flags: 200
+Data: \x00\x00\x0F\x27\x53\x45\x5F\x61\x30\x36\x5F\x30\x31\x30\x31
+
+Type: 0
+Flags: 2
+Data: 女孩Ｃ,啊，糟了！铃声响了！得赶紧继续打扫才行！
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x33\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x31\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 澪,嗯，我们快点把垃圾收一下吧。啊，我去把垃圾桶拿过来,C03a03040009
+
+Type: 32
+Flags: 200
+Data: \x01\x00\x00
+
+Type: 0
+Flags: 2
+Data: 奏介,………………
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x69\x74\x65\x6E\x5F\x6B\x69\x72\x69\x6B\x61\x65
+
+Type: 0
+Flags: 0
+Data: 我看着她们以铃声为契机重新开始打扫，然后悄悄地离开了现场。
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x31\x30
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x30\x37\x30\x30\x5F\x62
+
+Type: 0
+Flags: 2
+Data: 奏介,…………总觉得，把事情的来龙去脉都听到了
+
+Type: 0
+Flags: 0
+Data: 我虽然不是有意偷听，但那确实是女生之间相当赤裸裸的对话。
+
+Type: 0
+Flags: 2
+Data: 奏介,总觉得我当学生的时候，完全没有这种事啊……
+
+Type: 0
+Flags: 0
+Data: 嘛……不过考虑到我自己正在做的事，会发生那种程度的事确实也不足为奇。
+
+Type: 0
+Flags: 2
+Data: 奏介,话又说回来……
+
+Type: 0
+Flags: 0
+Data: 总感觉澪刚才听那个过来人说话听得相当认真。希望她别学到什么奇怪的知识，又想些有的没的……
+
+Type: 0
+Flags: 2
+Data: 奏介,只是……有一件事可以说的是……
+
+Type: 0
+Flags: 0
+Data: 虽然我不知道她的交往对象是谁，但自己的事被如此赤裸裸地讲出来……该怎么说呢，还真有点同情他。
+
+Type: 0
+Flags: 0
+Data: 要是同班同学的话，那长相大家也都知道，可他本人大概还对自己成了别人谈资一事浑然不觉吧……
+
+Type: 0
+Flags: 2
+Data: 奏介,下次能顺利点就好了啊……虽然这话由我这个当老师的来说有点不合适
+
+Type: 0
+Flags: 0
+Data: 我不禁对那个素未谋面的男生感同身受，同时动身返回了办公室。
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x63\x65\x6E\x65\x5F\x65\x6E\x64
+
+Type: 16
+Flags: 3
+Data: 
+

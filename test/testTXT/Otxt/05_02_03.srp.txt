@@ -1,0 +1,1169 @@
+TMRHIRO-SRP-TEXT/4
+Encoding: GBK
+HeaderCount: 291
+ParsedCount: 291
+
+Type: 80
+Flags: 20
+Data: \xFD\x01
+
+Type: 80
+Flags: 21
+Data: 我们跨越了老师与学生的关系
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x37
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x31\x33\x30\x30\x5F\x62
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x32\x61\x5F\x30\x33\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x35\x2F\x2D\x32\x30\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 2
+Data: 奏介,……嘛，看来没那么容易平复下来啊……
+
+Type: 0
+Flags: 3
+Data: 结月,对不起……明明才刚让你射了那么多，真是过意不去……,C02a05090001
+
+Type: 0
+Flags: 2
+Data: 奏介,哈哈……虽然你特地帮我清理干净了，但看来还得再加把劲才行啊？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x32\x61\x5F\x30\x33\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x34\x2F\x2D\x32\x30\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 结月,你、你不要紧……吗？,C02a05090002
+
+Type: 0
+Flags: 2
+Data: 奏介,这算什么……我可是个什么样的男人，结月你最清楚了吧？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x32\x61\x5F\x30\x33\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x37\x2F\x2D\x32\x30\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 结月,啊……哥、哥哥……之前……,C02a05090003
+
+Type: 0
+Flags: 0
+Data: 我那本已快要平复的胯下转眼间再次鼓胀起来，结月见状羞红了脸。
+
+Type: 0
+Flags: 0
+Data: 这是当然的。这么可爱的结月主动索求，我怎么可能没有反应呢。
+
+Type: 0
+Flags: 2
+Data: 奏介,怎么办呢……要就这样……继续吗？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x32\x61\x5F\x30\x33\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x35\x2F\x2D\x32\x30\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 结月,啊……那个，既然如此……呃，请来这边……,C02a05090004
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x69\x74\x65\x6E\x5F\x6B\x69\x72\x69\x6B\x61\x65
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x37
+
+Type: 32
+Flags: 0
+Data: \x08\x00\x42\x47\x31\x34\x30\x30\x5F\x62
+
+Type: 0
+Flags: 0
+Data: 在结月的带领下，我从水池边又往里走了一段，来到了一处连接着后山树林的校园边缘。
+
+Type: 0
+Flags: 0
+Data: 这里十分安静，连文化祭的喧嚣都传不到，耳边只有风吹动树枝的沙沙声。
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x32\x61\x5F\x30\x33\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x31\x2F\x2D\x32\x30\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 结月,只要越过这条线……就已经是校园外面了……在这里的话……,C02a05090005
+
+Type: 0
+Flags: 0
+Data: 结月说着，做出了一个在地上画线的动作。
+
+Type: 0
+Flags: 2
+Data: 奏介,呃……到了校园外面，又会怎么样呢……？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x32\x61\x5F\x30\x33\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x32\x2F\x2D\x32\x30\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 结月,只要出了这里……哥哥和我，就不再是老师和学生了……,C02a05090006
+
+Type: 0
+Flags: 2
+Data: 奏介,身份会消失……是吗。但是，哥哥和妹妹的身份可不会变哦？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x32\x61\x5F\x30\x33\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x31\x2F\x2D\x32\x30\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 结月,没关系。因为我们是男人和女人这一点，也不会改变……,C02a05090007
+
+Type: 0
+Flags: 2
+Data: 奏介,……确实如此
+
+Type: 0
+Flags: 0
+Data: 我被她说得莫名信服，便听从结月的话，踏出了校园。
+
+Type: 0
+Flags: 0
+Data: 这里往前是一片茂密的灌木丛。想必是做秘密之事的绝佳场所。
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x32\x61\x5F\x30\x33\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x35\x2F\x2D\x32\x30\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 结月,那么……请抱抱我,C02a05090008
+
+Type: 0
+Flags: 2
+Data: 奏介,欸……抱抱？
+
+Type: 0
+Flags: 0
+Data: 面对因这突如其来的话语而感到困惑的我，结月走了过来——
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x32\x61\x5F\x30\x33\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x38\x2F\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 结月,……抱抱,C02a05090009
+
+Type: 0
+Flags: 0
+Data: 她仿佛回到了小时候一般，可爱地向我撒娇。
+
+Type: 0
+Flags: 2
+Data: 奏介,真是的，结月还是这么爱撒娇……来，过来吧
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x32\x61\x5F\x30\x33\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x32\x2F\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 结月,好的……嗯，拜托你了……,C02a05090010
+
+Type: 0
+Flags: 0
+Data: 因她的可爱而心跳加速，我将结月拥入了怀中。
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x31\x34
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x30\x33
+
+Type: 48
+Flags: 300
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x49\x5F\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 结月,哈……嗯嗯嗯……！,C02a05090011
+
+Type: 0
+Flags: 0
+Data: 噗嗤一声我们再次结合，她的体内依旧满是滚烫的泥泞。
+
+Type: 0
+Flags: 2
+Data: 奏介,呼……这下，就顶到最深处了啊
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 结月,哈……嗯……哈……咿、啊啊……又被撑开了～……嗯哼……,C02a05090012
+
+Type: 0
+Flags: 0
+Data: 感受着穴口被撑开的触感，结月似乎还沉浸在方才的余韵中，表情渐渐变得迷离。
+
+Type: 0
+Flags: 2
+Data: 奏介,有好好地……在感受吗，结月？
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 结月,嗯……哥哥的肉棒……好舒服……,C02a05090013
+
+Type: 0
+Flags: 2
+Data: 奏介,啊……欸……叫我哥哥……结月？
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 结月,啊……那个，是……之前在浴室里做的时候……感觉有点回到那时候了……啊、那个时候，我真的好开心……,C02a05090014
+
+Type: 0
+Flags: 2
+Data: 奏介,啊，那时候的结月确实很可爱。不，你平时当然也很可爱哦？不过，该怎么说呢，感觉你就像是回到了过去一样
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 结月,所、所以……我就想试试看……可以吗？哥、哥……,C02a05090015
+
+Type: 0
+Flags: 2
+Data: 奏介,怎么可能不行。我要停不下来了哦……结月……
+
+Type: 48
+Flags: 301
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x50\x5F\x31\x30\x32
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x32\x5F\x49\x30\x32\x5F\x41
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x30\x33
+
+Type: 0
+Flags: 3
+Data: 结月,嗯啊！咿、哈、嗯唔、哥哥……啊、好厉害、好舒服！,C02a05090016
+
+Type: 0
+Flags: 0
+Data: 被她那过于可爱的模样添了一把火，我心无旁骛地凭着本能，在结月的穴内猛烈挺动。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 结月,啊啊、嗯、好舒……服……啊啊、哥哥的……肉……棒！,C02a05090017
+
+Type: 0
+Flags: 0
+Data: 大量的爱液源源不断地涌出，就连之前射进去的精液也黏稠地从结合处溢了出来。
+
+Type: 0
+Flags: 2
+Data: 奏介,结月的里面也……太棒了。从小穴里流出来的淫水……看我把它全都给搅出来
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 结月,哈、啊啊、嗯！那个……嗯、但是，精液……太、太浪费了……那个……,C02a05090018
+
+Type: 0
+Flags: 2
+Data: 奏介,没关系，就算溢出来一点，我也会再给你注入新的来补上
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x30\x34
+
+Type: 0
+Flags: 3
+Data: 结月,啊……嗯、新的……再来一次……哈、嗯嗯、好、好的～,C02a05090019
+
+Type: 0
+Flags: 2
+Data: 奏介,为此，得让你越来越舒服才行。来……感受一下……结月
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x32\x5F\x49\x31\x32\x5F\x41
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x30\x33
+
+Type: 0
+Flags: 3
+Data: 结月,嗯、啊、好舒服……被哥哥的、肉棒……在小穴里搅动着、好舒服！,C02a05090020
+
+Type: 0
+Flags: 0
+Data: 我越是毫不停歇地挺动腰部，大量的淫水就越是源源不断地从我们结合的地方溢出来。
+
+Type: 0
+Flags: 0
+Data: 我借着这股润滑，抽送得更加炽热、激烈，要让结月的肉壁记住我肉棒的形状。
+
+Type: 0
+Flags: 2
+Data: 奏介,这就是我肉棒的感觉……结月小穴的形状……我也牢牢记住了……
+
+Type: 48
+Flags: 301
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x50\x5F\x31\x30\x33
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x32\x5F\x49\x31\x33\x5F\x41
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 结月,哈……嗯嗯、我也……把哥哥肉棒的形状……记住了……啊、哈、这种感觉……绝对不会忘记！,C02a05090021
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x35
+
+Type: 0
+Flags: 0
+Data: 我越是深入研磨，结月的肉壁就缠得越紧，甚至像是要吸住一般，紧绞着我的龟头。
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x34
+
+Type: 0
+Flags: 2
+Data: 奏介,结月……嗯咕……要来了……可以的吧……？
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x33
+
+Type: 0
+Flags: 3
+Data: 结月,哈……我想要、的……在危险期的小穴里……哥哥的精液……给我好多、在里面……！,C02a05090022
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x32
+
+Type: 0
+Flags: 0
+Data: 我紧紧地抓住她的双腿，结月则用力地把子宫迎了上来。
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x31
+
+Type: 0
+Flags: 0
+Data: 我没有抗拒那股缓缓扩散的灼热感，就这么在结月的深处射精了。
+
+Type: 32
+Flags: 510
+Data: \x00\x2D
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x79\x61\x73\x65\x69
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x30\x37
+
+Type: 0
+Flags: 3
+Data: 结月,嗯嗯……！哈……啊、啊啊啊……好烫，进来了……进到里面了……,C02a05090023
+
+Type: 0
+Flags: 0
+Data: 结月更加用力地收紧了交缠的双腿，因精液流入的触感而呻吟。
+
+Type: 0
+Flags: 0
+Data: 随着她身体的摇曳，她的蜜唇也跟着抽动着，我也自然而然地呼出了一口气。
+
+Type: 0
+Flags: 2
+Data: 奏介,里面……在蠕动。是想要宝宝的小穴呢……
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x30\x38
+
+Type: 0
+Flags: 3
+Data: 结月,嗯……我想要哥哥的宝宝……请一定要让我怀孕……,C02a05090024
+
+Type: 0
+Flags: 0
+Data: 听了她毫不犹豫的话，我也下定决心，继续动作。
+
+Type: 48
+Flags: 301
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x50\x5F\x32\x30\x31
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x32\x5F\x49\x31\x31\x5F\x41
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x30\x36
+
+Type: 0
+Flags: 3
+Data: 结月,嗯、哈、啊、好烫……嗯、肉棒……这样深深地顶进来，感觉好厉害……嗯哈……,C02a05090025
+
+Type: 0
+Flags: 0
+Data: 我晃动着腰，咕啾地搅动着刚射入的精液，时而像是要刮出来，时而又像是要涂抹进去，搅得里面的淫水飞溅。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x30\x37
+
+Type: 0
+Flags: 3
+Data: 结月,啊、噫、啊、啊啊……嗯咕……啊、嗯嗯！,C02a05090026
+
+Type: 0
+Flags: 0
+Data: 结月一边喘息，一边为了贪图更多的快感，用力地收紧了子宫。
+
+Type: 48
+Flags: 301
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x50\x5F\x32\x30\x32
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x32\x5F\x49\x31\x32\x5F\x41
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x30\x36
+
+Type: 0
+Flags: 3
+Data: 结月,我能做的……就只有这种事了……哥哥也，再多……用肉棒顶进来……嗯嗯！,C02a05090027
+
+Type: 0
+Flags: 0
+Data: 她的胸部随之摇晃，腰部也激烈地上下起伏着。
+
+Type: 0
+Flags: 0
+Data: 我们的结合处滴滴答答地流下汁液，结月为了与我贴得更紧，也将嘴唇凑了过来。
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x46\x5F\x30\x32\x5F\x4B\x30\x34\x5F\x41
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x31\x31
+
+Type: 0
+Flags: 3
+Data: 结月,哈……嗯唔，嗯啾……哈……嗯唔……啧……舔……唔……,C02a05090028
+
+Type: 0
+Flags: 2
+Data: 奏介,好熟练啊结月……舌头……再多缠上来些……嗯唔，唔……噗……
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x31\x32
+
+Type: 0
+Flags: 3
+Data: 结月,哈咿……接吻也，好舒服……身体要融化了……嗯哈……好下流啊……,C02a05090029
+
+Type: 0
+Flags: 2
+Data: 奏介,啊啊，真下流啊……不过，结月的小穴……感觉真的好棒
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x31\x30
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x35
+
+Type: 0
+Flags: 3
+Data: 结月,哈啊……能被哥哥夸奖，我也好开心……请给我……小穴，还想被干得更多～,C02a05090030
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x31\x31
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x34
+
+Type: 0
+Flags: 3
+Data: 结月,哈……嗯啊、啊啊、好烫……又要去了……我……小穴要去了……！,C02a05090031
+
+Type: 48
+Flags: 301
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x50\x5F\x32\x30\x33
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x32\x5F\x49\x31\x33\x5F\x41
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x30\x36
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x33
+
+Type: 0
+Flags: 0
+Data: 我能感觉到，她那细微的颤抖，也传到了我抱着她的后背上。
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x32
+
+Type: 0
+Flags: 2
+Data: 奏介,结月……我要射了……就这样再来一次！
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x31
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x30\x37
+
+Type: 0
+Flags: 3
+Data: 结月,咿呀、好的……请给我……小穴、快让我怀孕啊！,C02a05090032
+
+Type: 32
+Flags: 510
+Data: \x00\x2D
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x79\x61\x73\x65\x69
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x31\x35
+
+Type: 0
+Flags: 3
+Data: 结月,嗯咕呜呜呜呜呜嗯！,C02a05090033
+
+Type: 0
+Flags: 0
+Data: 再次注入的精液，让她的身体一阵阵地痉挛着。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x31\x34
+
+Type: 0
+Flags: 3
+Data: 结月,哈啊……啊、呼……是内射……啊啊啊，我要融化了……,C02a05090034
+
+Type: 0
+Flags: 2
+Data: 奏介,呵呵，你的声音听起来真的像要融化了一样。来，要不要换个口味？
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x46\x5F\x30\x32\x5F\x4B\x30\x32\x5F\x41
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x31\x38
+
+Type: 0
+Flags: 3
+Data: 结月,我、我要……嗯、亲亲……嗯、舔……唔……舔……,C02a05090035
+
+Type: 0
+Flags: 0
+Data: 我张开嘴啊—地一声伸出舌头，结月便如磁石般吸了上来，湿滑地将自己的舌头缠了上来。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x32\x30
+
+Type: 0
+Flags: 3
+Data: 结月,舔、吧唧……嗯啾……嗯哈……哥哥的口水……请让我再多喝一些……唔嗯舔……,C02a05090036
+
+Type: 0
+Flags: 2
+Data: 奏介,唔嗯……那好，就和结月的交换吧。也让我喝一点……嗯滋……
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x46\x5F\x30\x32\x5F\x4B\x30\x33\x5F\x41
+
+Type: 0
+Flags: 0
+Data: 为了不输给下半身的结合，我们不知疲倦地持续交换着彼此的唾液。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x31\x39
+
+Type: 0
+Flags: 3
+Data: 结月,唔嗯……嗯喏、哈啊啊、好不可思议……这样的、亲吻……居然会这么舒服……,C02a05090037
+
+Type: 0
+Flags: 2
+Data: 奏介,亲吻本来就是很舒服的事情啊。更何况，互相喜欢的人之间就更是如此了
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x46\x5F\x30\x32\x5F\x4B\x30\x34\x5F\x41
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x31\x38
+
+Type: 0
+Flags: 3
+Data: 结月,啊……啊嗯、哈咿……喜欢……最喜欢哥哥了……～,C02a05090038
+
+Type: 0
+Flags: 0
+Data: 在确认了彼此的心意之后，我们愈发沉醉在亲吻之中。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x32\x30
+
+Type: 0
+Flags: 3
+Data: 结月,嗯、呼……啾噗……噜噗、嗯……哈、嗯呼……啊啊，身体……感觉轻飘飘的……,C02a05090039
+
+Type: 0
+Flags: 2
+Data: 奏介,接下来会更舒服的哦……因为我会继续射在里面的……
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x31\x39
+
+Type: 0
+Flags: 3
+Data: 结月,嗯哈……好开心……嗯嗯、我也会……嗯啾、努力夹紧哥哥的……,C02a05090040
+
+Type: 48
+Flags: 301
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x50\x5F\x33\x30\x32
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x32\x5F\x4F\x31\x32\x5F\x41
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x31\x35
+
+Type: 0
+Flags: 0
+Data: 她的双腿紧紧地缠了上来，小穴里一阵阵灼热的蠕动持续冲击着我的肉棒。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x31\x36
+
+Type: 0
+Flags: 3
+Data: 结月,嗯、唔、哈、嗯嗯……你、你感觉到了吗？首先，这里是肉棒的前端……嗯咻,C02a05090041
+
+Type: 0
+Flags: 2
+Data: 奏介,嗯、啊啊……结月的黏液贴上来了
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x31\x34
+
+Type: 0
+Flags: 3
+Data: 结月,然后……这、这里是中间……嗯嗯……！,C02a05090042
+
+Type: 0
+Flags: 2
+Data: 奏介,哦、哦哦……真的。茎干的部分，传来了滑腻的感觉……
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x31\x36
+
+Type: 0
+Flags: 3
+Data: 结月,还有……这里……洞口的……附近，根部……嗯咕……！,C02a05090043
+
+Type: 0
+Flags: 2
+Data: 奏介,呜……确、确实是根部……好厉害啊，结月……你是什么时候学会这招的……
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x31\x33
+
+Type: 0
+Flags: 3
+Data: 结月,是、是想象练习……在浴室里，把手指放进去……就稍微……练习了一下……,C02a05090044
+
+Type: 0
+Flags: 2
+Data: 奏介,哦哦……总觉得一想象那个练习的场景，我就更兴奋了……
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x31\x34
+
+Type: 0
+Flags: 3
+Data: 结月,不、不行的！那个……我绝对不会让你看的！,C02a05090045
+
+Type: 0
+Flags: 2
+Data: 奏介,嘛，不过……比起让我看，我还是更希望你对我做
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x31\x36
+
+Type: 0
+Flags: 3
+Data: 结月,好的……嗯，我来帮你。哥哥……想要我怎么做呢？,C02a05090046
+
+Type: 0
+Flags: 0
+Data: 与其说是回应我的要求，结月更像是迫不及待地想要展示自己特训的成果。
+
+Type: 0
+Flags: 2
+Data: 奏介,果然……还是顶端吧。该说是被结月的小穴夹着的感觉特别强烈吗……
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x31\x35
+
+Type: 0
+Flags: 3
+Data: 结月,好、好的……是顶端呢。嗯……现在就……嗯，咕唔……！,C02a05090047
+
+Type: 0
+Flags: 0
+Data: 她对我的要求点点头，结月那精准的紧缩感立刻就传到了我的肉棒上。
+
+Type: 0
+Flags: 2
+Data: 奏介,哦、哦哦……这可真是……
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x31\x36
+
+Type: 0
+Flags: 3
+Data: 结月,嗯……呵呵，我可以……把哥哥的弱点……好好地……紧紧夹住哦……哈……嗯哼,C02a05090048
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x31\x33
+
+Type: 0
+Flags: 3
+Data: 结月,不、不过……这招……是有弱点的……嗯，唔……,C02a05090049
+
+Type: 0
+Flags: 2
+Data: 奏介,弱点……？看起来很完美啊……
+
+Type: 48
+Flags: 301
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x50\x5F\x33\x30\x31
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x32\x5F\x4F\x30\x31\x5F\x41
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x31\x34
+
+Type: 0
+Flags: 3
+Data: 结月,那个……我、我也会……感觉太强烈了……腰、腰上……使不出力气……哈……啊嗯……啊、嗯啊啊……～,C02a05090050
+
+Type: 0
+Flags: 0
+Data: 她脸上得意的神情一瞬间就软了下来，变得迷离而无力，口中也漏出了可爱的喘息声。
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x35
+
+Type: 0
+Flags: 2
+Data: 奏介,就算不能持续太久……也非常舒服哦，结月。就这样接吻，一起高潮吧……
+
+Type: 48
+Flags: 301
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x50\x5F\x33\x30\x33
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x46\x5F\x30\x32\x5F\x4B\x30\x34\x5F\x41
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x31\x39
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x34
+
+Type: 0
+Flags: 3
+Data: 结月,哈咿！要高潮了……嗯嗯，和哥哥一起……嗯嗯，啾……嗯呼……,C02a05090051
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x33
+
+Type: 0
+Flags: 0
+Data: 她对我的话点点头，一边忘情地吸吮着我的嘴唇，一边收紧了小穴。
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x32
+
+Type: 0
+Flags: 2
+Data: 奏介,我要射了……结月……给我好好地吞下去
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x31\x38
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 结月,我要吞下去……啊啊，嗯嗯……哥哥的宝宝的种子……我全都要吞下去！,C02a05090052
+
+Type: 32
+Flags: 510
+Data: \x00\x2D
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x79\x61\x73\x65\x69
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x32\x33
+
+Type: 0
+Flags: 3
+Data: 结月,嗯啊啊啊啊啊！咿……嗯嗯嗯嗯……！,C02a05090053
+
+Type: 0
+Flags: 0
+Data: 精液再次注入子宫的触感，让结月在绝顶中猛地一颤，她一边亲吻着我，一边闭上了眼睛。
+
+Type: 0
+Flags: 2
+Data: 奏介,嗯嗯……因为我正堵着你的嘴唇……啾……嗯嗯，所以不用客气，尽情地高潮吧……唔嗯……
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x32\x32
+
+Type: 0
+Flags: 3
+Data: 结月,哈……咿……嗯嗯，啾……要去了……小穴，要去了啊啊啊……嗯啊啊……,C02a05090054
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x46\x5F\x30\x32\x5F\x4B\x30\x32\x5F\x41
+
+Type: 48
+Flags: 301
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x50\x5F\x33\x30\x30
+
+Type: 0
+Flags: 0
+Data: 身体仍被绝顶的快感所包裹，腰部还在不停地耸动。
+
+Type: 0
+Flags: 0
+Data: 每次晃动，粘稠的爱液都会从结合处溢出，让我现在才意识到自己射出了多少精液。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x32\x34
+
+Type: 0
+Flags: 3
+Data: 结月,啊啊……要流出来了……嗯嗯，哥哥……还、还要……拜托你了……,C02a05090055
+
+Type: 0
+Flags: 2
+Data: 奏介,啊，我知道。别担心，我会好好地再射一次给你的
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x32\x32
+
+Type: 0
+Flags: 3
+Data: 结月,哈、哈咿……射出来……好好地给我播种……拜托了……,C02a05090056
+
+Type: 0
+Flags: 0
+Data: 结月被快感冲昏了头脑，意识有些朦胧，但她还是紧紧地抱住我，让我们贴得更紧了。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x32\x34
+
+Type: 0
+Flags: 3
+Data: 结月,再用力点……顶我……嗯嗯，小穴……请尽情地摩擦……,C02a05090057
+
+Type: 0
+Flags: 2
+Data: 奏介,啊，我会一直好好地射在结月里面的。嗯……呼……
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x46\x5F\x30\x32\x5F\x4B\x30\x33\x5F\x41
+
+Type: 48
+Flags: 301
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x50\x5F\x33\x30\x31
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x32\x33
+
+Type: 0
+Flags: 3
+Data: 结月,哈啊、嗯呼、啾……嗯嗯嗯，啊啊……喜欢……～　哥哥……最喜欢你了……～,C02a05090058
+
+Type: 0
+Flags: 2
+Data: 奏介,结月……我也是……啾……你真可爱……
+
+Type: 0
+Flags: 0
+Data: 我们不知疲倦地交换着唾液，交合之处逐渐麻木，仿佛融为了一体。
+
+Type: 0
+Flags: 0
+Data: 虽然我心中想着真想一直这样下去啊……但这种快感终将迎来尽头。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x32\x31
+
+Type: 0
+Flags: 3
+Data: 结月,哈、嗯……啊……嗯啊，啾，嗯啊……哥哥……我……嗯，已经……,C02a05090059
+
+Type: 0
+Flags: 2
+Data: 奏介,嗯……马上就要到最后了……高潮的时候要好好告诉我哦？
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x32\x34
+
+Type: 0
+Flags: 3
+Data: 结月,好的，嗯，我会好好说的……小穴再高潮一次……就快要到了！,C02a05090060
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x46\x5F\x30\x32\x5F\x4B\x30\x34\x5F\x41
+
+Type: 48
+Flags: 301
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x50\x5F\x33\x30\x32
+
+Type: 0
+Flags: 0
+Data: 我意识到我们都已接近极限，仿佛依依不舍般，抽插的势头稍稍减缓。
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x35
+
+Type: 0
+Flags: 0
+Data: 然而，即使动作缓慢，黏膜紧紧吸附的快感也未曾减弱，就这么直接将我们引向了高潮。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x32\x33
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x34
+
+Type: 0
+Flags: 3
+Data: 结月,哈、嗯，啊、啊啊，不行……不行了……我……嗯嗯，已经要，小穴要高潮了……嗯啊啊！,C02a05090061
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x33
+
+Type: 0
+Flags: 2
+Data: 奏介,啊啊，呜嗯，要高潮了……啊，哈啊啊啊嗯，小穴要高潮了啊啊啊啊啊！！
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x7A\x65\x63\x68\x6F\x75
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x32
+
+Type: 0
+Flags: 0
+Data: 结月的身体猛地一颤，向后仰去，发出了高潮的尖叫。
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x31
+
+Type: 0
+Flags: 0
+Data: 我一边尽情品味着结月不断收缩的秘唇带来的感触，一边也将剩余的精液尽数射出。
+
+Type: 32
+Flags: 510
+Data: \x00\x2D
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x79\x61\x73\x65\x69
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x32\x38
+
+Type: 0
+Flags: 3
+Data: 结月,呼……嗯嗯……哈……啊啊啊……嗯……啊啊……好烫……呀……,C02a05090062
+
+Type: 0
+Flags: 0
+Data: 精液流入子宫的触感让结月的身体不住颤抖，她沉浸在深沉的余韵之中。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x32\x37
+
+Type: 0
+Flags: 3
+Data: 结月,嗯……哈……啾噗……嗯嗯，呼……嗯嗯……啊呜……,C02a05090063
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x32\x39
+
+Type: 0
+Flags: 0
+Data: 我吻上她的双唇，献上这不知是第几次的亲吻，然后缓缓地分开。
+
+Type: 0
+Flags: 3
+Data: 结月,哈啊……嗯呼，要是这样怀孕了的话……嗯，我，就算只有我一个人……嗯！,C02a05090064
+
+Type: 0
+Flags: 2
+Data: 奏介,我不会让你一个人的。那是我们二人宝贵的结晶……到那时候，我们一起好好地把它抚养长大吧
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x36\x5F\x31\x30\x32\x38
+
+Type: 0
+Flags: 3
+Data: 结月,嗯……好的……哥哥……最喜欢你了……～,C02a05090065
+
+Type: 0
+Flags: 0
+Data: 我们又吻了一次，结月则一直紧紧地抱着我，直到最后一刻。
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x63\x65\x6E\x65\x5F\x65\x6E\x64
+
+Type: 16
+Flags: 3
+Data: 
+

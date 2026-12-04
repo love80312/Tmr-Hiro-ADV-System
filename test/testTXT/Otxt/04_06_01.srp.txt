@@ -1,0 +1,557 @@
+TMRHIRO-SRP-TEXT/4
+Encoding: GBK
+HeaderCount: 138
+ParsedCount: 138
+
+Type: 80
+Flags: 20
+Data: \x99\x01
+
+Type: 80
+Flags: 21
+Data: 二人独处的采购
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x36
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x31\x35\x30\x30\x5F\x64
+
+Type: 48
+Flags: 200
+Data: \x00\x00\x0F\x27\x53\x45\x5F\x63\x30\x31\x5F\x30\x31\x30\x33
+
+Type: 0
+Flags: 2
+Data: 奏介,喔、是电话吗？那个……咦，是舟渡老师？
+
+Type: 48
+Flags: 200
+Data: \x00\x00\x0F\x27\x53\x45\x5F\x63\x30\x31\x5F\x30\x31\x30\x31
+
+Type: 0
+Flags: 2
+Data: 奏介,喂，您好。我是浮间……
+
+Type: 0
+Flags: 3
+Data: 美姬,啊，喂……浮间老师。这么晚了还打扰您，真不好意思，我是舟渡,C04a04090001
+
+Type: 0
+Flags: 2
+Data: 奏介,不，没关系，舟渡老师。那个，请问有什么事吗？
+
+Type: 0
+Flags: 3
+Data: 美姬,嗯……那个，很抱歉这么突然……您明天有什么安排吗？,C04a04090002
+
+Type: 0
+Flags: 2
+Data: 奏介,欸……明天吗？不，没什么特别的安排……
+
+Type: 0
+Flags: 3
+Data: 美姬,是、是吗！那那那那个……其、其实是！,C04a04090003
+
+Type: 0
+Flags: 2
+Data: 奏介,是、是的
+
+Type: 0
+Flags: 3
+Data: 美姬,那个……在您休息日提出这种请求真的非常不好意思……我想问问您明天能不能帮忙为文化祭采购一些东西……那个……,C04a04090004
+
+Type: 0
+Flags: 2
+Data: 奏介,啊，我还以为什么事呢……嗯，当然可以
+
+Type: 0
+Flags: 0
+Data: 看她那么激动，我还以为是要约我出去约会呢，结果只是工作上的联络而已。
+
+Type: 0
+Flags: 3
+Data: 美姬,啊……真的吗！？太好了……我本来是约好和学生们一起去的，但是大家突然都有事来不了了……,C04a04090005
+
+Type: 0
+Flags: 3
+Data: 美姬,现在就我一个人……那个，要选什么东西，总觉得心里没底……您能来真是帮大忙了！,C04a04090006
+
+Type: 0
+Flags: 2
+Data: 奏介,不不，我也是副班主任，这点小事是应该的……那个，老师您一个人去吗……？
+
+Type: 0
+Flags: 3
+Data: 美姬,是的。那个……所以，就变成只有我们两个人了……,C04a04090007
+
+Type: 0
+Flags: 2
+Data: 奏介,原、原来如此。不，我是说，东西买多了也很麻烦吧。请务必交给我！
+
+Type: 0
+Flags: 3
+Data: 美姬,是、是的，谢谢您！那个……那么，碰头地点就……,C04a04090008
+
+Type: 0
+Flags: 2
+Data: 奏介,嗯，嗯……中午之前，嗯……我明白了
+
+Type: 0
+Flags: 3
+Data: 美姬,突然拜托您这种事，真的非常抱歉。但是，真是帮大忙了……明天，还、还请多多指教了！,C04a04090009
+
+Type: 0
+Flags: 2
+Data: 奏介,啊……我才是……好的，那么，嗯，先这样了
+
+Type: 48
+Flags: 200
+Data: \x00\x00\x0F\x27\x53\x45\x5F\x63\x30\x31\x5F\x30\x31\x30\x32
+
+Type: 0
+Flags: 0
+Data: 挂断电话后，我长长地、深深地呼出了一口气。
+
+Type: 0
+Flags: 0
+Data: 为文化祭采购所需物品……这毫无疑问是作为教师工作的一环。
+
+Type: 0
+Flags: 0
+Data: 不过——在休息日特地两个人单独出门，一起购物……这么一想的话。
+
+Type: 0
+Flags: 2
+Data: 奏介,这……不管怎么说都算是约会……吧？
+
+Type: 0
+Flags: 0
+Data: 管它是不是工作的延伸，都无所谓了。
+
+Type: 0
+Flags: 0
+Data: 心情一下子雀跃起来的我，连忙打开衣柜，开始物色明天要穿的衣服。
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x62\x6C\x61\x63\x6B\x6F\x75\x74\x5F\x6C\x6F\x6E\x67
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x34
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x32\x33\x30\x30\x5F\x62
+
+Type: 0
+Flags: 2
+Data: 奏介,到了，嗯……她果然还没来吧？
+
+Type: 0
+Flags: 0
+Data: 距离约定的碰头时间还有２０分钟。
+
+Type: 0
+Flags: 0
+Data: 我从早上起就手忙脚乱的，但还是比预定时间早了很多到达了目的地。
+
+Type: 0
+Flags: 0
+Data: 虽然妹妹们对我出门采购这个冠冕堂皇的理由露出了些许怀疑的神色，但我说的确实是实话。
+
+Type: 0
+Flags: 0
+Data: 特别是结月，她对我休息日穿成这样去采购……？这件事抱有强烈的怀疑，但我总算是逃过了她的追问。
+
+Type: 0
+Flags: 2
+Data: 奏介,呃，老师要来的话，应该是从那边吧？算了，慢慢等……
+
+Type: 0
+Flags: 3
+Data: ？？？,那、那个……是浮间老师吗？,C04a04090010
+
+Type: 0
+Flags: 0
+Data: 我刚这么想着，背后就传来了搭话声，我连忙转过身去。
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x69\x74\x65\x6E\x5F\x6B\x69\x72\x69\x6B\x61\x65
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x37
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x32\x33\x30\x30\x5F\x62
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x33\x5F\x30\x5F\x31\x5F\x30\x5F\x30\x31\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 2
+Data: 奏介,诶……？啊，是舟渡老师……您也来得好早啊……
+
+Type: 0
+Flags: 3
+Data: 美姬,呵呵，浮间老师您才是呢。没想到您已经到了,C04a04090011
+
+Type: 0
+Flags: 2
+Data: 奏介,哈哈，没什么，我只是因为没什么别的事可做，想着顺便散散步，结果不知不觉就到得太早了……
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x33\x5F\x30\x5F\x31\x5F\x30\x5F\x30\x34\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,是这样吗。我这边因为要准备各种东西，结果有点手忙脚乱的……是不是让您久等了？,C04a04090012
+
+Type: 0
+Flags: 2
+Data: 奏介,没有没有，完全没有！说到底，现在离我们约好的时间还有１５分钟呢？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x33\x5F\x30\x5F\x31\x5F\x30\x5F\x30\x32\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,呵呵……说的也是呢。明明只是帮学生们跑腿，我却不知怎么地这么起劲,C04a04090013
+
+Type: 0
+Flags: 2
+Data: 奏介,哈哈……嘛，就算是跑腿，也算是一起出门嘛
+
+Type: 0
+Flags: 0
+Data: 不过话说回来——
+
+Type: 0
+Flags: 0
+Data: 和平时在学园里看到的装扮果然不同，是一件带着少许荷叶边的可爱衣服。
+
+Type: 0
+Flags: 0
+Data: 平时挽起的短发，今天也垂到了肩头，该怎么说呢……嗯，打扮得很漂亮。
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x33\x5F\x30\x5F\x31\x5F\x30\x5F\x30\x31\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,……怎么了吗？,C04a04090014
+
+Type: 0
+Flags: 2
+Data: 奏介,啊……那个，不……很、很适合您呢……衣服
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x33\x5F\x30\x5F\x31\x5F\x30\x5F\x30\x35\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,诶！？啊，谢谢您……那个，老师您的私服也……非常帅气……哦？,C04a04090015
+
+Type: 0
+Flags: 2
+Data: 奏介,那、那真是谢谢了。不是，我只是觉得不能穿得太不像样了……
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x33\x5F\x30\x5F\x31\x5F\x30\x5F\x30\x33\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,我也是……也、也是这么想的！,C04a04090016
+
+Type: 0
+Flags: 2
+Data: 奏介,…………那个
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x33\x5F\x30\x5F\x31\x5F\x30\x5F\x30\x35\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,………………,C04a04090017
+
+Type: 0
+Flags: 0
+Data: 我原以为只有我一个人紧张，没想到舟渡老师好像也有点紧张。
+
+Type: 0
+Flags: 2
+Data: 奏介,那、那么……虽然时间还早，我们就走吧？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x33\x5F\x30\x5F\x31\x5F\x30\x5F\x30\x31\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,好的,C04a04090018
+
+Type: 48
+Flags: 2
+Data: \xB8\x0B
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x62\x6C\x61\x63\x6B\x6F\x75\x74\x5F\x73\x68\x6F\x72\x74
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x34
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x32\x33\x30\x30\x5F\x62
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x33\x5F\x30\x5F\x31\x5F\x30\x5F\x30\x31\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,配送手续已经办好了。据说可以提前两天送达,C04a04090019
+
+Type: 0
+Flags: 2
+Data: 奏介,这样一来材料的准备就没问题了呢。嗯，零碎的东西之后再买就行……主要的部分算是搞定了
+
+Type: 0
+Flags: 3
+Data: 美姬,是呢，那个……接下来，我们去药妆店吧,C04a04090020
+
+Type: 0
+Flags: 2
+Data: 奏介,药妆店是吧，我明白了。这条街上就有一家
+
+Type: 0
+Flags: 0
+Data: 在和舟渡老师一起购物的过程中，我的紧张感也渐渐缓和下来。我们两人并肩，走向目的地。
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x37
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x33\x5F\x30\x5F\x31\x5F\x30\x5F\x30\x32\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,呵呵呵……总觉得……真的像在约会一样……,C04a04090021
+
+Type: 0
+Flags: 2
+Data: 奏介,诶……？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x33\x5F\x30\x5F\x31\x5F\x30\x5F\x30\x35\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,啊，不不不！那个，我没有别的意思！只是觉得，别人看起来可能会这么想吧……,C04a04090022
+
+Type: 0
+Flags: 2
+Data: 奏介,是、是啊。我也隐约有同样的想法……
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x33\x5F\x30\x5F\x31\x5F\x30\x5F\x30\x38\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,诶……老师也……是吗？,C04a04090023
+
+Type: 0
+Flags: 2
+Data: 奏介,啊，不是，我只是在想在旁人看来会是什么样呢……没什么别的意思
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x33\x5F\x30\x5F\x31\x5F\x30\x5F\x30\x32\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,是、是啊！,C04a04090024
+
+Type: 0
+Flags: 2
+Data: 奏介,…………那个
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x33\x5F\x30\x5F\x31\x5F\x30\x5F\x30\x35\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,………………,C04a04090025
+
+Type: 0
+Flags: 2
+Data: 奏介,总之，我们先把东西……买完吧？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x33\x5F\x30\x5F\x31\x5F\x30\x5F\x30\x32\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,啊，是、是的！好的，我们开始办正事吧！,C04a04090026
+
+Type: 48
+Flags: 2
+Data: \xB8\x0B
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x62\x6C\x61\x63\x6B\x6F\x75\x74\x5F\x73\x68\x6F\x72\x74
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x34
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x32\x34\x30\x30\x5F\x62
+
+Type: 0
+Flags: 2
+Data: 奏介,那个……需要买的东西，你已经清楚了吗？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x33\x5F\x30\x5F\x31\x5F\x30\x5F\x30\x31\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,是的。啊，对了，我这儿有张购物清单。那个……请稍等一下。啊，就是这个,C04a04090027
+
+Type: 0
+Flags: 0
+Data: 她从包里拿出折叠好的便条，逐一确认着清单。
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x33\x5F\x30\x5F\x31\x5F\x30\x5F\x30\x34\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,那个，纸盘、厨房洗洁精、餐巾纸……然后呢，呃……,C04a04090028
+
+Type: 48
+Flags: 1
+Data: 
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x33\x5F\x30\x5F\x31\x5F\x30\x5F\x30\x38\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,…………！？,C04a04090029
+
+Type: 0
+Flags: 0
+Data: 顺着清单往下念的老师，在念到最后一项时，动作突然停住了。
+
+Type: 0
+Flags: 2
+Data: 奏介,……怎么了？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x33\x5F\x30\x5F\x31\x5F\x30\x5F\x30\x38\x2F\x2D\x37\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 0
+Data: 我从僵住的老师身后，探头看向了那张便条。
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x31\x30
+
+Type: 0
+Flags: 2
+Data: 奏介,『餐巾纸』『海绵』『湿纸巾』……还有
+
+Type: 0
+Flags: 2
+Data: 奏介,『避孕套＠美姬老师加油』……？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x33\x5F\x30\x5F\x31\x5F\x30\x5F\x30\x37\x2F\x2D\x37\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 美姬,咿呀啊！？,C04a04090030
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x33\x5F\x30\x5F\x31\x5F\x30\x5F\x30\x35\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,啊，不、不不不不不是的！这、这个是，那个，是班上学生的恶作剧！,C04a04090031
+
+Type: 0
+Flags: 2
+Data: 奏介,……啊、啊啊，是、是的……是恶作剧啊……哈哈，真是一群爱捣蛋的家伙……
+
+Type: 0
+Flags: 3
+Data: 美姬,可、可不是嘛！真是的，真的是……明天，我得好好教训他们一下……,C04a04090032
+
+Type: 0
+Flags: 0
+Data: 虽然她嘴上说着真拿他们没办法，但表情上却完全没有生气的样子。
+
+Type: 0
+Flags: 2
+Data: 奏介,那、那个，舟渡老师。我们继续照着清单买东西吧？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x33\x5F\x30\x5F\x31\x5F\x30\x5F\x30\x38\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,好的……走、走这边！我们走这边吧！,C04a04090033
+
+Type: 0
+Flags: 2
+Data: 奏介,啊、好的好的
+
+Type: 0
+Flags: 0
+Data: 不过，看她那副像是要从摆满了避孕用品的货架区逃跑的样子，怎么看都不像是一点也不在意。
+
+Type: 0
+Flags: 0
+Data: ……我们只好在无比尴尬的气氛中，继续购物了。
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x63\x65\x6E\x65\x5F\x65\x6E\x64
+
+Type: 16
+Flags: 3
+Data: 
+

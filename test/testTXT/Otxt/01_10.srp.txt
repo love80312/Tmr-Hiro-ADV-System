@@ -1,0 +1,273 @@
+TMRHIRO-SRP-TEXT/4
+Encoding: GBK
+HeaderCount: 67
+ParsedCount: 67
+
+Type: 80
+Flags: 20
+Data: \x70\x00
+
+Type: 80
+Flags: 21
+Data: 阳葵·文化节的约定
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x35
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x30\x35\x30\x30\x5F\x64
+
+Type: 0
+Flags: 0
+Data: 文化节一天天临近，今天是在班主任的允许下，留校进行准备工作的日子。
+
+Type: 0
+Flags: 2
+Data: 奏介,喂—，还有３０分钟哦—。差不多该准备收拾东西了哦？
+
+Type: 0
+Flags: 2
+Data: 学生Ａ,好—
+
+Type: 0
+Flags: 2
+Data: 奏介,哦，装饰也做得差不多了嘛。种类也五花八门，看起来真华丽啊
+
+Type: 0
+Flags: 2
+Data: 学生Ｂ,嘿嘿—，因为我们可是一直在踏踏实实地做呢。啊，不过材料差不多要用完了，老师回去的时候能顺便帮我们买点透明胶带和折纸回来吗？
+
+Type: 0
+Flags: 2
+Data: 奏介,哦，知道了……你这是打算很自然地把老师当跑腿的使唤啊？
+
+Type: 0
+Flags: 2
+Data: 学生Ｂ,讨厌啦—，说什么跑腿的，多难听啊。我本来是打算拜托小阳葵的，所以想请老师您陪她一起去
+
+Type: 0
+Flags: 2
+Data: 学生Ｃ,我们好不容易为您搭好的台，可不能白费了哦—？
+
+Type: 0
+Flags: 2
+Data: 奏介,搭什么台啊。真是的……你们一个个的，总喜欢把事情往那方面扯……
+
+Type: 0
+Flags: 2
+Data: 学生Ｂ,好啦好啦，总之就是这样，小阳葵。照看老师的任务就拜托你咯？
+
+Type: 0
+Flags: 2
+Data: 奏介,我才是被照顾的那个吗？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x33\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯，包在我身上，小律。我已经完美地接下这个任务了哦,C01a01120001
+
+Type: 0
+Flags: 2
+Data: 奏介,阳葵……连你也……！？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x32\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 阳葵,呵呵……我们走吧，老师,C01a01120002
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x62\x6C\x61\x63\x6B\x6F\x75\x74\x5F\x6C\x6F\x6E\x67
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x36
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x32\x33\x30\x30\x5F\x64
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x31\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 0
+Data: 于是在回家的路上——买完了大家拜托的东西，我们两人正并肩走着。
+
+Type: 0
+Flags: 2
+Data: 奏介,哎呀呀……真是被他们耍得团团转啊……
+
+Type: 0
+Flags: 0
+Data: 虽说我已经习惯了，但总感觉最近被他们调侃的机会越来越多了。
+
+Type: 0
+Flags: 3
+Data: 阳葵,可是，能和哥哥一起出来买东西，我觉得很高兴啊,C01a01120003
+
+Type: 0
+Flags: 2
+Data: 奏介,话是这么说，买东西本身倒还好。只是作为老师的威严，该怎么说呢……感觉他们再多一点尊敬之情就好了……
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x37\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 阳葵,可是，哥哥在班上大家那里的风评很好哦？都说你不管做什么事都特别拼命呢,C01a01120004
+
+Type: 0
+Flags: 2
+Data: 奏介,……真的假的？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x39\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 阳葵,虽然有时会壮烈地白费功夫，但他们说那也是一种人格魅力,C01a01120005
+
+Type: 0
+Flags: 2
+Data: 奏介,总觉得这话我还是不听为好啊……
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x31\x31
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x32\x2F\x33\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,欸嘿嘿……不过，听到别人夸奖哥哥，我也会跟着高兴起来呢～,C01a01120006
+
+Type: 0
+Flags: 2
+Data: 奏介,那、那多谢了。喂，不过在这种地方贴这么近，会被别人看到的哦
+
+Type: 0
+Flags: 3
+Data: 阳葵,没关系啦，因为我们是关系很好的兄妹嘛～,C01a01120007
+
+Type: 0
+Flags: 2
+Data: 奏介,嗯……也、也是啦……
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x31\x2F\x33\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,呵呵，文化祭真让人期待呢。不知道小结和小澪她们的节目会是什么样的呢,C01a01120008
+
+Type: 0
+Flags: 2
+Data: 奏介,说的是啊……我们班的也总算是初具雏形了，但实际会怎么样还不知道呢
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x35\x2F\x33\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,那个，哥哥……文化祭那天，我想和你一起逛逛,C01a01120009
+
+Type: 0
+Flags: 2
+Data: 奏介,嗯……是正式举办的那天吗？
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯。那……可以吗？,C01a01120010
+
+Type: 0
+Flags: 2
+Data: 奏介,啊，当然可以啊。因为我也有各种事情要做，所以就配合阳葵你有空的时间吧
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x32\x2F\x33\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯！,C01a01120011
+
+Type: 0
+Flags: 3
+Data: 阳葵,欸嘿嘿……是和哥哥的文化祭约会呢～,C01a01120012
+
+Type: 0
+Flags: 2
+Data: 奏介,喂、喂。又贴上来了。真是的，你原来这么爱撒娇吗？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x37\x2F\x33\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,班上的同学都说我的攻势还不够呢,C01a01120013
+
+Type: 0
+Flags: 2
+Data: 奏介,什……那是什么啊
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x39\x2F\x33\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,他们说我要更主动强势一点。甚至还说，干脆被你袭击了再回来,C01a01120014
+
+Type: 0
+Flags: 2
+Data: 奏介,……那帮家伙。是真心在看热闹啊……
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x31\x2F\x33\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,呵呵，明明早就已经被袭击了呢～,C01a01120015
+
+Type: 0
+Flags: 2
+Data: 奏介,喂、喂，阳葵！不许说那种话！
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x32\x2F\x33\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,欸嘿嘿，对不起,C01a01120016
+
+Type: 0
+Flags: 0
+Data: 看着恶作剧般笑着的阳葵，我切实地感受到她变得坚强了许多。
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x63\x65\x6E\x65\x5F\x65\x6E\x64
+
+Type: 16
+Flags: 3
+Data: 
+

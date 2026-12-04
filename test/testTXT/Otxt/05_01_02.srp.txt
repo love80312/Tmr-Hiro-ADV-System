@@ -1,0 +1,1197 @@
+TMRHIRO-SRP-TEXT/4
+Encoding: GBK
+HeaderCount: 298
+ParsedCount: 298
+
+Type: 80
+Flags: 20
+Data: \xF8\x01
+
+Type: 80
+Flags: 21
+Data: 热恋情侣鬼屋
+
+Type: 32
+Flags: 0
+Data: \x18\x00\x42\x47\x33\x32\x30\x30\x5F\x62
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x37
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x33\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x31\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 阳葵,哥哥，让你久等了,C01a05040001
+
+Type: 0
+Flags: 2
+Data: 奏介,喔，换衣服真快啊
+
+Type: 0
+Flags: 0
+Data: 去了趟厕所的阳葵，就这么顺便麻利地换上了便服，看上去心情很不错的样子。
+
+Type: 0
+Flags: 2
+Data: 奏介,不过，你准备得这么周全真是太好了
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯。因为今天从早上起来就有点紧张，而且也怕会把衣服弄脏,C01a05040002
+
+Type: 0
+Flags: 2
+Data: 奏介,你很紧张吗？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x33\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x35\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 阳葵,因为，今天可是正式上场嘛。我又担心自己能不能好好接待客人……而且，还要和哥哥约会……,C01a05040003
+
+Type: 0
+Flags: 2
+Data: 奏介,原来如此……不过，确实还是便服更有约会的感觉啊
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x33\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x32\x2F\x33\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯，欸嘿嘿……,C01a05040004
+
+Type: 0
+Flags: 0
+Data: 阳葵与平时不同，紧紧地抱着我的手臂，看上去很高兴。
+
+Type: 0
+Flags: 0
+Data: 算了，今天比较特殊。她这样向我撒娇，我也挺开心的。
+
+Type: 0
+Flags: 2
+Data: 奏介,好了……我们该去哪呢。阳葵，你有什么想去的地方吗？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x33\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x31\x2F\x33\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯……没什么特别想去的。我跟着哥哥走,C01a05040005
+
+Type: 0
+Flags: 2
+Data: 奏介,是吗……呃，那我们……
+
+Type: 0
+Flags: 2
+Data: 学生Ａ,那边的情侣～！要不要来鬼屋看看呀～！
+
+Type: 0
+Flags: 2
+Data: 奏介,哦，是鬼屋啊。还真是经典中的经典呢
+
+Type: 0
+Flags: 2
+Data: 学生Ａ,啧啧啧～，我们这可不是那种老掉牙的玩意儿哦～。我们可是连ＳＯＳ专用出口都准备了的正宗鬼屋！
+
+Type: 0
+Flags: 2
+Data: 学生Ｂ,要是热恋中的情侣，保证能让你们紧紧贴在一起！现在进来就不用排队哦～！
+
+Type: 0
+Flags: 2
+Data: 奏介,哦～，还挺有自信的嘛。既然你们都这么说了，那我们就去试试看吧，对吧，阳葵？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x33\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x34\x2F\x33\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,欸……啊、不过……我……对鬼怪，可能有点、害怕……,C01a05040006
+
+Type: 0
+Flags: 2
+Data: 奏介,毕竟是文化祭办的，不会那么吓人啦
+
+Type: 0
+Flags: 2
+Data: 学生Ａ,哎呀—，就当是被我们骗了，来试试嘛！现在进来就可以随便贴贴哦？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x33\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x37\x2F\x33\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,……随便贴贴……,C01a05040007
+
+Type: 0
+Flags: 0
+Data: 阳葵看起来还有些抗拒，但她对随便贴贴这个词有了反应。
+
+Type: 0
+Flags: 2
+Data: 学生Ｂ,对对！里面很暗，就算紧紧地抱在一起也没关系！啊，不过对已经贴在一起的两位来说，可能无所谓吧—？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x33\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x33\x2F\x33\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯……,C01a05040008
+
+Type: 0
+Flags: 2
+Data: 奏介,嘛，真不行了我们就走ＳＯＳ出口。进去看看？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x33\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x34\x2F\x33\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯……那，就进去一下下……哦,C01a05040009
+
+Type: 0
+Flags: 0
+Data: 阳葵脸上还带着一丝不安，但还是轻轻地点了点头。
+
+Type: 48
+Flags: 2
+Data: \xB8\x0B
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x62\x6C\x61\x63\x6B\x6F\x75\x74\x5F\x73\x68\x6F\x72\x74
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x38
+
+Type: 32
+Flags: 0
+Data: \x0E\x00\x42\x47\x33\x33\x30\x30\x5F\x62
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x33\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x38\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 阳葵,……哈……啊哇哇……,C01a05040010
+
+Type: 0
+Flags: 2
+Data: 奏介,哦哦……这个还真是……比我想象的要用心啊
+
+Type: 0
+Flags: 0
+Data: 一进来，我就发觉自己之前的想法真是太天真了。
+
+Type: 0
+Flags: 0
+Data: 我本以为就算简陋一点也能玩得开心，没想到这充满氛围的布景和效果出众的机关都做得相当不错。
+
+Type: 0
+Flags: 0
+Data: 周围各处也传来了像是客人的尖叫声，让这里的气氛也跟着紧张起来。
+
+Type: 0
+Flags: 0
+Data: 说实话，要是我一个人进来，可能也会被吓得不轻，不过——
+
+Type: 48
+Flags: 200
+Data: \x00\x00\x0F\x27\x53\x45\x5F\x61\x30\x35\x5F\x30\x30\x30\x33
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x33\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x36\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 阳葵,呀啊啊！？,C01a05040011
+
+Type: 0
+Flags: 0
+Data: 阳葵被区区一滴水珠滴落的声音就吓成那副夸张的样子，看着她这边情况更严重，我反而不得不冷静下来。
+
+Type: 0
+Flags: 2
+Data: 奏介,没事的，阳葵。你看，这只是录音而已
+
+Type: 0
+Flags: 3
+Data: 阳葵,就算是录音，该害怕的还是会害怕嘛……呜呜，哥哥你个骗子……,C01a05040012
+
+Type: 0
+Flags: 2
+Data: 奏介,不是，我没想到阳葵会害怕到这种地步。你看，我不是正抱着你嘛
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x33\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x35\x2F\x33\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,呜呜呜……姆啾,C01a05040013
+
+Type: 0
+Flags: 2
+Data: 奏介,我们贴得这么紧，应该能稍微分散点注意力吧？要是不行的话，把耳朵堵上也可以哦
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x33\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x38\x2F\x33\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,唔……嗯……,C01a05040014
+
+Type: 0
+Flags: 0
+Data: 她还是一副快要哭出来的表情，但还是把脸紧紧埋进我的胸口，颤抖总算是停了下来。
+
+Type: 0
+Flags: 2
+Data: 奏介,冷静下来了？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x33\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x35\x2F\x33\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯……再一下下……嗅嗅……是哥哥的味道……,C01a05040015
+
+Type: 0
+Flags: 2
+Data: 奏介,哈哈……要是这样就能让你冷静下来的话，就尽管闻个够吧
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x33\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x38\x2F\x33\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯……吸——……嗯、哈啊——……,C01a05040016
+
+Type: 0
+Flags: 2
+Data: 奏介,再往前走一点，好像就有一个紧急出口。我们就坚持到那里吧，好吗？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x33\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x35\x2F\x33\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,唔……但是，就这样挺好的……我想一直这样下去……,C01a05040017
+
+Type: 0
+Flags: 2
+Data: 奏介,呃、嗯—，不，一直这样可不行啊。毕竟还有其他客人在……对吧？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x33\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x38\x2F\x33\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,那……抱我。哥哥抱我到出口去,C01a05040018
+
+Type: 0
+Flags: 2
+Data: 奏介,抱你……？背着不行吗？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x33\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x35\x2F\x33\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,我想能看到哥哥的脸。所以要抱抱……,C01a05040019
+
+Type: 0
+Flags: 2
+Data: 奏介,这、这样啊
+
+Type: 0
+Flags: 0
+Data: 虽然这是阳葵难得的任性，但她都这么说了，我也只能抱她了。
+
+Type: 0
+Flags: 2
+Data: 奏介,来，抓紧了
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x33\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x35\x2F\x33\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯……,C01a05040020
+
+Type: 0
+Flags: 0
+Data: 我稍微在意了一下周围的目光，从正面抱起了阳葵。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x30\x33
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯…………,C01a05040021
+
+Type: 0
+Flags: 0
+Data: 阳葵紧紧地抱住我的身体，还将鼻尖抵在我的脖颈附近。
+
+Type: 0
+Flags: 2
+Data: 奏介,喂、喂……阳葵。贴着我是没关系，但这样有点难走路啊
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,啊……对不起……但是，嗯，我喜欢这个姿势……,C01a05040022
+
+Type: 0
+Flags: 0
+Data: 她的颤抖总算是停下来了，但阳葵还是紧紧地抱着我，仿佛一刻也不想离开我似的。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x30\x33
+
+Type: 0
+Flags: 3
+Data: 阳葵,哈啊……嗯呼……吸……吸……,C01a05040023
+
+Type: 0
+Flags: 0
+Data: 然后，她又使出了拿手好戏，凑上鼻尖闻来闻去。
+
+Type: 0
+Flags: 0
+Data: 这无疑是个非常可爱的举动，但连同她丰满的胸部也紧紧贴上来的这个行为，恐怕又会让我的身体产生不好的反应。
+
+Type: 0
+Flags: 2
+Data: 奏介,总之，马上就到了……你看，是ＳＯＳ出口
+
+Type: 0
+Flags: 0
+Data: 我抱着她进入了一片林立着墓碑的区域，只要穿过这里，总算就能中途退出了。
+
+Type: 0
+Flags: 0
+Data: 然而，阳葵却更加用力地抱紧了我，让我走路都变得困难起来。
+
+Type: 0
+Flags: 2
+Data: 奏介,喂——，阳葵。你又不是那个什么子泣爷爷，身体能不能放松一点……
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯……呼……不是的……,C01a05040024
+
+Type: 0
+Flags: 2
+Data: 奏介,你说不是……什么不是？
+
+Type: 0
+Flags: 3
+Data: 阳葵,闻着哥哥的味道……我忍不住了……嗯、呼……,C01a05040025
+
+Type: 0
+Flags: 2
+Data: 奏介,欸、啊……喂、喂，阳葵？再怎么说也不能在这种地方……
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,哈啊……哈啊，嗯、啊……哥哥的那个，又变大了～……,C01a05040026
+
+Type: 0
+Flags: 0
+Data: 我正想着她怎么突然扭扭捏捏地摇起腰来，她的身体便灵巧地前后动了起来，像是在挑逗我的胯下一般。
+
+Type: 0
+Flags: 0
+Data: 正好位于裤子正前方的我的小兄弟，受到阳葵那柔软隆起的刺激，不可能不产生反应。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 阳葵,哈啊……哈啊，哥哥……我想要，想要你的肉棒嘛……,C01a05040027
+
+Type: 0
+Flags: 2
+Data: 奏介,你、你说想要……不，这再怎么说也……
+
+Type: 0
+Flags: 0
+Data: 所幸现在这里没有其他人的气息，但我也不能在这种通道的正中央开始啊。
+
+Type: 0
+Flags: 2
+Data: 奏介,总、总之先到这边来……！
+
+Type: 0
+Flags: 0
+Data: 我一边笨拙地扭动着身体，一边躲进了墓碑的缝隙里。
+
+Type: 48
+Flags: 2
+Data: \xB8\x0B
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x69\x74\x65\x6E\x5F\x6B\x69\x72\x69\x6B\x61\x65
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x31\x34
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x30\x33
+
+Type: 0
+Flags: 2
+Data: 奏介,这里的话……应该算是个死角吧……？
+
+Type: 0
+Flags: 0
+Data: 我钻进正好是外侧物件之间的缝隙里，窥探着周围的气息。
+
+Type: 0
+Flags: 0
+Data: 或许是因为准备了相当宽阔的场地的缘故，运营方似乎也因此留下了些许防守薄弱的地方，这里看来就是其中之一。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 阳葵,哈啊……哈啊，嗯，在这里的话，就可以做了吗……？,C01a05040028
+
+Type: 0
+Flags: 2
+Data: 奏介,要说可不可以，那当然是完全不可以了……
+
+Type: 0
+Flags: 0
+Data: 即便如此，也总比在通道正中央做要好。我一边留意着周围的情况，一边再次将阳葵的身体抱了起来。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,啊……嗯哼……哥哥的肉棒，又顶到我了……呐，快点插进来嘛……,C01a05040029
+
+Type: 0
+Flags: 2
+Data: 奏介,知道了……但是，声音方面你可要小心点哦？
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯……我会努力的。所以……快点嘛……,C01a05040030
+
+Type: 0
+Flags: 0
+Data: 像这样渴求着我的阳葵还真是少见。她或许是真的快要到极限了。
+
+Type: 0
+Flags: 0
+Data: 我麻利地褪下阳葵的内裤，也掏出了自己的东西，然后在她的央求下完成了插入。
+
+Type: 48
+Flags: 300
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x49\x5F\x30\x30\x31
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x30\x36
+
+Type: 0
+Flags: 3
+Data: 阳葵,啊……嗯嗯，哈，啊啊啊啊嗯……嗯唔……！,C01a05040031
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x31\x31
+
+Type: 0
+Flags: 0
+Data: 肉棒咕啾一下被埋进去的瞬间，甜美的喘息险些脱口而出，阳葵慌忙地捂住了嘴。
+
+Type: 0
+Flags: 2
+Data: 奏介,唔……啊……这感觉，又来了……
+
+Type: 0
+Flags: 0
+Data: 是一直在等着吗，阳葵的穴内早已变得黏糊糊地一片火热，复杂交错的嫩肉湿润地包裹着我，像是在欢迎我一般。
+
+Type: 0
+Flags: 0
+Data: 光是静止不动，那柔软地蠕动着收紧肉棒的动作，就让我也不由得深深地吐出了一口气。
+
+Type: 0
+Flags: 2
+Data: 奏介,确实很厉害啊……阳葵，你一直在等吗
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x30\x36
+
+Type: 0
+Flags: 3
+Data: 阳葵,唔、嗯……刚才，你帮我挤了胸部之后……我就开始蠢蠢欲动了……但是，又觉得这样对哥哥不太好……,C01a05040032
+
+Type: 0
+Flags: 2
+Data: 奏介,没什么不好的。不过，我确实应该考虑到会变成这样的可能性
+
+Type: 0
+Flags: 0
+Data: 挤完母乳后，身体变得容易发情也是常有的事。
+
+Type: 0
+Flags: 0
+Data: 或许我应该在更没人的地方，先帮她发泄一下的。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x30\x35
+
+Type: 0
+Flags: 3
+Data: 阳葵,哈……嗯，呼……但是，嗯，感觉好刺激啊……明明……是不能被发现的……,C01a05040033
+
+Type: 0
+Flags: 2
+Data: 奏介,阳葵……
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯，啊，声、声音……我会忍住的，所以快动起来……把我的小穴，咕啾咕啾地搅动……,C01a05040034
+
+Type: 48
+Flags: 301
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x50\x5F\x31\x30\x30
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x31\x5F\x49\x30\x31\x5F\x41
+
+Type: 0
+Flags: 2
+Data: 奏介,啊啊……我现在就让你爽个够……
+
+Type: 0
+Flags: 0
+Data: 听了她发情的央求，我重新抓住她的臀部，开始晃动身体。
+
+Type: 0
+Flags: 0
+Data: 我们交合在一起的身体，只是稍微上下动一下，就发出了噗啾的下流声音，阳葵的脸上立刻露出了陶醉的神情。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x30\x38
+
+Type: 0
+Flags: 3
+Data: 阳葵,啊、嗯、啊、啊啊、啊呜、嗯……这、这个……好厉害啊……,C01a05040035
+
+Type: 0
+Flags: 0
+Data: 阳葵自己也轻轻地晃动着臀部，为我们紧密结合之处传来的快感而不住地扭动身体。
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x31\x5F\x49\x31\x31\x5F\x41
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x30\x36
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯啊、呼，哥哥的粗肉棒……正不断地把我的小穴撑开哦……,C01a05040036
+
+Type: 0
+Flags: 0
+Data: 她强忍着呻吟说出的话语，化作甜美的耳语，幸福地搔弄着我的耳畔。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x30\x35
+
+Type: 0
+Flags: 3
+Data: 阳葵,啊，那里……嗯嗯，硬硬地顶弄着……啊，顶到了……都要顶到子宫了……,C01a05040037
+
+Type: 0
+Flags: 2
+Data: 奏介,啊啊……毕竟已经插到根部了啊。阳葵的里面……正一抽一抽地吸附着我呢
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯……因为想和哥哥紧紧贴在一起……嗯，小穴也……才会变成那样的……嗯啊！,C01a05040038
+
+Type: 0
+Flags: 0
+Data: 她又差点叫出声来，连忙紧闭双眼忍耐着。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x30\x37
+
+Type: 0
+Flags: 3
+Data: 阳葵,呜呜呜……不行，声音……越是想要忍耐，感觉就越来越舒服了……,C01a05040039
+
+Type: 0
+Flags: 2
+Data: 奏介,感觉舒服也没关系的哦。得赶快让你满足才行啊……来，来……
+
+Type: 48
+Flags: 301
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x50\x5F\x31\x30\x31
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x30\x38
+
+Type: 0
+Flags: 3
+Data: 阳葵,啊、嗯、唔……嗯嗯……啊啊，小穴……啊，啊……啊啊……！,C01a05040040
+
+Type: 0
+Flags: 0
+Data: 我们不能在这里做太久。我自然而然地加快了速度，阳葵也随之扭动起腰肢，喘息得更加厉害了。
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x31\x5F\x49\x31\x32\x5F\x41
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x30\x36
+
+Type: 0
+Flags: 3
+Data: 阳葵,哈啊……嗯、呼……啊啊，哥哥的肉棒好烫哦……感觉好像在里面着火了一样……,C01a05040041
+
+Type: 0
+Flags: 2
+Data: 奏介,阳葵你也是啊……这湿滑黏腻的小穴……感觉我都要被融化掉了……
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x30\x35
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯、呼……紧紧贴在一起感觉更强烈了呢……哥哥……要亲亲……,C01a05040042
+
+Type: 0
+Flags: 2
+Data: 奏介,啊啊，来吧……啾噗……嗯嗯……
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x46\x5F\x30\x31\x5F\x4B\x30\x34\x5F\x41
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x31\x33
+
+Type: 0
+Flags: 0
+Data: 这也正好能堵住她的喘息。我顺着她的恳求与她双唇交叠，缠绕着彼此的舌头。
+
+Type: 0
+Flags: 3
+Data: 阳葵,哈啊……啊、嗯唔……呣，嗯啾……啾噗……嗯啾呜呜……,C01a05040043
+
+Type: 0
+Flags: 2
+Data: 奏介,阳葵……你好可爱啊……唔呣、呣……嗯嗯、呣……呣……
+
+Type: 0
+Flags: 0
+Data: 我们一边互相舔舐着舌头，一边继续摇晃着腰肢。
+
+Type: 0
+Flags: 0
+Data: 粘膜湿滑地交缠在一起，爱液也从结合处滴滴答答地落下，淫靡的水声清晰地传进我的耳中。
+
+Type: 48
+Flags: 301
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x50\x5F\x31\x30\x32
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x31\x5F\x49\x30\x32\x5F\x41
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x30\x37
+
+Type: 0
+Flags: 3
+Data: 阳葵,啊啊……嗯、就算……努力忍耐着……还是会发出声音的啦……哈啊……啊、呼……,C01a05040044
+
+Type: 0
+Flags: 2
+Data: 奏介,那也是没办法的事……总之阳葵你千万别不小心叫出声来啊
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x30\x36
+
+Type: 0
+Flags: 3
+Data: 阳葵,呜、嗯……可是……啊啊，太舒服了……嗯嗯、要、要不行了……,C01a05040045
+
+Type: 0
+Flags: 2
+Data: 奏介,想高潮的时候就高潮吧。只要忍住别出声就行……
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x30\x38
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯、啊、那里、可是……感觉太强烈了……啊、不行呀～,C01a05040046
+
+Type: 0
+Flags: 0
+Data: 阳葵如此坦率地感受着快感，让我也情不自禁地忘记了身在何处，加快了挺动的速度。
+
+Type: 48
+Flags: 301
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x50\x5F\x31\x30\x33
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x31\x5F\x49\x30\x33\x5F\x41
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x30\x36
+
+Type: 0
+Flags: 3
+Data: 阳葵,啊、嗯、哈、啊……啊啊……哥哥……要高潮了……,C01a05040047
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x35
+
+Type: 0
+Flags: 2
+Data: 奏介,阳葵，嗯、可恶……但是，我也……好像……快要忍不住了……
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x34
+
+Type: 0
+Flags: 0
+Data: 本来是想着要尽快让阳葵高潮的……可不知不觉间，一股迟钝的麻痹感已经逼近了我的胯下。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x30\x35
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x33
+
+Type: 0
+Flags: 3
+Data: 阳葵,哈……嗯哼，可以的，射出来吧……把精液……全都射在里面吧……,C01a05040048
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x32
+
+Type: 0
+Flags: 2
+Data: 奏介,啊啊……阳葵，可恶……就这样……唔……！
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x31
+
+Type: 0
+Flags: 0
+Data: 我已经无暇去思考更深层的事情，就这样顺其自然地，在阳葵的体内射精了。
+
+Type: 32
+Flags: 510
+Data: \x00\x2D
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x79\x61\x73\x65\x69
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x31\x39
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯嗯嗯！哈……嗯哼……唔……呜呜呜嗯……！,C01a05040049
+
+Type: 0
+Flags: 0
+Data: 乘着这股势头的穴内射精，让阳葵的深处猛地一颤，她紧紧地捂住了自己的嘴。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x32\x30
+
+Type: 0
+Flags: 3
+Data: 阳葵,啊啊……宝宝来了……哥哥的精液……嗯咕……要高潮了了了……,C01a05040050
+
+Type: 0
+Flags: 0
+Data: 就这样，她的穴肉猛地一缩，阳葵也仿佛追随着我一般，达到了绝顶。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x31\x38
+
+Type: 0
+Flags: 3
+Data: 阳葵,哈啊……啊，呼……嗯嗯，头……好晕啊……哈啊……哈啊……,C01a05040051
+
+Type: 0
+Flags: 2
+Data: 奏介,怎么样……这样一来，发情期总算是……唔咕……！？
+
+Type: 48
+Flags: 301
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x50\x5F\x32\x30\x30
+
+Type: 48
+Flags: 301
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x50\x5F\x32\x30\x31
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x31\x37
+
+Type: 0
+Flags: 3
+Data: 阳葵,再、再多一会儿……嗯，在里面……咕啾咕啾地搅动嘛……,C01a05040052
+
+Type: 0
+Flags: 0
+Data: 阳葵仿佛在说这还不够满足似的，立刻扭动起腰肢，要求我继续。
+
+Type: 0
+Flags: 2
+Data: 奏介,阳葵，这随时都可能会被人发现的啊……
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x31\x38
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯、呼……对，不起……但是，嗯，停不……下来嘛……,C01a05040053
+
+Type: 0
+Flags: 0
+Data: 阳葵仿佛已经无法控制自己一般，激烈地扭动着腰肢，渴求着我的活塞运动。
+
+Type: 0
+Flags: 2
+Data: 奏介,真是的……有个这么好色的妹妹可真是辛苦啊……来吧……
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x31\x37
+
+Type: 0
+Flags: 3
+Data: 阳葵,哈……啊啊、嗯嗯、啊啊、哥哥……～,C01a05040054
+
+Type: 0
+Flags: 0
+Data: 我嘴上虽然说着为难，但兴奋之下我的勃起也完全没有消退。
+
+Type: 0
+Flags: 0
+Data: 我正好以此为借口，将阳葵的要求当成大义名分，尽情地搅动着她那因穴内射精而愈发湿润的蜜穴。
+
+Type: 48
+Flags: 301
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x50\x5F\x32\x30\x32
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x31\x5F\x58\x30\x32\x5F\x41
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x31\x39
+
+Type: 0
+Flags: 3
+Data: 阳葵,啊、嗯嗯、摇摇……再摇摇……现在，正在高潮……就是那里、啊、咕呜嗯……！,C01a05040055
+
+Type: 0
+Flags: 0
+Data: 每当呻吟快要漏出时，她都会慌忙地闭上嘴，同时私处的嫩唇也跟着抽动收紧。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x31\x38
+
+Type: 0
+Flags: 3
+Data: 阳葵,哈啊……嗯、啊……呼……啊、啊啊、哈……哈啊啊……,C01a05040056
+
+Type: 0
+Flags: 2
+Data: 奏介,唔……阳葵……又缠上来了……嗯唔……呼……
+
+Type: 0
+Flags: 0
+Data: 这次轮到我差点忍不住叫出声，拼命地紧闭着嘴。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x31\x37
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯、呼……哥哥也，又要高潮了……我能感觉到哦，肉棒，在一抽一抽的……,C01a05040057
+
+Type: 0
+Flags: 2
+Data: 奏介,啊啊……不过，总之还是得先让阳葵高潮才行……
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x32\x30
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯、啊啊，里面的地方……不要再那样顶弄了，不行……哥哥……我又，要……啊……！,C01a05040058
+
+Type: 0
+Flags: 0
+Data: 阳葵的声调再次拔高，我一瞬间犹豫着要不要停下腰来。
+
+Type: 0
+Flags: 0
+Data: 然而，穴内嫩肉此刻依旧在缓缓地缠绕、颤动，让我的腰也不由自主地摆动起来。
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x31\x5F\x58\x30\x33\x5F\x41
+
+Type: 48
+Flags: 301
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x50\x5F\x32\x30\x33
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x31\x38
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯啊、啊……哈、啊……呀……啊啊、又要……又要……！,C01a05040059
+
+Type: 0
+Flags: 2
+Data: 奏介,阳葵……不行了……停、停不下来了……
+
+Type: 0
+Flags: 0
+Data: 要是就这么叫出声来就会被发现……就在这种焦躁感与快感开始相互博弈之时——
+
+Type: 48
+Flags: 302
+Data: 
+
+Type: 48
+Flags: 402
+Data: 
+
+Type: 32
+Flags: 410
+Data: \x00\x02
+
+Type: 0
+Flags: 0
+Data: 呀啊啊啊啊啊啊啊啊啊啊啊啊啊啊——！
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x35
+
+Type: 0
+Flags: 0
+Data: 是用来吓人的机关吗——突如其来的巨大悲鸣声，响彻了周围的空间。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x31\x39
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x34
+
+Type: 0
+Flags: 3
+Data: 阳葵,咿呀！？,C01a05040060
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x33
+
+Type: 0
+Flags: 2
+Data: 奏介,咕呜……！？
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x32
+
+Type: 0
+Flags: 0
+Data: 被那声尖叫吓得身体猛地一抖，紧张地绷紧了起来，结合处也瞬间收缩到了最紧密的程度。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x32\x30
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,啊……嗯嗯、哈……啊啊啊啊啊啊啊啊……！,C01a05040061
+
+Type: 32
+Flags: 510
+Data: \x00\x2D
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x79\x61\x73\x65\x69
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x32\x34
+
+Type: 0
+Flags: 0
+Data: 当我回过神来时，我已经再次射在了阳葵的穴内，而阳葵也同样发出了高潮的叫声。
+
+Type: 0
+Flags: 0
+Data: 我心想——糟了，但仔细一听，发现周围到处都断断续续地传来同样的悲鸣声。
+
+Type: 0
+Flags: 0
+Data: 看来，刚才那个鬼怪的悲鸣本身，就起到了相当大的效果。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x32\x33
+
+Type: 0
+Flags: 3
+Data: 阳葵,哈……嗯嗯、哈啊啊……又出来了……嗯、射到里面来了……哥哥的精液……,C01a05040062
+
+Type: 0
+Flags: 0
+Data: 而且，阳葵似乎也没有余力去在意周围的情况了——
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x32\x32
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯、肚子里……感觉满满的……哈啊啊……哥哥的宝宝……能怀上吗……,C01a05040063
+
+Type: 0
+Flags: 0
+Data: 她忘了自己也叫出了声，脸上浮现出陶醉的表情，天真无邪地感受着填满穴内的精液。
+
+Type: 0
+Flags: 2
+Data: 奏介,哎呀呀……还好没闹出什么大事……
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x36\x31\x5F\x31\x30\x32\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯呼……哥哥……,C01a05040064
+
+Type: 0
+Flags: 0
+Data: 阳葵脸上露出彻底安心的表情，就这么抱着我。
+
+Type: 0
+Flags: 2
+Data: 奏介,……嘛，算了。还得感谢一下那鬼怪的悲鸣声啊……
+
+Type: 0
+Flags: 0
+Data: 看来我们总算是没有被发现，顺利地达成了目的，这让我比什么都安心。
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x63\x65\x6E\x65\x5F\x65\x6E\x64
+
+Type: 16
+Flags: 3
+Data: 
+

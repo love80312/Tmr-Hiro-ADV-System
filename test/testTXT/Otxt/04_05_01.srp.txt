@@ -1,0 +1,301 @@
+TMRHIRO-SRP-TEXT/4
+Encoding: GBK
+HeaderCount: 74
+ParsedCount: 74
+
+Type: 80
+Flags: 20
+Data: \x97\x01
+
+Type: 80
+Flags: 21
+Data: 我又不是自己想穿的
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x34
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x30\x37\x30\x30\x5F\x62
+
+Type: 0
+Flags: 2
+Data: 奏介,好了……接下来没课，趁现在把试卷给批改了吧
+
+Type: 0
+Flags: 0
+Data: 临近中午时分，我在脑中思考着接下来的安排，一边走在走廊上。
+
+Type: 0
+Flags: 0
+Data: 虽说是空闲时间，但要做的事情还是挺多的，所以我想把各种事情都高效地推进。
+
+Type: 0
+Flags: 2
+Data: 奏介,嗯……先把试卷改完，之后再……
+
+Type: 48
+Flags: 2
+Data: \xB8\x0B
+
+Type: 48
+Flags: 200
+Data: \x00\x00\x0F\x27\x53\x45\x5F\x62\x30\x31\x5F\x30\x32\x30\x31
+
+Type: 32
+Flags: 400
+Data: \xFF\xFF\xFF\x00\x0A\x00\x32\x00\x64\x00
+
+Type: 32
+Flags: 410
+Data: \x00\x02
+
+Type: 0
+Flags: 2
+Data: 奏介,喔！？
+
+Type: 0
+Flags: 3
+Data: ？？？,呀啊！？,C04a04070001
+
+Type: 0
+Flags: 0
+Data: 我正歪着头走路，结果在拐角处感受到了一阵柔软的冲击。
+
+Type: 0
+Flags: 2
+Data: 奏介,啊，抱歉……是我不小心，你没……事……吧……
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x34\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x35\x2F\x2D\x37\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 美姬,啊，好痛痛痛……我、我没事的……,C04a04070002
+
+Type: 0
+Flags: 2
+Data: 奏介,欸……舟渡老师……？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x34\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x38\x2F\x2D\x37\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 美姬,……欸？,C04a04070003
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x39
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x34\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x37\x2F\x2D\x37\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 美姬,呀啊啊啊啊、浮间老师！？,C04a04070004
+
+Type: 0
+Flags: 0
+Data: 我还以为是撞倒了哪个女学生，正要伸手去扶，结果却发现——不知为何穿着兔女郎装的舟渡老师。
+
+Type: 0
+Flags: 2
+Data: 奏介,那个，老师……您这身打扮是……
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x34\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x35\x2F\x2D\x37\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 美姬,啊啊啊啊，那、那个那个，不是的！这件衣服是班上的女生们硬给我穿上的，不是我自己要穿的！,C04a04070005
+
+Type: 0
+Flags: 3
+Data: 美姬,衣服也被她们拿到教员室去了，所以我只能先穿着这身过去，所以说，那、那那那那个！,C04a04070006
+
+Type: 0
+Flags: 3
+Data: 美姬,我绝对不是自己想穿才穿的，也不是想穿给谁看,C04a04070007
+
+Type: 0
+Flags: 2
+Data: 奏介,老、老师请您冷静点。总之先起来吧。来，把手给我
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x34
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x38\x35\x5F\x32\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 美姬,啊……对、对不起……嗯，嘿、咻……,C04a04070008
+
+Type: 0
+Flags: 0
+Data: 我将她拉起身，那被撑得紧绷的胸部也随之大幅摇晃。
+
+Type: 0
+Flags: 0
+Data: 再次仔细一看，才发现她这身打扮相当性感，完全不像是在学校里该有的样子。
+
+Type: 0
+Flags: 2
+Data: 奏介,也就是说……作为Ｃｏｓｐｌａｙ咖啡厅活动的一环，老师您也必须选一套服装……
+
+Type: 0
+Flags: 3
+Data: 美姬,是、是的,C04a04070009
+
+Type: 0
+Flags: 2
+Data: 奏介,然后，不知为何不是被男生，反而是被女生们强行要求，才穿上了这身兔女郎装……
+
+Type: 0
+Flags: 3
+Data: 美姬,呜……真是无地自容……,C04a04070010
+
+Type: 0
+Flags: 2
+Data: 奏介,不，不过……该怎么说呢，这身衣服非常适合您。嗯
+
+Type: 0
+Flags: 3
+Data: 美姬,欸……？,C04a04070011
+
+Type: 0
+Flags: 2
+Data: 奏介,毕竟，这种打扮很能凸显好身材嘛……相当地，那个……嗯
+
+Type: 0
+Flags: 0
+Data: 胸口敞开，乳沟的线条一览无余，高开叉的设计让网袜紧勒至大腿根部。
+
+Type: 0
+Flags: 0
+Data: 老实说，光是备有这套服装就够让我吃惊的了，但我真想为挑选了它的女生们竖起大拇指点个赞。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x38\x35\x5F\x32\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 美姬,啊啊……那个，谢、谢谢……您。但是……请不要那样盯着我看……好害羞……,C04a04070012
+
+Type: 0
+Flags: 2
+Data: 奏介,啊……这真是抱歉。不过，正式活动时您也要穿这身吗？
+
+Type: 0
+Flags: 3
+Data: 美姬,那那、那个嘛……我实在是……穿成这样，感觉会引来各种各样的问题……,C04a04070013
+
+Type: 0
+Flags: 2
+Data: 奏介,我觉得只要是在教室里就没问题吧……嗯—，真是可惜啊
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x38\x35\x5F\x32\x30\x30\x33
+
+Type: 0
+Flags: 3
+Data: 美姬,老、老师……您看着哪里在说话啊！,C04a04070014
+
+Type: 0
+Flags: 2
+Data: 奏介,啊……不，那个，总是不由自主地就……对、对不起
+
+Type: 0
+Flags: 0
+Data: 就算她叫我别看，我的视线还是会不由自主地被引向她胸前的沟壑。
+
+Type: 0
+Flags: 0
+Data: 虽说我对她的内在再熟悉不过……不，正因如此，才更是无法将视线从她那双美腿形成的鲜明对比上移开。
+
+Type: 0
+Flags: 3
+Data: 美姬,别、别这样……再被您这么看着……我……哈啊、哈啊……嗯、哈啊……,C04a04070015
+
+Type: 0
+Flags: 2
+Data: 奏介,舟、舟渡老师……您没事吧！？
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x31\x33
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x38\x35\x5F\x32\x30\x30\x35
+
+Type: 0
+Flags: 3
+Data: 美姬,啊……我、我好像……不太妙……啊，不要啊……这种胀胀的感觉……又、又来了……,C04a04070016
+
+Type: 0
+Flags: 2
+Data: 奏介,欸，难道说……
+
+Type: 0
+Flags: 3
+Data: 美姬,那个……对不起……好像，又开始了……胸、胸部……,C04a04070017
+
+Type: 0
+Flags: 0
+Data: 或许是羞耻心成了导火索，舟渡老师紧紧按着胸口，发出了难耐的喘息。
+
+Type: 0
+Flags: 0
+Data: 一旦发作起来，就只有把快要溢出的母乳挤出来才能停下。
+
+Type: 0
+Flags: 2
+Data: 奏介,……总、总之先来这边！
+
+Type: 0
+Flags: 0
+Data: 我慌忙地环顾四周，拉着老师进了一间附近的空教室。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x38\x35\x5F\x32\x30\x30\x37
+
+Type: 0
+Flags: 3
+Data: 美姬,啊……那个！,C04a04070018
+
+Type: 0
+Flags: 2
+Data: 奏介,现在还是上课时间。趁着下课铃响、人多起来之前，赶紧挤出来吧
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x38\x35\x5F\x32\x30\x30\x36
+
+Type: 0
+Flags: 3
+Data: 美姬,是……是的……,C04a04070019
+
+Type: 0
+Flags: 0
+Data: 舟渡老师的脸颊已经开始泛红，她被我拉着手，战战兢兢地跟了过来。
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x63\x65\x6E\x65\x5F\x65\x6E\x64
+
+Type: 16
+Flags: 3
+Data: 
+

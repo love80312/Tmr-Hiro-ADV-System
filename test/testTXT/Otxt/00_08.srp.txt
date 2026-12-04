@@ -1,0 +1,1221 @@
+TMRHIRO-SRP-TEXT/4
+Encoding: GBK
+HeaderCount: 304
+ParsedCount: 304
+
+Type: 80
+Flags: 20
+Data: \x08\x00
+
+Type: 80
+Flags: 21
+Data: 与妹妹的牛奶之吻
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x62\x6C\x61\x63\x6B\x6F\x75\x74\x5F\x73\x68\x6F\x72\x74
+
+Type: 0
+Flags: 0
+Data: 然后，放学后——
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x38
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x30\x37\x30\x30\x5F\x63
+
+Type: 0
+Flags: 2
+Data: 奏介,……好了，那么进来吧
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x33\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯,C01a00080001
+
+Type: 32
+Flags: 200
+Data: \x01\x00\x00
+
+Type: 48
+Flags: 200
+Data: \x00\x00\x0F\x27\x53\x45\x5F\x61\x30\x31\x5F\x30\x30\x30\x35
+
+Type: 32
+Flags: 0
+Data: \x1C\x00\x42\x47\x30\x36\x30\x30\x5F\x63
+
+Type: 0
+Flags: 0
+Data: 我确认周围没有人后，和上次一样走进了空教室。
+
+Type: 0
+Flags: 2
+Data: 奏介,所以，身体情况怎么样了。果然还是和之前一样的感觉吗？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x38\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 阳葵,是……吧。前端……感觉，非常地痒……嗯唔……,C01a00080002
+
+Type: 0
+Flags: 2
+Data: 奏介,总觉得你看起来好像在发烧……我就是担心这个。希望不是什么大病……
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x35\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯……身体……有那么烫吗。我不太清楚,C01a00080003
+
+Type: 0
+Flags: 2
+Data: 奏介,嘛，既然你没有自觉，或许我也不用太担心了……
+
+Type: 0
+Flags: 3
+Data: 阳葵,但是，果然还是胸部的前端很让人在意呢……哥哥，拜托你了,C01a00080004
+
+Type: 0
+Flags: 2
+Data: 奏介,哦、哦哦，交给我吧
+
+Type: 32
+Flags: 200
+Data: \x01\x00\x00
+
+Type: 48
+Flags: 200
+Data: \x00\x00\x0F\x27\x53\x45\x5F\x61\x30\x39\x5F\x30\x30\x30\x31
+
+Type: 0
+Flags: 0
+Data: 阳葵刷地一下解开丝带，敞开了衣襟，我一边移开视线，一边总之先答应了下来。
+
+Type: 0
+Flags: 0
+Data: 在这种时候，无论如何我都必须得稳住才行啊……。
+
+Type: 0
+Flags: 3
+Data: 阳葵,那个……准备，好了哦,C01a00080005
+
+Type: 0
+Flags: 2
+Data: 奏介,知道了。那么……
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x31\x33
+
+Type: 32
+Flags: 8
+Data: \x01\x00\x00\x00\xE8\xFE\x00\x00\x00\x00\xB8\x0B\x66\x6D\x5F\x30\x30\x31\x5F\x31\x30\x31\x30
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯…………,C01a00080006
+
+Type: 0
+Flags: 0
+Data: 一阵轻颤，那对壮观的……壮观过头的胸部再次出现在了我的眼前。
+
+Type: 0
+Flags: 2
+Data: 奏介,………………哈
+
+Type: 0
+Flags: 0
+Data: 我意识到自己看得入了迷，慌忙回过神来。
+
+Type: 0
+Flags: 2
+Data: 奏介,难道说……已经，渗出来一点了吗？
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x31\x5F\x31\x30\x31\x33
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯，我姑且在顶端垫了棉花，就是为了不弄湿胸罩……,C01a00080007
+
+Type: 0
+Flags: 2
+Data: 奏介,是因为我让你一直等到放学后了吧……对不起啊，阳葵
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x31\x5F\x31\x30\x31\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,唔、不是的，才没有那种事。提出无理要求的人是我才对……,C01a00080008
+
+Type: 0
+Flags: 2
+Data: 奏介,总、总之，先挤挤看吧。那个……我碰了哦？
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x31\x5F\x31\x30\x31\x33
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯……没关系,C01a00080009
+
+Type: 0
+Flags: 0
+Data: 因为已经做过一次了，所以我大概也掌握了窍门。
+
+Type: 0
+Flags: 0
+Data: 所以，之后只要照着这个感觉心无旁骛地去做就行了……本该是这样的。
+
+Type: 0
+Flags: 2
+Data: 奏介,……唔……
+
+Type: 0
+Flags: 0
+Data: 昨天因为太过忘我还没多想，但如今再一次近距离看着妹妹的胸部，自己正在做一件非常不得了的事情，这种实感便涌了上来。
+
+Type: 0
+Flags: 0
+Data: 到底有几厘米呢……就算隔着衣服，我也已经非常清楚它发育得有多好了。
+
+Type: 0
+Flags: 0
+Data: 但是，在摘下胸罩后，这Ｑ弹解放出来的丰满，已经不是魄力十足所能形容的了。
+
+Type: 0
+Flags: 0
+Data: 挺翘的乳头，虽然现在已经被擦拭过，但依旧湿润艳丽，散发着些许背德的氛围。
+
+Type: 0
+Flags: 6
+Data: 奏介,要我别想歪……这根本不可能。只能干脆豁出去，当成是难得的福利了
+
+Type: 0
+Flags: 0
+Data: 总之不能光看不动手。我下定决心，用力握住了阳葵的丰满。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x31\x5F\x31\x30\x31\x35
+
+Type: 0
+Flags: 3
+Data: 阳葵,哈……啊……嗯……～,C01a00080010
+
+Type: 0
+Flags: 0
+Data: 在我指尖用力握紧的瞬间，阳葵的口中便漏出了无比撩人的娇喘。
+
+Type: 0
+Flags: 2
+Data: 奏介,不……痛吧？
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯……没关系～……就这样，再用力地捏……,C01a00080011
+
+Type: 0
+Flags: 2
+Data: 奏介,好……
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x31\x5F\x58\x30\x31\x5F\x41
+
+Type: 0
+Flags: 0
+Data: 我听从阳葵的话，慢慢地揉捏起她的胸部。
+
+Type: 0
+Flags: 0
+Data: 软乎乎的胸部随着我的手而改变形状，这番景象不管看几次都感觉很刺激。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x31\x5F\x31\x30\x31\x38
+
+Type: 0
+Flags: 3
+Data: 阳葵,哈……嗯……啊……哥哥，果然……好熟练……,C01a00080012
+
+Type: 0
+Flags: 2
+Data: 奏介,熟练……有、有那么大的区别吗？
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x31\x5F\x31\x30\x31\x37
+
+Type: 0
+Flags: 3
+Data: 阳葵,因为……就算我想自己来，也做不到这么好嘛……啊，那里，再用力地捏……,C01a00080013
+
+Type: 0
+Flags: 2
+Data: 奏介,这、这里吗。嘿咻……
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x31\x5F\x31\x30\x31\x35
+
+Type: 0
+Flags: 3
+Data: 阳葵,哈……啊！啊……感觉、感觉胀起来了……,C01a00080014
+
+Type: 0
+Flags: 0
+Data: 看来似乎存在能刺激到乳腺的特殊点，只要我用力揉捏阳葵要求的地方，她就会发出色情的娇喘。
+
+Type: 0
+Flags: 3
+Data: 阳葵,啊……呼、嗯……好舒服……～嗯……好像……要出来了……也说不定……,C01a00080015
+
+Type: 0
+Flags: 2
+Data: 奏介,是、是吗。嗯，随时都可以的
+
+Type: 0
+Flags: 0
+Data: 这次为了不弄脏地板，我事先在下面放了个桶。
+
+Type: 0
+Flags: 0
+Data: 毕竟是这种情况，想要对准了挤也很困难，但即使如此也聊胜于无。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x31\x5F\x31\x30\x31\x36
+
+Type: 0
+Flags: 3
+Data: 阳葵,唔、嗯嗯、哈……呼、啊……嗯啊……哥哥……要出来了……要出来了哦……,C01a00080016
+
+Type: 32
+Flags: 400
+Data: \xFF\xFF\xFF\x00\x0A\x00\x32\x00\x64\x00
+
+Type: 48
+Flags: 300
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x45\x5F\x32\x30\x31
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x31\x5F\x31\x30\x32\x30
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯嗯！嗯呼……,C01a00080017
+
+Type: 0
+Flags: 2
+Data: 奏介,喔喔喔……
+
+Type: 0
+Flags: 0
+Data: 我慌忙用手接住立刻溢出的母乳，然后小心地滴进水桶里。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x31\x5F\x31\x30\x31\x39
+
+Type: 0
+Flags: 3
+Data: 阳葵,哈啊……嗯、呼……啊啊……哈啊……,C01a00080018
+
+Type: 0
+Flags: 2
+Data: 奏介,那、那个，是我的错觉吗，感觉量比之前多啊
+
+Type: 0
+Flags: 0
+Data: 以前是缓缓地渗出来，然后才渐渐增多……是那种感觉，但这次从一开始就涌出了一大股。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x31\x5F\x31\x30\x32\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯……现、现在……顶端感觉好痒……可能还会出来更多……,C01a00080019
+
+Type: 0
+Flags: 2
+Data: 奏介,是吗……总之，全部挤出来就会舒服点了吧？
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x31\x5F\x31\x30\x32\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯……哥哥……帮我多挤一点出来……,C01a00080020
+
+Type: 0
+Flags: 0
+Data: 她用撒娇的声音这么一说，我就没法不动手了。我再次往指尖注入力量，用力地揉捏挤压着她的胸部。
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x31\x5F\x58\x30\x31\x5F\x41
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x31\x5F\x31\x30\x31\x39
+
+Type: 0
+Flags: 3
+Data: 阳葵,哈呼……嗯、唔……啊～嗯嗯，对、对……就是那样……,C01a00080021
+
+Type: 0
+Flags: 2
+Data: 奏介,啊……乳、乳头又渗出来了……
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x31\x5F\x31\x30\x32\x30
+
+Type: 0
+Flags: 3
+Data: 阳葵,唔、嗯嗯……哥哥……乳头……捏一下……,C01a00080022
+
+Type: 0
+Flags: 2
+Data: 奏介,哦、哦哦
+
+Type: 0
+Flags: 0
+Data: 虽然我心想这样真的好吗，但手却惊人地听话，被引向了那粉色的顶端。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x31\x5F\x31\x30\x32\x35
+
+Type: 0
+Flags: 0
+Data: 被母乳弄得滑溜溜的乳头，还是一如既往地有着恰到好处的硬度，让我产生了想要一直把玩下去的……一股冲动。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x31\x5F\x31\x30\x32\x36
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯～就这样……随你喜欢地把玩吧……没关系的……,C01a00080023
+
+Type: 0
+Flags: 0
+Data: 阳葵的话仿佛看穿了我的心思，我一边僵硬地点头，一边用指腹揉搓着她的乳头。
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x31\x5F\x58\x30\x32\x5F\x41
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x31\x5F\x31\x30\x32\x33
+
+Type: 0
+Flags: 3
+Data: 阳葵,哈……嗯哼、啊、嗯啊～啊……哈啊……,C01a00080024
+
+Type: 0
+Flags: 0
+Data: 每当挺立的顶端被压扁，再左右转动时，阳葵那撩人的喘息声便接连不断地溢出。
+
+Type: 0
+Flags: 0
+Data: 事到如今，就算让她忍住声音，也不是那么容易做到的事。我一边感觉自己的理性正在逐渐融化，一边总之先把意识都集中在指尖上。
+
+Type: 0
+Flags: 3
+Data: 阳葵,啊……嗯、啊啊……又要出来了……啊、奶水要出来了……嗯、啊、哈、啊啊！,C01a00080025
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x79\x61\x6E\x79\x75
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x31\x5F\x31\x30\x32\x38
+
+Type: 0
+Flags: 2
+Data: 奏介,哦……哇哇……
+
+Type: 0
+Flags: 0
+Data: 新喷涌而出的母乳势头很猛，我连忙调整水桶的位置。
+
+Type: 0
+Flags: 0
+Data: 但是，比起脚下的事，更糟糕的是溢出的乳汁正不断流下，眼看就要弄脏她的裙子了。
+
+Type: 0
+Flags: 2
+Data: 奏介,怎、怎么办……这个，是不是该再想想别的办法？
+
+Type: 0
+Flags: 0
+Data: 看到手忙脚乱的我，阳葵向我投来了炙热的视线。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x31\x5F\x31\x30\x32\x39
+
+Type: 0
+Flags: 3
+Data: 阳葵,呐……哥哥，吸我的胸部……,C01a00080026
+
+Type: 0
+Flags: 2
+Data: 奏介,诶……？
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x31\x5F\x31\x30\x32\x37
+
+Type: 0
+Flags: 3
+Data: 阳葵,……流出来好多……嗯、太浪费了……,C01a00080027
+
+Type: 0
+Flags: 0
+Data: 阳葵一脸恍惚，用力地把胸部向前挺了过来。
+
+Type: 0
+Flags: 2
+Data: 奏介,可、可是……那样也太……
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x31\x5F\x31\x30\x32\x39
+
+Type: 0
+Flags: 3
+Data: 阳葵,哥哥……,C01a00080028
+
+Type: 0
+Flags: 0
+Data: 这已经不是什么对错的问题了。阳葵遇到了麻烦，而她正在向我请求一件只有我才能办到的事。
+
+Type: 0
+Flags: 0
+Data: ……要问我能否拒绝她……答案是否定的。
+
+Type: 0
+Flags: 2
+Data: 奏介,我知道了。那……我、我试试看，要是觉得痛的话要马上告诉我哦？
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x31\x5F\x31\x30\x33\x30
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯……拜托了……,C01a00080029
+
+Type: 0
+Flags: 0
+Data: 见阳葵点了点头，我也下定了决心，轻轻地将嘴唇凑近她的乳头。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x30\x33
+
+Type: 0
+Flags: 3
+Data: 阳葵,呀……啊！,C01a00080030
+
+Type: 0
+Flags: 0
+Data: 嘴唇碰上的一瞬间，阳葵的身体猛地一颤，因这阵刺激而紧紧地闭上了眼睛。
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x31\x5F\x58\x30\x31\x5F\x41
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 阳葵,啊……嗯、没、没事……所以……,C01a00080031
+
+Type: 0
+Flags: 0
+Data: 但是，面对我试探情况的视线，阳葵坚强地摇了摇头表示没事，并催促我继续。
+
+Type: 0
+Flags: 2
+Data: 奏介,啾……嗯、啾呜呜……
+
+Type: 0
+Flags: 0
+Data: 我一边注意着尽量不给予太强烈的刺激，一边轻轻地吸吮起阳葵的乳头。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x30\x33
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯、哈……啊、呼……嗯！,C01a00080032
+
+Type: 0
+Flags: 2
+Data: 奏介,嗯……唔……
+
+Type: 0
+Flags: 0
+Data: 虽然只是轻轻一吸，但温热而粘稠的母乳立刻就溢满了我的口腔。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 阳葵,啊啊……哥哥在吸我的胸部……嗯呼、要出来了……呀……,C01a00080033
+
+Type: 0
+Flags: 0
+Data: 阳葵的母乳在我的口中一下子扩散开来……虽然也听说过会有腥味，但完全没有那回事，反倒是那淡淡的甜味让人感觉很舒服。
+
+Type: 0
+Flags: 2
+Data: 奏介,啾……嗯啾……啾噗……嗯啾……
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x30\x33
+
+Type: 0
+Flags: 3
+Data: 阳葵,哈啊……嗯、啊……嗯嗯……嗯、呼……！,C01a00080034
+
+Type: 0
+Flags: 0
+Data: 虽然阳葵时不时会因为刺激而眯起眼睛，但看来似乎并没有感到疼痛，她就这样顺从地将身体交给了我。
+
+Type: 0
+Flags: 0
+Data: 我用上下嘴唇温柔地包裹住整个乳头，以一种用吸管吸吮的感觉，轻轻地持续吸吮着阳葵的乳头。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯啊……呼、啊、要、要洒出来了哦……嗯！,C01a00080035
+
+Type: 0
+Flags: 0
+Data: 在我继续轻轻吸吮的时候，另一边的乳头也开始渗出了新的母乳。
+
+Type: 0
+Flags: 2
+Data: 奏介,啾吧……喔喔，另一边也是吗
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x31\x5F\x58\x30\x32\x5F\x41
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x30\x36
+
+Type: 0
+Flags: 0
+Data: 说不定味道会有些不一样呢……我一边抱着这样的好奇心，一边还是试着吸了吸那挺立着的顶端。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x30\x38
+
+Type: 0
+Flags: 3
+Data: 阳葵,哈……嗯嗯、要出来了哦……哥哥……啊……,C01a00080036
+
+Type: 0
+Flags: 2
+Data: 奏介,嗯嗯……嗯咕、嗯唔……嗯嗯、嗯……嗯嗯……
+
+Type: 0
+Flags: 0
+Data: 再次于口中扩散开的温柔滋味，老实说我几乎分辨不出区别。
+
+Type: 0
+Flags: 0
+Data: 但是，这边乳头的坚挺触感也让我的嘴唇感到很舒服，我忘我地含住那花蕾，用舌头舔弄着刺激着顶端本身。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x30\x36
+
+Type: 0
+Flags: 3
+Data: 阳葵,哈啊……啊呜、顶端……好烫哦……嗯、哥哥……,C01a00080037
+
+Type: 0
+Flags: 2
+Data: 奏介,嗯唔、啾噗……尽管多流一些出来哦……我还能继续喝呢，嗯啾……
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x30\x37
+
+Type: 0
+Flags: 3
+Data: 阳葵,啊呜！啊啊……要出来了、哥哥……嗯嗯！,C01a00080038
+
+Type: 0
+Flags: 2
+Data: 奏介,哎呀……啾噗……嗯嗯、咕……嗯咕……
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x30\x33
+
+Type: 0
+Flags: 0
+Data: 我正沉迷地吸吮着这边，而另一边的乳头也同时溢出了母乳，为了不让它洒出来，我便交替着用嘴去接。
+
+Type: 0
+Flags: 0
+Data: 一会儿右边一会儿左边，然后再到右边，虽然忙得不可开交，但为了这温柔滋味的母乳，我一点也不觉得辛苦。
+
+Type: 0
+Flags: 2
+Data: 奏介,真好喝啊……阳葵的母乳……啾噗、嗯……感觉怎么喝都喝不够啊……
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,是……这样啊。我的母乳……有那么好喝吗？,C01a00080039
+
+Type: 0
+Flags: 2
+Data: 奏介,嗯，一点异味都没有，还能感到一丝甜味哦。感觉也很有营养呢
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 阳葵,唔……啊、嗯嗯……！,C01a00080040
+
+Type: 0
+Flags: 2
+Data: 奏介,喔……刚说完就又出来了啊。啾噗、嗯……啾吧、啾呜……
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x30\x33
+
+Type: 0
+Flags: 3
+Data: 阳葵,啊啊……嗯、舌头也顶上来了……哈……嗯呼……,C01a00080041
+
+Type: 0
+Flags: 0
+Data: 我的吸吮变得大胆起来，舌尖也开始顶弄起乳头，仿佛在催促阳葵分泌出新的母乳。
+
+Type: 0
+Flags: 2
+Data: 奏介,啾呜……嗯嗯、啊啊……还在流出来啊……嗯啾、啾噗……
+
+Type: 0
+Flags: 0
+Data: 吸吮着妹妹双胸的新任教师……光看字面意思绝对是不行的，但我已经豁出去了，什么都不想，只顾舔舐着溢出的母乳。
+
+Type: 48
+Flags: 402
+Data: 
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 阳葵,哥哥……嗯、那个……呐？,C01a00080042
+
+Type: 0
+Flags: 2
+Data: 奏介,啾噗……嗯，怎么了，差不多要停下来了吗？
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,唔……这个我还不知道……不过……我的胸部……很好喝的，对吧？,C01a00080043
+
+Type: 0
+Flags: 2
+Data: 奏介,哦……喔。这个……嘛……
+
+Type: 0
+Flags: 0
+Data: 再次被她本人当面这么问，让我感到相当难为情，不过我还是老实地点了点头。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x30\x34
+
+Type: 0
+Flags: 3
+Data: 阳葵,那个……我也想尝尝看……可以吗？,C01a00080044
+
+Type: 0
+Flags: 2
+Data: 奏介,诶……你、你是说……喝你自己的母乳吗？
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,唔、嗯,C01a00080045
+
+Type: 0
+Flags: 0
+Data: 阳葵满脸通红地，小声点了一下头。
+
+Type: 0
+Flags: 2
+Data: 奏介,这个嘛……你想喝倒是没问题，可我们又没有杯子啊……
+
+Type: 0
+Flags: 0
+Data: 话虽如此，总不能让她用脚边的水桶吧。
+
+Type: 0
+Flags: 0
+Data: 正当我不知如何是好时，阳葵用细若蚊蝇的声音对我低语——
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 阳葵,所以……能不能从哥哥的嘴里，喂我喝……？,C01a00080046
+
+Type: 0
+Flags: 2
+Data: 奏介,嘴、嘴巴！？
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,…………嗯……,C01a00080047
+
+Type: 0
+Flags: 0
+Data: 阳葵又一次，丝毫没有意识到自己说出了多么大胆的话，轻轻地点了点头。
+
+Type: 0
+Flags: 2
+Data: 奏介,那个，呃……也就是说，又要……接吻……？
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 阳葵,不是接吻哦……是口移嘛……,C01a00080048
+
+Type: 0
+Flags: 2
+Data: 奏介,这、这不是一回事嘛……？
+
+Type: 0
+Flags: 3
+Data: 阳葵,……口移……,C01a00080049
+
+Type: 0
+Flags: 0
+Data: 阳葵目不转睛地看着我，丝毫没有要轻易让步的意思。
+
+Type: 0
+Flags: 0
+Data: 怎么说呢，我感觉处于榨乳状态的阳葵比平时要爱撒娇得多，而且还有一种不容我拒绝的魄力。
+
+Type: 0
+Flags: 3
+Data: 阳葵,………………,C01a00080050
+
+Type: 0
+Flags: 2
+Data: 奏介,我、我知道了啦。那个……就一小口哦？
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯……谢谢你，哥哥,C01a00080051
+
+Type: 0
+Flags: 0
+Data: 看到她那温柔的微笑，我就只能乖乖投降了。
+
+Type: 0
+Flags: 2
+Data: 奏介,那……你稍微等一下……嗯，啾呜呜……
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x31\x5F\x58\x30\x32\x5F\x41
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x30\x33
+
+Type: 0
+Flags: 3
+Data: 阳葵,咿呀……！,C01a00080052
+
+Type: 0
+Flags: 0
+Data: 为了喂阳葵喝，我稍微用力地吸吮起乳头，就那样让奶水在口中积存起来。
+
+Type: 0
+Flags: 2
+Data: 奏介,唔……
+
+Type: 0
+Flags: 0
+Data: 之后我用下巴轻轻示意，阳葵便开心地凑了过来，吸住了我的嘴唇。
+
+Type: 48
+Flags: 402
+Data: 
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x32\x39
+
+Type: 0
+Flags: 3
+Data: 阳葵,唔、呼……嗯嗯……啾……唔唔唔、唔嗯……嗯……,C01a00080053
+
+Type: 0
+Flags: 0
+Data: 我将口中的母乳直接渡入了阳葵的口中。
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x46\x5F\x30\x31\x5F\x4B\x30\x31\x5F\x41
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x33\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯呼……啾……唔嗯、唔……～唔、唔嗯……唔嗯……唔嗯……～,C01a00080054
+
+Type: 0
+Flags: 0
+Data: 阳葵的喉咙咕嘟一响将奶水咽下，她的表情随之变得迷离，并长舒了一口气。
+
+Type: 48
+Flags: 402
+Data: 
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x33\x32
+
+Type: 0
+Flags: 3
+Data: 阳葵,噗哈……嗯，真的耶……感觉有点甜甜的……,C01a00080055
+
+Type: 0
+Flags: 2
+Data: 奏介,是、是吗。我自己尝起来，也觉得是那样呢
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯，不是砂糖的那种甜，而是更加自然的感觉……,C01a00080056
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x33\x33
+
+Type: 0
+Flags: 3
+Data: 阳葵,那个，哥哥……我还想要……～,C01a00080057
+
+Type: 0
+Flags: 2
+Data: 奏介,还、还要！？
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x33\x32
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯……我还要嘛……,C01a00080058
+
+Type: 0
+Flags: 2
+Data: 奏介,……那、那么
+
+Type: 0
+Flags: 0
+Data: 我彻底随波逐流，再次吸住了阳葵的乳头。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x30\x32
+
+Type: 0
+Flags: 2
+Data: 奏介,嗯啾……啾噗……唔嗯……
+
+Type: 0
+Flags: 3
+Data: 阳葵,哈啊……啊，又要出来了……唔、唔嗯嗯……！,C01a00080059
+
+Type: 0
+Flags: 0
+Data: 我本以为已经吸干大半了，但在新的刺激下，母乳又从阳葵的乳头里喷涌而出。
+
+Type: 0
+Flags: 0
+Data: 我再次将奶水含在口中……然后又一次和阳葵双唇相接。
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x46\x5F\x30\x31\x5F\x4B\x30\x32\x5F\x41
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x33\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯呼……哈嗯唔……啊、唔嗯……啧……嗯啾……啾呜呜……,C01a00080060
+
+Type: 0
+Flags: 0
+Data: 我们交换着混有奶水的吻，阳葵很自然地把舌头缠了上来，仿佛还想要更多。
+
+Type: 0
+Flags: 0
+Data: 湿滑的舌尖仿佛拥有意志般交叠在一起，我们交换的不仅仅是奶水，还有彼此的唾液。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x33\x30
+
+Type: 0
+Flags: 3
+Data: 阳葵,啊唔……唔嗯、啾噗……啧……唔嗯、啧弄、啧……嗯啧呜……,C01a00080061
+
+Type: 0
+Flags: 2
+Data: 奏介,阳葵……唔嗯嗯、哈姆……嗯……啧……嗯啧……
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x46\x5F\x30\x31\x5F\x4B\x30\x34\x5F\x41
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x32\x39
+
+Type: 0
+Flags: 3
+Data: 阳葵,哥哥……啧……唔嗯、啧、啾噗……嗯、啧呜……,C01a00080062
+
+Type: 0
+Flags: 0
+Data: 我和妹妹……而且还是在教室里。做这种事真的好吗……？
+
+Type: 0
+Flags: 0
+Data: 心中响起的这阵警钟，反而成了助兴剂，让我们的吻变得更加热烈。
+
+Type: 0
+Flags: 0
+Data: 喂我喝奶这个目的早已被抛在脑后，我们只是一味地将舌头交缠在一起，品味着黏膜湿滑的触感。
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x33\x30
+
+Type: 0
+Flags: 3
+Data: 阳葵,唔……哈姆、啾噗……哥……呜……唔、奶水又要……出来了……嗯呼……唔嗯！,C01a00080063
+
+Type: 0
+Flags: 0
+Data: 或许是在沉溺于热吻之时，即便没有刺激胸部，也让她再次涌出奶水了吧——
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x33\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,唔嗯……啾噗……唔呼、唔嗯、啧……唔嗯嗯！,C01a00080064
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x7A\x65\x63\x68\x6F\x75
+
+Type: 0
+Flags: 0
+Data: 阳葵的身体再次颤抖起来。但她仿佛毫不在意一般，继续和我接吻，不愿分开。
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x46\x5F\x30\x31\x5F\x4B\x30\x34\x5F\x41
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x35\x5F\x31\x30\x33\x30
+
+Type: 0
+Flags: 3
+Data: 阳葵,啾……嗯呼……嗯……啾噗呜……,C01a00080065
+
+Type: 0
+Flags: 2
+Data: 奏介,阳葵……唔嗯、啾……啧、唔嗯……啧……啧……
+
+Type: 0
+Flags: 0
+Data: 结果，我也顺从了她。把母乳抛在脑后，我们暂时沉醉在热吻之中。
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x62\x6C\x61\x63\x6B\x6F\x75\x74\x5F\x73\x68\x6F\x72\x74
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x36
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x31\x5F\x31\x30\x31\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯……哈啊……哈……哈……嗯、哈……,C01a00080066
+
+Type: 0
+Flags: 0
+Data: 我们一直亲吻到快要窒息，直到嘴唇终于分开，阳葵才露出一副完全陶醉的表情，静静地调整着呼吸。
+
+Type: 0
+Flags: 2
+Data: 奏介,你、你还好吗？阳葵……
+
+Type: 0
+Flags: 3
+Data: 阳葵,啊……嗯，我没事啦……,C01a00080067
+
+Type: 0
+Flags: 2
+Data: 奏介,你看上去可不怎么像没事的样子啊……
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x31\x5F\x31\x30\x31\x34
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯……不过，我现在舒服多了。果然，能让哥哥来做真是太好了……,C01a00080068
+
+Type: 0
+Flags: 0
+Data: 阳葵嫣然一笑，接着便毫不犹豫地、紧紧抱住了我。
+
+Type: 0
+Flags: 2
+Data: 奏介,喂、喂……
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x31\x5F\x31\x30\x31\x33
+
+Type: 0
+Flags: 3
+Data: 阳葵,啊……抱歉。衣服……会弄脏的吧,C01a00080069
+
+Type: 0
+Flags: 2
+Data: 奏介,不，那个，我不是那个意思啦……喏，手帕
+
+Type: 32
+Flags: 2
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x31\x5F\x31\x30\x31\x34
+
+Type: 0
+Flags: 3
+Data: 阳葵,谢谢……嗯咻……,C01a00080070
+
+Type: 0
+Flags: 0
+Data: 阳葵接过我的手帕，我还以为她会擦自己的胸部，没想到她却开始擦拭我微湿的衬衫。
+
+Type: 0
+Flags: 2
+Data: 奏介,没、没事的。我自己来就行，阳葵你也擦擦你自己的吧
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯……但是，我就是想帮你做,C01a00080071
+
+Type: 0
+Flags: 0
+Data: 结果，我还是任由阳葵摆布，让她帮我处理了各种善后事宜。
+
+Type: 0
+Flags: 0
+Data: 在那期间，她的胸部一直在轻轻晃动，让我焦躁不安，不知道自己的理性还能坚持到什么时候。
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x63\x65\x6E\x65\x5F\x65\x6E\x64
+
+Type: 16
+Flags: 3
+Data: 
+

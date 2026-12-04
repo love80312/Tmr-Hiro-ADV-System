@@ -1,0 +1,381 @@
+TMRHIRO-SRP-TEXT/4
+Encoding: GBK
+HeaderCount: 94
+ParsedCount: 94
+
+Type: 80
+Flags: 20
+Data: \x67\x00
+
+Type: 80
+Flags: 21
+Data: 偷偷地自慰！？
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x34
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x30\x35\x30\x30\x5F\x62
+
+Type: 0
+Flags: 2
+Data: 奏介,所以说……这里所谓的主观，并不仅仅指作者一人的心情，而是可以解释为包含了与作者立场相同的人们在内的主观
+
+Type: 0
+Flags: 0
+Data: 午休结束，是下午的第一堂课。
+
+Type: 0
+Flags: 0
+Data: 轮到我负责的班级上课了，学生们都在认真地听讲。
+
+Type: 0
+Flags: 2
+Data: 奏介,那么，我们来做个小测验吧。内容是填空汉字，还有四字成语……时间是５分钟
+
+Type: 48
+Flags: 200
+Data: \x00\x00\x0F\x27\x53\x45\x5F\x62\x30\x31\x5F\x30\x38\x30\x31
+
+Type: 0
+Flags: 0
+Data: 我刚下达指示，教室里便同时响起了笔尖划过纸张的声音。
+
+Type: 0
+Flags: 6
+Data: 奏介,明明下午第一节课最容易犯困，但大家还是这么热情，真让人有干劲啊……
+
+Type: 0
+Flags: 0
+Data: 我站在讲台上环视整个班级，要是有学生打瞌睡，马上就能发现。
+
+Type: 0
+Flags: 0
+Data: 学生时代，我天真地以为只要巧妙地低下头就不会被发现，可自己当上老师后才深刻地明白，这想法大错特错。
+
+Type: 0
+Flags: 6
+Data: 奏介,嘛……不过要说在笔记本上涂鸦什么的，我还是不太能发现就是了……
+
+Type: 0
+Flags: 0
+Data: 听老教师说，那种事也能渐渐凭感觉看出来。
+
+Type: 0
+Flags: 0
+Data: 现在的我还很难区分出，学生们到底是在抄写板书，还是在随手涂鸦。
+
+Type: 0
+Flags: 0
+Data: 嘛，不过也不用那么斤斤计较，毕竟大家都在认真上课，所以也没什么好担心的……
+
+Type: 48
+Flags: 2
+Data: \xB8\x0B
+
+Type: 0
+Flags: 2
+Data: 奏介,嗯……？
+
+Type: 0
+Flags: 0
+Data: 在大家都在做题的时候，我看到了一个举止可疑的学生。
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x38
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x38\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 2
+Data: 奏介,阳葵……？
+
+Type: 0
+Flags: 0
+Data: 她摊开着教科书，身体却坐立不安地摇晃着。
+
+Type: 0
+Flags: 0
+Data: 她微微弓着身子前倾的姿势，一点也不像平时总是挺直腰板的阳葵。
+
+Type: 0
+Flags: 0
+Data: 难道是身体不舒服吗……就在我这么想着，正要走近她的时候。
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x31\x33
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x33\x34\x5F\x32\x30\x30\x31
+
+Type: 48
+Flags: 301
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x4B\x5F\x30\x30\x31
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x31\x5F\x58\x30\x31\x5F\x41
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯……呼……嗯……,C01a01030001
+
+Type: 0
+Flags: 6
+Data: 奏介,诶……？等、等等……阳葵……你这家伙……
+
+Type: 0
+Flags: 0
+Data: 她的手正不安分地向下伸去，呼吸也变得有些紊乱……。
+
+Type: 0
+Flags: 0
+Data: 因为是在课桌底下，所以我没法完全看清她的样子，但这个姿势是……。
+
+Type: 0
+Flags: 6
+Data: 奏介,难、难道说……您这是在自慰吗——！？
+
+Type: 0
+Flags: 0
+Data: 我起初还以为她又是胸部发胀快要溢出母乳了，但她的注意力似乎并不在上半身。
+
+Type: 0
+Flags: 0
+Data: 她的手反而伸向了下半身……说得更直白点，就是双腿之间。
+
+Type: 0
+Flags: 0
+Data: 阳葵竟然在课堂上，大胆地实践着我前不久才教给她的自慰方法。
+
+Type: 0
+Flags: 6
+Data: 奏介,不不不……这太不妙了吧。万一被谁发现了的话……
+
+Type: 0
+Flags: 0
+Data: 幸运的是，阳葵的座位在教室后面，不用担心会被上课中的学生轻易发现。
+
+Type: 0
+Flags: 0
+Data: 话虽如此，但也无法断言，她就绝没有可能在某个时候因为什么意外而被发现。
+
+Type: 0
+Flags: 0
+Data: 而且，阳葵的心思似乎全在自慰上，她本人好像还没察觉到我发现了这件事。
+
+Type: 0
+Flags: 6
+Data: 奏介,该、该怎么办……有没有什么能不动声色地提醒她一下的办法……
+
+Type: 0
+Flags: 0
+Data: 我要不要慢慢在教室里绕一圈，然后轻轻拍一下她的肩膀呢。
+
+Type: 0
+Flags: 6
+Data: 奏介,不对，可是……万一那样吓到阳葵的话……
+
+Type: 0
+Flags: 0
+Data: 万一她发出什么奇怪的声音，光是那样就会把所有人的目光都吸引过来。
+
+Type: 0
+Flags: 0
+Data: 之后必须得提醒她一下，但现在无论如何都绝对不能让其他学生察觉到。
+
+Type: 0
+Flags: 6
+Data: 奏介,话又说回来……
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x33\x34\x5F\x32\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 阳葵,……嗯……嗯嗯……嗯，呼……,C01a01030002
+
+Type: 0
+Flags: 0
+Data: 声音倒是基本都压抑住了，但那副焦急难耐的表情，虽说是我妹妹，却有着惊人的破坏力。
+
+Type: 0
+Flags: 3
+Data: 阳葵,……啊……嗯……嗯嗯，呼……嗯呜……,C01a01030003
+
+Type: 0
+Flags: 0
+Data: 而且，我感觉她正一点点地、逐渐兴奋起来。
+
+Type: 0
+Flags: 0
+Data: ……再这样下去，她真的可能会忍不住发出声音来。我必须在那之前，想点办法——
+
+Type: 0
+Flags: 2
+Data: 学生Ａ,那个，老师？
+
+Type: 48
+Flags: 302
+Data: 
+
+Type: 48
+Flags: 402
+Data: 
+
+Type: 48
+Flags: 1
+Data: 
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x69\x74\x65\x6E\x5F\x6B\x69\x72\x69\x6B\x61\x65
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x34
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x30\x35\x30\x30\x5F\x62
+
+Type: 0
+Flags: 2
+Data: 奏介,是、是咿！？
+
+Type: 0
+Flags: 2
+Data: 学生Ａ,诶……啊，您、您没事吧……老师？
+
+Type: 0
+Flags: 0
+Data: 突然被人搭话，我不由自主地发出了一声蠢叫。
+
+Type: 0
+Flags: 0
+Data: 理所当然地，全班的视线一下子全都集中到了我身上，然后阳葵也——
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x69\x74\x65\x6E\x5F\x6B\x69\x72\x69\x6B\x61\x65
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x30\x35\x30\x30\x5F\x62
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x35\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 阳葵,…………唔…………,C01a01030004
+
+Type: 0
+Flags: 0
+Data: 她总算是回过神来，看样子是停下了自慰的动作。
+
+Type: 0
+Flags: 0
+Data: 我远远地确认了一下情况，松了口气的同时，试着装傻蒙混过去。
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x69\x74\x65\x6E\x5F\x6B\x69\x72\x69\x6B\x61\x65
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x30\x35\x30\x30\x5F\x62
+
+Type: 0
+Flags: 2
+Data: 奏介,哦、哦哦，抱歉。我刚才在想点事情……
+
+Type: 0
+Flags: 2
+Data: 学生Ｂ,哈哈，老师您没事儿吧。已经过去５分钟了吧
+
+Type: 0
+Flags: 2
+Data: 奏介,啊——，都、都过去这么久了吗。看来是我发呆发过头了
+
+Type: 0
+Flags: 2
+Data: 学生Ｃ,老师，现在吃午饭还太早了哦
+
+Type: 0
+Flags: 2
+Data: 学生Ｄ,就是说啊—，明明还有一节课，脑子里就已经装不下别的东西了？
+
+Type: 0
+Flags: 2
+Data: 奏介,对对，我就是在期待午饭的菜单……
+
+Type: 48
+Flags: 200
+Data: \x00\x00\x0F\x27\x53\x45\x5F\x62\x30\x33\x5F\x30\x30\x30\x34
+
+Type: 0
+Flags: 2
+Data: 奏介,才不是啦！
+
+Type: 0
+Flags: 2
+Data: 奏介,抱歉，你们就饶了我吧。呃，对了，我们刚才在做汉字题目吧
+
+Type: 48
+Flags: 202
+Data: 
+
+Type: 0
+Flags: 0
+Data: 教室里传开一阵窃笑，但很快就平息下来，恢复了安静。
+
+Type: 0
+Flags: 0
+Data: 看来并没有学生注意到阳葵的样子，阳葵自己也没有再继续自慰。
+
+Type: 0
+Flags: 2
+Data: 奏介,没错，这个字读作『ほしいまま』。顺带一提，纵横的纵字，对吧。这个字也能读作『ほしいまま』，意思是……
+
+Type: 0
+Flags: 0
+Data: 话说回来，刚才那一下真是吓得我心惊胆战。希望她没有在别的课上也这么干才好……
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x69\x74\x65\x6E\x5F\x6B\x69\x72\x69\x6B\x61\x65
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x30\x35\x30\x30\x5F\x62
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x31\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x31\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 阳葵,………………,C01a01030005
+
+Type: 0
+Flags: 0
+Data: 阳葵若无其事地继续上课，让我非常在意，那一天，我的视线始终无法从她身上移开。
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x63\x65\x6E\x65\x5F\x65\x6E\x64
+
+Type: 16
+Flags: 3
+Data: 
+

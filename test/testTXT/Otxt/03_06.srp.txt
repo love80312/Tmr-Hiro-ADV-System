@@ -1,0 +1,1913 @@
+TMRHIRO-SRP-TEXT/4
+Encoding: GBK
+HeaderCount: 477
+ParsedCount: 477
+
+Type: 80
+Flags: 20
+Data: \x33\x01
+
+Type: 80
+Flags: 21
+Data: 后面的第一次也是老哥的
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x35
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x30\x37\x30\x30\x5F\x63
+
+Type: 0
+Flags: 2
+Data: 学生Ａ,老师再见——
+
+Type: 0
+Flags: 2
+Data: 奏介,哦，再见——
+
+Type: 0
+Flags: 2
+Data: 学生Ｂ,我先走啦——
+
+Type: 0
+Flags: 2
+Data: 奏介,哦—，路上小心啊——
+
+Type: 0
+Flags: 0
+Data: 放学后，校园里弥漫着一股悠闲的氛围。有人匆匆回家，也有人因社团活动或学园祭的准备而留下。
+
+Type: 0
+Flags: 2
+Data: 学生Ｃ,啊，浮间老师。你好啊
+
+Type: 0
+Flags: 2
+Data: 奏介,哦，现在去参加社团活动吗？加油啊——
+
+Type: 0
+Flags: 2
+Data: 学生Ｃ,好嘞！
+
+Type: 0
+Flags: 0
+Data: 也许是因为我是个新手老师，年龄也和他们相近吧，这里的学生们都会很爽快地和我打招呼。
+
+Type: 0
+Flags: 0
+Data: 他们对我这个长辈老师，既保留着敬意，又不会感到畏惧和紧张。
+
+Type: 0
+Flags: 2
+Data: 奏介,嘛……对我来说这或许是正好的距离感吧
+
+Type: 0
+Flags: 0
+Data: 我正为这种恰到好处的感觉而心情舒畅，一边走在走廊上——
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x33\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x32\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 澪,拜拜～～,C03a03070001
+
+Type: 0
+Flags: 2
+Data: 奏介,嗯……，澪？
+
+Type: 0
+Flags: 0
+Data: 澪大概是刚走出教室吧，看样子正在和朋友挥手告别。
+
+Type: 0
+Flags: 0
+Data: 她的视线完全朝向那边，丝毫没有注意到身后的我。
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x31\x30
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x33\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x31\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 2
+Data: 奏介,哼哼……破绽百出啊，澪
+
+Type: 0
+Flags: 0
+Data: 对我这个动不动就被她吓一跳的人来说，一个绝佳的报复机会来了。
+
+Type: 0
+Flags: 0
+Data: 偶尔我也得吓唬她一下，不然可就算不上扯平了。
+
+Type: 0
+Flags: 2
+Data: 奏介,…………
+
+Type: 0
+Flags: 0
+Data: 我屏住呼吸，一点点地靠近澪。
+
+Type: 0
+Flags: 0
+Data: 澪独自一人后，不知为何没有离开，而是把手背到身后，扭扭捏捏的。
+
+Type: 0
+Flags: 0
+Data: 总之，这种机会可不多得。我悄悄地从她的死角接近，在最后一刻——
+
+Type: 32
+Flags: 410
+Data: \x00\x02
+
+Type: 0
+Flags: 2
+Data: 奏介,哇！
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x33\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x36\x2F\x31\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 澪,咿呀啊啊啊啊啊啊！？,C03a03070002
+
+Type: 0
+Flags: 2
+Data: 奏介,喔哇！？
+
+Type: 0
+Flags: 0
+Data: 她的反应比我想象的还要夸张，连我自己都发出了奇怪的声音。
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x33\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x38\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 澪,啊……哈啊啊啊啊啊……,C03a03070003
+
+Type: 0
+Flags: 0
+Data: 于是，澪就这么无力地瘫软在了原地。
+
+Type: 0
+Flags: 2
+Data: 奏介,欸？喂、喂，澪，你没事吧！？
+
+Type: 0
+Flags: 3
+Data: 澪,啊……老、老哥……,C03a03070004
+
+Type: 0
+Flags: 2
+Data: 奏介,抱歉，没想到会把你吓成那样……
+
+Type: 0
+Flags: 2
+Data: 奏介,话说回来，喂，你脸怎么这么红啊。是不是发烧了……？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x33\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x35\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 澪,欸……啊……那个……那是因为……,C03a03070005
+
+Type: 0
+Flags: 2
+Data: 奏介,难道是感冒加重了？要去一趟保健室吗？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x33\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x38\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 澪,啊，不是的，不是那样的。不是感冒之类的……,C03a03070006
+
+Type: 0
+Flags: 2
+Data: 奏介,就算你这么说，可你看着确实像发烧了啊。与其硬撑到后面加重病情，不如现在好好去检查一下……
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x33\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x35\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 澪,不是那样的……啊—，嗯，不过……那，老哥……你能陪我一起去吗？,C03a03070007
+
+Type: 0
+Flags: 2
+Data: 奏介,当然了。真对不起啊，偏偏在这种时候吓唬你
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x33\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x32\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 澪,嗯嗯，没事啦……嘿嘿，没想到老哥你也会做那种事，还挺有趣的,C03a03070008
+
+Type: 0
+Flags: 2
+Data: 奏介,毕竟平时老是被你捉弄嘛……啊，对了，澪，保健室不是这边哦？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x33\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x31\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 澪,嗯，没关系啦。你不是会陪我一起去吗？,C03a03070009
+
+Type: 0
+Flags: 2
+Data: 奏介,啊、嗯，但这边是反方向啊……
+
+Type: 0
+Flags: 3
+Data: 澪,好啦好啦。来嘛，这边这边,C03a03070010
+
+Type: 48
+Flags: 2
+Data: \xB8\x0B
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x62\x6C\x61\x63\x6B\x6F\x75\x74\x5F\x73\x68\x6F\x72\x74
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x35
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x30\x36\x30\x30\x5F\x63
+
+Type: 0
+Flags: 0
+Data: 她把我带到的地方，是一间出了名没什么人来的空教室。也是我之前帮她挤母乳的地方。
+
+Type: 0
+Flags: 2
+Data: 奏介,喂……所以，这里是……
+
+Type: 0
+Flags: 0
+Data: 澪刚把我推进去，就紧紧地抱住了我。
+
+Type: 0
+Flags: 2
+Data: 奏介,突、突然是怎么了……喂、喂，唔嗯……！
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x31\x33
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x38\x30\x5F\x33\x30\x30\x35
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x46\x5F\x30\x33\x5F\x4B\x30\x33\x5F\x41
+
+Type: 0
+Flags: 3
+Data: 澪,哈……唔嗯嗯……啧、啾……啊嗯……啾、嗯哈……唔嗯……,C03a03070011
+
+Type: 0
+Flags: 0
+Data: 我连说话的空隙都没有，嘴唇就被堵住了，舌头黏腻地缠了上来。
+
+Type: 0
+Flags: 2
+Data: 奏介,喂、我说你……啊、唔嗯……嗯呼……唔……唔嗯……
+
+Type: 0
+Flags: 3
+Data: 澪,嗯嗯、啾噗、舔……都怪老哥不好啦……嗯啾、舔……噜噗……,C03a03070012
+
+Type: 0
+Flags: 2
+Data: 奏介,我、我……？
+
+Type: 0
+Flags: 3
+Data: 澪,谁让你突然吓我一跳啦……舔、嗯、嗯舔……舔、嗯呼……,C03a03070013
+
+Type: 0
+Flags: 2
+Data: 奏介,啾噗、不是，那件事是我不对……嗯，但也不至于要这样吧……
+
+Type: 0
+Flags: 3
+Data: 澪,因为人家心跳得好快嘛。嗯、老哥……你可得负责哦……啾噗、嗯……,C03a03070014
+
+Type: 0
+Flags: 0
+Data: 澪一边说着近乎强词夺理的话，一边很自然地把手伸向我的胯下，诱惑般地抚摸着我的肉棒。
+
+Type: 0
+Flags: 0
+Data: 在交换了大量唾液的深吻下，我的那话儿转眼间就进入临战状态，变得硬邦邦的，连我自己都觉得它反应太过老实了。
+
+Type: 48
+Flags: 402
+Data: 
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x38\x30\x5F\x33\x30\x30\x33
+
+Type: 0
+Flags: 3
+Data: 澪,嗯呼……老哥的心也跳得很快呢……肉棒，已经胀得快要裂开了……,C03a03070015
+
+Type: 0
+Flags: 2
+Data: 奏介,那、那是因为……
+
+Type: 0
+Flags: 3
+Data: 澪,好啦，什么都别说。嗯呼～首先得好好帮你准备一下才行呢……,C03a03070016
+
+Type: 0
+Flags: 0
+Data: 澪露出意味深长的微笑，我刚看到她转眼间就敞开了制服的前襟……
+
+Type: 0
+Flags: 0
+Data: 在我不知所措的时候，我的裤子也被她麻利地脱了下来，肉棒被柔软地夹进了她的乳沟里。
+
+Type: 32
+Flags: 0
+Data: \x03\x00\x66\x6D\x5F\x30\x34\x34\x5F\x33\x30\x30\x31
+
+Type: 0
+Flags: 2
+Data: 奏介,澪、澪……现、现在不太好吧……
+
+Type: 0
+Flags: 3
+Data: 澪,没事的啦，老哥你也知道这里基本不会有人来的吧？,C03a03070017
+
+Type: 0
+Flags: 2
+Data: 奏介,话、话是这么说没错，但还有很多人没走，而且为了准备学园祭，也不知道什么时候会有人跑过来啊……
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x34\x5F\x33\x30\x30\x34
+
+Type: 0
+Flags: 3
+Data: 澪,好啦，就交给澪吧。嗯，而且老哥的肉棒也说它想要了,C03a03070018
+
+Type: 0
+Flags: 0
+Data: 在我不知所措的时候，我的裤子也被她麻利地脱了下来，肉棒被柔软地夹进了她的乳沟里。
+
+Type: 0
+Flags: 0
+Data: 无论何时触摸都柔软而富有弹性的那个地方，这次也舒服得让我腰都快化了，转眼间就让它进入了临战状态。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x34\x5F\x33\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 澪,呵呵，你还真是干劲十足呢，老哥～,C03a03070019
+
+Type: 0
+Flags: 2
+Data: 奏介,唔……嗯……
+
+Type: 0
+Flags: 0
+Data: 我的肉棒确实挺得笔直，所以我根本无从反驳。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x34\x5F\x33\x30\x30\x34
+
+Type: 0
+Flags: 3
+Data: 澪,嗯，嘿咻……我会用胸部，让你的肉棒好好爽一爽的……等着哦,C03a03070020
+
+Type: 0
+Flags: 0
+Data: 澪将滑腻的肌肤紧贴上来，从一开始就以相当快的速度套弄着我的肉棒。
+
+Type: 48
+Flags: 301
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x4B\x5F\x33\x30\x32
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x33\x5F\x59\x30\x31\x5F\x41
+
+Type: 0
+Flags: 3
+Data: 澪,哈、呼、嗯、嗯嗯，马上射出来也没关系哦……老哥,C03a03070021
+
+Type: 0
+Flags: 2
+Data: 奏介,就算你叫我马上射……嘛、嘛啊，以这个速度的话，确实……
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x34\x5F\x33\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 澪,因为得让你先射一点精液出来，不然就没法增加润滑了嘛……,C03a03070022
+
+Type: 0
+Flags: 2
+Data: 奏介,增加润滑？这是什么意思？
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x34\x5F\x33\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 澪,呵呵，你马上就会懂的。嗯，连乳头也……像这样，欸呀,C03a03070023
+
+Type: 0
+Flags: 2
+Data: 奏介,唔、嗯……
+
+Type: 0
+Flags: 0
+Data: 坚硬的颗粒被揉搓着压上来，我的腰也不由自主地挺了起来。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x34\x5F\x33\x30\x30\x35
+
+Type: 0
+Flags: 3
+Data: 澪,今天……虽然感觉好像挤不出奶水来……但是，作为代替……嗯呣……,C03a03070024
+
+Type: 0
+Flags: 0
+Data: 黏稠的唾液被涂抹上来，伴随着柔滑而轻柔的动作，她的乳沟也随之摇曳。
+
+Type: 0
+Flags: 3
+Data: 澪,嗯、嗯呼……哈、嗯……这里之类的，是老哥喜欢的地方吧……,C03a03070025
+
+Type: 0
+Flags: 2
+Data: 奏介,呜咕……
+
+Type: 48
+Flags: 402
+Data: 
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x34\x5F\x33\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 澪,能感觉到肉棒的，包皮根部那里对吧……？老哥忍耐时的表情……我可是很清楚的哦～,C03a03070026
+
+Type: 0
+Flags: 0
+Data: 看来通过之前的乳交经验，她的技术已经越来越好了，能够准确地刺激到我的爽点。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x34\x5F\x33\x30\x30\x34
+
+Type: 0
+Flags: 3
+Data: 澪,哈……嗯、呼、嗯嗯……肉棒，开始一跳一跳的了哦……呐，马上射出来也没关系哦？,C03a03070027
+
+Type: 0
+Flags: 0
+Data: 虽然澪这种奇怪地催促我的样子让我有些在意，但反正我也坚持不了多久了。
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x35
+
+Type: 0
+Flags: 2
+Data: 奏介,啊啊……澪，我快要射了……
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x34\x5F\x33\x30\x30\x31
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x34
+
+Type: 0
+Flags: 3
+Data: 澪,嗯……嗯，我知道了……可以哦，嗯呼，射好多好多精液出来也没关系的……嗯、哈、嗯嗯……,C03a03070028
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x33
+
+Type: 0
+Flags: 0
+Data: 在她如此献身的乳交下，我的前端也变得愈发灼热。
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x32
+
+Type: 0
+Flags: 0
+Data: 感受着她那温热柔软的肌肤带来的快感，我几乎已经忍耐不住了。
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x31
+
+Type: 0
+Flags: 2
+Data: 奏介,呜……要射了……！
+
+Type: 32
+Flags: 510
+Data: \x00\x2D
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x79\x61\x73\x65\x69
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x34\x5F\x33\x30\x31\x30
+
+Type: 0
+Flags: 3
+Data: 澪,啊嗯！呼呼，射了好多啊……嗯，黏糊糊的……,C03a03070029
+
+Type: 0
+Flags: 0
+Data: 澪的脸上和胸口沾满了精液，脸上露出了喜悦的笑容。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x34\x5F\x33\x30\x30\x36
+
+Type: 0
+Flags: 3
+Data: 澪,啾……嗯，这黏滑的程度也无可挑剔。这样一来，老哥这边的准备就没问题了呢～,C03a03070030
+
+Type: 0
+Flags: 2
+Data: 奏介,呼哈……准备是指……从刚才开始，你说的那些意有所指的话到底是什么意思……？
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x34\x5F\x33\x30\x30\x37
+
+Type: 0
+Flags: 3
+Data: 澪,嗯，诶嘿嘿……说得也是呢。反正……澪也已经忍不住了……就告诉你吧,C03a03070031
+
+Type: 32
+Flags: 0
+Data: \x03\x00\x42\x47\x30\x36\x30\x30\x5F\x63
+
+Type: 0
+Flags: 2
+Data: 奏介,喂、喂……
+
+Type: 0
+Flags: 3
+Data: 澪,嗯哼……也就是说，就～是这么回事啦……,C03a03070032
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x30\x31
+
+Type: 0
+Flags: 0
+Data: 澪满脸通红，双颊发烫，她就这么顺势褪下裙子，还拉开了内裤，露出了自己的私密之处。
+
+Type: 0
+Flags: 0
+Data: 她高高地抬起一条腿，将澪那重要的地方完全暴露在了我的眼前。
+
+Type: 0
+Flags: 2
+Data: 奏介,什……
+
+Type: 0
+Flags: 0
+Data: 但是，我之所以惊讶，并不是因为她摆出了如此大胆的姿势。
+
+Type: 0
+Flags: 0
+Data: 而是因为在她那敞开的裂缝稍前方，探出来一个很不自然的彩色把手一样的东西。
+
+Type: 0
+Flags: 0
+Data: 那个东西，我记得前不久也见过……没错，那正是肛珠。
+
+Type: 0
+Flags: 0
+Data: 只看得到前端，也就是说，剩下的部分当然是全都塞在澪的身体里了……
+
+Type: 0
+Flags: 2
+Data: 奏介,难道说……你一直都塞着那个吗？
+
+Type: 0
+Flags: 3
+Data: 澪,欸嘿……答对了。把屁股里面清理干净……然后一直塞着的话，就会被撑开，然后习惯了嘛……所以我才这么做的,C03a03070033
+
+Type: 0
+Flags: 2
+Data: 奏介,怎……你这家伙，就用这种状态去学校……不对，话说你到底为什么要这么做啊……
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 澪,那还不是因为……嗯，人家想把后面的第一次也献给老哥嘛……,C03a03070034
+
+Type: 0
+Flags: 2
+Data: 奏介,欸……啊，后、后面的……第一次……！？
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 澪,是啊。我塞着就是为了习惯一下嘛。虽然有点蠢蠢欲动，但我还是能好好上课的……,C03a03070035
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 澪,其实我本来是想等到晚上的，但是老哥你突然吓我，害我猛地跳了起来……,C03a03070036
+
+Type: 0
+Flags: 3
+Data: 澪,就因为那一下，澪就稍微高潮了一下下嘛……,C03a03070037
+
+Type: 0
+Flags: 2
+Data: 奏介,那、那确实是我的错啦……话说回来，那也算是我的错吗？
+
+Type: 0
+Flags: 0
+Data: 我虽然感到很错愕，但视线却迟迟无法从那紧紧塞着的肛珠上移开。
+
+Type: 0
+Flags: 3
+Data: 澪,当然是老哥的错。所以……虽然有点早，但就在这里负起责任来吧～,C03a03070038
+
+Type: 0
+Flags: 2
+Data: 奏介,你说责任……
+
+Type: 0
+Flags: 3
+Data: 澪,嗯，后面的准备……已经做好了哦。呐，老哥……澪啊，早就已经痒得不行了嘛……,C03a03070039
+
+Type: 0
+Flags: 2
+Data: 奏介,………………
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 澪,你看嘛，明明什么都没做，小穴都湿透了不是吗？但是，现在……人家想要的是后面，想要老哥的肉棒……,C03a03070040
+
+Type: 0
+Flags: 0
+Data: 我用力地咽下一口唾沫。她特意抬起一条腿摆出的这个大胆姿势，确实是在引诱着我，让我无法移开视线。
+
+Type: 0
+Flags: 0
+Data: 明明才刚射过，我的肉棒却完全暴露着想要插入的欲望，我能感觉到它已经翘得快要碰到肚脐了。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 澪,呐……老哥，能帮我……把珠子……拔出来吗？,C03a03070041
+
+Type: 0
+Flags: 2
+Data: 奏介,啊……啊、好啊
+
+Type: 0
+Flags: 0
+Data: 面对她的第一个请求，我连连点头，摇摇晃晃地走到澪的身边，轻轻将手搭在了珠子的拉环上。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x30\x33
+
+Type: 0
+Flags: 3
+Data: 澪,呀啊……！,C03a03070042
+
+Type: 0
+Flags: 2
+Data: 奏介,我、我还没拔呢
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 澪,我、我知道……嗯，但是只要稍微动一下，感觉就会传到里面去……,C03a03070043
+
+Type: 0
+Flags: 0
+Data: 看来她吞得很紧啊。总之，不把这东西拔出来就什么都做不了。
+
+Type: 0
+Flags: 2
+Data: 奏介,那……我慢慢拔了哦？要是有什么感觉，一定要告诉我哦？
+
+Type: 0
+Flags: 3
+Data: 澪,嗯，拜托了……啊……嗯、啊……！,C03a03070044
+
+Type: 48
+Flags: 300
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x49\x5F\x32\x30\x31
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x33\x5F\x58\x30\x31\x5F\x41
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x30\x38
+
+Type: 0
+Flags: 0
+Data: 我轻轻地拉动拉环，伴随着一种被卡住的手感，肛门拉珠一点点地露了出来。
+
+Type: 0
+Flags: 3
+Data: 澪,啊……哈、嗯呼……呜……唔嗯……～,C03a03070045
+
+Type: 0
+Flags: 2
+Data: 奏介,没事吧？没有感觉痛之类的吧？
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x30\x36
+
+Type: 0
+Flags: 3
+Data: 澪,嗯，嗯……那个没关系。因为一直放着，所以好像变得非常敏感了……,C03a03070046
+
+Type: 0
+Flags: 0
+Data: 伴随着撩人的喘息，澪的身体轻轻地颤抖了一下。
+
+Type: 0
+Flags: 3
+Data: 澪,我没事的……你继续拔吧？啊、对……哈、嗯嗯、啊、呼……！,C03a03070047
+
+Type: 0
+Flags: 0
+Data: 滑溜溜地，每当一颗珠子露出来，澪就会因为刺激而扭动身体。
+
+Type: 0
+Flags: 0
+Data: 她这么敏感，我的东西真的能进去吗……？
+
+Type: 0
+Flags: 0
+Data: 虽然我这么想，但反过来一想，她到底会有多大的感觉呢……这个妄想也不断膨胀，根本停不下来。
+
+Type: 0
+Flags: 2
+Data: 奏介,马上就全拔完了……剩下的我要一口气拔出来咯
+
+Type: 48
+Flags: 402
+Data: 
+
+Type: 0
+Flags: 3
+Data: 澪,嗯、嗯、来吧……啊、啊咿！,C03a03070048
+
+Type: 48
+Flags: 300
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x49\x5F\x32\x30\x31
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x31\x31
+
+Type: 0
+Flags: 0
+Data: 最后，剩下的珠子滑溜溜地一口气全都滑了出来。肛门拉珠终于被完全拔了出来。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x31\x30
+
+Type: 0
+Flags: 3
+Data: 澪,哈……嗯……啊啊，后穴……感觉凉飕飕的哦……嗯,C03a03070049
+
+Type: 0
+Flags: 0
+Data: 看着微微张开的菊花正缓慢地收缩变小，我的胯下又咚地一下涌上了热血。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x30\x39
+
+Type: 0
+Flags: 3
+Data: 澪,那个……老哥，在屁股的……入口那里，把老哥的精液和……澪的爱液……好好地涂上去，好吗？,C03a03070050
+
+Type: 0
+Flags: 2
+Data: 奏介,啊啊，润滑是这个意思啊……我懂了，你稍等一下
+
+Type: 0
+Flags: 0
+Data: 事已至此，已经没有退路了。为了按她说的进行润滑，我将缠在指尖的粘液温柔地涂抹在她的肛门上。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x31\x31
+
+Type: 0
+Flags: 3
+Data: 澪,呀……嗯、啊……好、好麻啊……～,C03a03070051
+
+Type: 0
+Flags: 2
+Data: 奏介,怎么说呢……感觉，它已经在吸吮我的手指了啊。这么紧，真的没问题吗？
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x31\x30
+
+Type: 0
+Flags: 3
+Data: 澪,大概……我觉得它会好好地扩张开的……老哥，拜托了……,C03a03070052
+
+Type: 0
+Flags: 2
+Data: 奏介,我明白了……总之，别太勉强了哦？要是太痛的话，我马上就停下来，好吗？
+
+Type: 0
+Flags: 3
+Data: 澪,嗯……我知道的。呐……用老哥的肉棒，来侵犯……澪的屁股吧……,C03a03070053
+
+Type: 0
+Flags: 2
+Data: 奏介,哦、哦……那，我进去了哦？
+
+Type: 0
+Flags: 0
+Data: 我也不由得有些紧张，慢慢地将自己的龟头对准了那小小的花蕾。
+
+Type: 48
+Flags: 300
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x49\x5F\x30\x30\x31
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x33\x5F\x58\x30\x31\x5F\x41
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x31\x35
+
+Type: 0
+Flags: 3
+Data: 澪,呜……嗯嗯嗯嗯、呼……唔呜嗯嗯嗯……！,C03a03070054
+
+Type: 0
+Flags: 0
+Data: 最初的抵抗，就来自入口处。
+
+Type: 0
+Flags: 0
+Data: 我紧紧抵住，试着向前推进，但那里比想象中还要狭窄，一下子就卡住了。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x31\x34
+
+Type: 0
+Flags: 3
+Data: 澪,没关系……嗯、用力地插进来……可以的……,C03a03070055
+
+Type: 0
+Flags: 2
+Data: 奏介,啊、啊啊……嘿……咻
+
+Type: 0
+Flags: 3
+Data: 澪,嗯咕、啊、呼……嗯嗯、呜呜嗯……,C03a03070056
+
+Type: 0
+Flags: 0
+Data: 我听话地一用力，肉棒便滋溜一声滑了进去，沉入了她的身体里。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x31\x36
+
+Type: 0
+Flags: 3
+Data: 澪,哈……嗯啊～呀……嗯呼……,C03a03070057
+
+Type: 0
+Flags: 0
+Data: 一旦进入其中，一种湿润的包裹感便油然而生，我也不用再担心会轻易滑出来了。
+
+Type: 0
+Flags: 0
+Data: 不过，里面依旧非常紧绷。
+
+Type: 0
+Flags: 3
+Data: 澪,哈啊……哈啊……嗯、哈啊……嗯、呼……啊……,C03a03070058
+
+Type: 0
+Flags: 0
+Data: 澪的身上渗出了紧张的冷汗，但她还是努力保持着坚强的表情。
+
+Type: 0
+Flags: 2
+Data: 奏介,澪……你没事吧？
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x31\x33
+
+Type: 0
+Flags: 3
+Data: 澪,嗯、呵呵……嗯，我没事……感觉怪怪的，但……不难受哦……,C03a03070059
+
+Type: 0
+Flags: 0
+Data: 为了不让我担心，澪甚至露出了笑容，她轻轻呼出一口气，放松了身体。
+
+Type: 0
+Flags: 0
+Data: 不管怎么说，事前的准备还是起了作用吧。既然如此，我也不能半途而废了。
+
+Type: 0
+Flags: 2
+Data: 奏介,好……看来还能再进去一点。你就这样保持放松，可以吗？
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x31\x38
+
+Type: 0
+Flags: 3
+Data: 澪,嗯……啊、嗯呼、你……在摸我的胸部……,C03a03070060
+
+Type: 0
+Flags: 2
+Data: 奏介,这样能分散你的注意力吧？你看，再忍耐一下就好了
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x32\x30
+
+Type: 0
+Flags: 3
+Data: 澪,呀……嗯啊、呼、嗯咕……啊、哈嗯……,C03a03070061
+
+Type: 0
+Flags: 0
+Data: 噗滋噗滋地，我一点一点地向深处挺进。后面的穴道仿佛没有尽头，能够将我整根肉棒都吞没进去。
+
+Type: 0
+Flags: 2
+Data: 奏介,嗯唔，这下……全都进去了
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x31\x37
+
+Type: 0
+Flags: 3
+Data: 澪,啊……哈啊……嗯，好厉害……唔嗯……真的，全都进去了啊……嗯呼……,C03a03070062
+
+Type: 0
+Flags: 0
+Data: 看来澪自己也再次感到了惊讶。她实际感受到全都插进去了，神情也显得有些感慨。
+
+Type: 0
+Flags: 3
+Data: 澪,这样一来，澪的屁股的第一次……就好好地献给老哥了呢……～,C03a03070063
+
+Type: 0
+Flags: 2
+Data: 奏介,啊啊，是啊。澪的珍贵之处……我又得到了一处啊
+
+Type: 0
+Flags: 3
+Data: 澪,嗯哼……我一辈子都不会让给别人的，因为这是澪宝贵的地方……所以要把它狠狠地蹂躏哦？,C03a03070064
+
+Type: 0
+Flags: 2
+Data: 奏介,明明是宝贵的地方，却要我狠狠蹂躏……你这话说得也太矛盾了吧？
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x31\x38
+
+Type: 0
+Flags: 3
+Data: 澪,啊嗯，真是的。你大概能明白的吧。这种事就凭感觉来嘛—,C03a03070065
+
+Type: 0
+Flags: 2
+Data: 奏介,啊啊，我明白。我得回应澪的心情才行啊。我要慢慢地动了哦？
+
+Type: 0
+Flags: 3
+Data: 澪,嗯、啊……哈、嗯、啊、啊啊、咕啾咕啾地……动起来……～,C03a03070066
+
+Type: 0
+Flags: 0
+Data: 我按照她的要求，小心翼翼地开始抽插。
+
+Type: 48
+Flags: 301
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x50\x5F\x35\x30\x31
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x33\x5F\x49\x30\x31\x5F\x41
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x31\x34
+
+Type: 0
+Flags: 3
+Data: 澪,啊……哈呼……要、要出来了……嗯啊……！,C03a03070067
+
+Type: 0
+Flags: 0
+Data: 肉棒像是拖拽着被撑到极限的褶皱一般，缓缓地露出了身形。
+
+Type: 0
+Flags: 2
+Data: 奏介,从这里……再插到深处……
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x31\x35
+
+Type: 0
+Flags: 3
+Data: 澪,嗯咕嗯！啊嘻……啊、又……进到里面去了……,C03a03070068
+
+Type: 0
+Flags: 0
+Data: 也许是扩张有了效果，虽然是第一次，但缓缓地抽动并没有太大的困难，澪只是稍微动一下就会可爱地呻吟起来。
+
+Type: 0
+Flags: 2
+Data: 奏介,怎么样，澪……难受吗？我感觉已经在好好地动了……
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x31\x34
+
+Type: 0
+Flags: 3
+Data: 澪,嗯、嗯……那个……我说……嗯、比我想象的，完全……不紧……应该说……啊、嗯哼……,C03a03070069
+
+Type: 0
+Flags: 3
+Data: 澪,这样……噗嗤噗嗤地……嗯嗯、屁股……感觉……好舒服……嗯啊、呼、嗯咕……,C03a03070070
+
+Type: 0
+Flags: 0
+Data: 我一看，她的脸上早已淫靡地沉醉着，看来确实是获得了快感。
+
+Type: 0
+Flags: 2
+Data: 奏介,是吗……那，再……快一点也可以吧？
+
+Type: 0
+Flags: 3
+Data: 澪,哈、嗯哼、没、没问题……啊、唔嗯、再……嗯咕、再、再多来点～,C03a03070071
+
+Type: 0
+Flags: 2
+Data: 奏介,好……既然如此，就这样……呼！
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x31\x36
+
+Type: 48
+Flags: 301
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x50\x5F\x35\x30\x32
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x33\x5F\x49\x30\x32\x5F\x41
+
+Type: 0
+Flags: 3
+Data: 澪,嗯啊啊啊嗯！,C03a03070072
+
+Type: 0
+Flags: 0
+Data: 我稍微加了些力道，开始有节奏地摆动腰部。一边品味着肉棒拖拽着直肠粘膜滑动的触感，一边抽出来、插进去，再抽出来、再插进去。
+
+Type: 0
+Flags: 3
+Data: 澪,啊、啊啊～哈、啊、这、这个～啊、咻咕、啊咿！,C03a03070073
+
+Type: 0
+Flags: 0
+Data: 伴随着她细碎的喘息，她的肛门也一阵阵地抽动起来，让我也感受到了快感。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x31\x34
+
+Type: 0
+Flags: 3
+Data: 澪,啊、哈啊、噗滋噗滋地……被干着、嗯嗯、澪的肛门里……老哥的肉棒……正插在里面！,C03a03070074
+
+Type: 0
+Flags: 2
+Data: 奏介,啊啊，咬得可真紧啊。真是个不知羞耻的淫荡肛门啊
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x31\x36
+
+Type: 0
+Flags: 3
+Data: 澪,嗯啊、淫荡肛门～因为、嗯、好厉害～这种感觉、可能会上瘾的、嗯咿啊！,C03a03070075
+
+Type: 0
+Flags: 2
+Data: 奏介,里面也变得湿湿滑滑的了……咬得也好厉害……唔……
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x31\x34
+
+Type: 0
+Flags: 3
+Data: 澪,哈、嗯哼、怎么办啊……屁股明明是第一次，却好舒服……老哥的肉棒、塞得满满的，嗯啊～,C03a03070076
+
+Type: 0
+Flags: 2
+Data: 奏介,原来就是为了插进我的肉棒而存在的穴啊……你可真淫荡啊，澪……
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x31\x36
+
+Type: 0
+Flags: 3
+Data: 澪,哈咿、是、是那样的吗～澪的肛门……是为了老哥的、肉棒而存在的穴吗～咿嗯、嗯咿嗯！,C03a03070077
+
+Type: 0
+Flags: 0
+Data: 澪对我煽情的话语连连点头，看来她已经完全沉浸在肛交的乐趣之中了。
+
+Type: 0
+Flags: 0
+Data: 而我也是一样……与肉穴不同，这种独特的滋味让我的快感阵阵增强。
+
+Type: 0
+Flags: 2
+Data: 奏介,糟了，这个……停不下来了啊。澪……快感涌上来了……
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x31\x34
+
+Type: 0
+Flags: 3
+Data: 澪,嗯啊、哈、嗯哼、要射精了吗……？嗯、嗯嗯……射出来吧……就这样射在屁股里吧……！,C03a03070078
+
+Type: 0
+Flags: 0
+Data: 澪她毫不犹豫地，央求我内射到她的直肠里。
+
+Type: 0
+Flags: 2
+Data: 奏介,那个是……嗯咕、可是……
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x35
+
+Type: 0
+Flags: 3
+Data: 澪,澪的屁股也……嗯、正渴求着呢、老哥的……滚烫的精液、射在这里面、哈嗯！,C03a03070079
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x34
+
+Type: 0
+Flags: 0
+Data: 随着她的央求，菊花也紧紧地收缩起来，光是这种感觉就让我差点泄了出来。
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x33
+
+Type: 0
+Flags: 2
+Data: 奏介,唔……好……我就这样射了啊、嗯、唔！
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 澪,嗯啊、来吧、使劲地抽插吧、抠挖澪的屁股吧、噗咻噗咻地射出来吧！,C03a03070080
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x31
+
+Type: 0
+Flags: 2
+Data: 奏介,澪、要射了哦……咕呜呜呜！
+
+Type: 32
+Flags: 510
+Data: \x00\x2D
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x79\x61\x73\x65\x69
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x32\x34
+
+Type: 0
+Flags: 3
+Data: 澪,嗯啊啊啊啊嗯！啊……呼、噗啾地……射进来了嗯！,C03a03070081
+
+Type: 0
+Flags: 0
+Data: 伴随着令人头晕目眩的快感，我感觉到精液正以惊人的势头喷射而出。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x32\x32
+
+Type: 0
+Flags: 3
+Data: 澪,哈……嗯啊啊……啊咻咿……老哥的，不断地……进来了……～,C03a03070082
+
+Type: 0
+Flags: 2
+Data: 奏介,澪……
+
+Type: 0
+Flags: 0
+Data: 看到澪陶醉的样子，我不由得窥视向了与平时位置稍有不同的结合处。
+
+Type: 0
+Flags: 0
+Data: 从被用力撑开的肛门中，白色的液体正缓缓渗出滴落。
+
+Type: 0
+Flags: 0
+Data: 而她本想让我进入的穴口，也早已做好了准备，湿润地闪着光，这番景象真是淫靡得令人难以忍受。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x32\x34
+
+Type: 0
+Flags: 3
+Data: 澪,嗯、老哥……屁股，哈啊……嗯、好烫啊……火辣辣的，把肉棒夹得紧紧的～,C03a03070083
+
+Type: 0
+Flags: 2
+Data: 奏介,澪……你用这种表情说这种话……你这家伙，唔……
+
+Type: 48
+Flags: 301
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x50\x5F\x35\x30\x32
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x33\x5F\x49\x30\x33\x5F\x41
+
+Type: 0
+Flags: 3
+Data: 澪,咿呀！啊、嗯、咿呀呼、啊、嗯啊嗯！,C03a03070084
+
+Type: 0
+Flags: 0
+Data: 被她那陶醉的表情所煽动，我继续就这样侵犯着澪的屁股。
+
+Type: 0
+Flags: 0
+Data: 精液的加入让抽插变得更加顺滑，我便趁机一口气加快了节奏，动作也变得愈发粗暴激烈。
+
+Type: 0
+Flags: 3
+Data: 澪,嗯啊、啊、哈、咿嗯！啊呜嗯、哈、好激烈……肉棒在里面噗呲噗呲地捣弄着，屁股眼、要被顶翻过来了！,C03a03070085
+
+Type: 0
+Flags: 2
+Data: 奏介,还好吗……澪、但是，我停不下来啊……
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x32\x32
+
+Type: 0
+Flags: 3
+Data: 澪,嗯呼、哈、嗯嗯、没、事……屁股眼……嗯、虽然……很烫、但是很、舒服啊！,C03a03070086
+
+Type: 0
+Flags: 3
+Data: 澪,啊、嗯嗯、但是，咕啾咕啾地、啊、这、这声音好大、都发出来了……！,C03a03070087
+
+Type: 0
+Flags: 2
+Data: 奏介,啊啊……真是下流的声音。我会让你发出更多这种声音的……
+
+Type: 0
+Flags: 3
+Data: 澪,哈、嗯呼、啊嗯、好、好羞人……但是、嗯、如果是老哥弄的话、我还要更多～,C03a03070088
+
+Type: 0
+Flags: 0
+Data: 我越是加快抽送，混杂着空气的声音就越是响亮，澪虽然害羞，却还是高声呻吟着渴求更多。
+
+Type: 0
+Flags: 0
+Data: 事到如今，我已经分不清什么轻重缓急了，只能忘我地扭动着腰……脑子里只剩下这件事。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x32\x34
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x35
+
+Type: 0
+Flags: 3
+Data: 澪,呼、嗯呼、啊、嗯嗯、好厉害、肉棒好厉害、啊啊、屁股……要去了、又要……去了！,C03a03070089
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x34
+
+Type: 0
+Flags: 2
+Data: 奏介,很好……我也马上就要射了……澪，我们可以一起去哦
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x33
+
+Type: 0
+Flags: 3
+Data: 澪,嗯啊、哈、我想和老哥一起去、啊、要去了、又要去了、咿呀嗯、屁股高潮了呜呜呜嗯！,C03a03070090
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x32
+
+Type: 0
+Flags: 0
+Data: 澪的身体猛地一阵痉挛，肛门也紧紧地收缩起来。
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x31
+
+Type: 0
+Flags: 0
+Data: 在那柔软又舒适的触感诱惑下，我紧随其后也射了出来。
+
+Type: 32
+Flags: 510
+Data: \x00\x2D
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x79\x61\x73\x65\x69
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x32\x38
+
+Type: 0
+Flags: 3
+Data: 澪,唔啊啊啊……好厉害，嗯啊啊……,C03a03070091
+
+Type: 0
+Flags: 0
+Data: 被进一步注入的精液弄得神魂颠倒，澪深深地吐出一口气。
+
+Type: 0
+Flags: 2
+Data: 奏介,啊啊……真的太爽了……嗯唔……
+
+Type: 0
+Flags: 0
+Data: 我也和澪一样沉浸在余韵中，同时试着慢慢地把腰抽出来。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x32\x37
+
+Type: 0
+Flags: 3
+Data: 澪,嗯、啊……嗯咕呜呜嗯……,C03a03070092
+
+Type: 0
+Flags: 2
+Data: 奏介,啊，咦？
+
+Type: 0
+Flags: 3
+Data: 澪,呜……啊嗯……嗯呼、嗯呜呜……,C03a03070093
+
+Type: 0
+Flags: 2
+Data: 奏介,澪、澪……屁股能稍微放松一点吗？那个，拔不出来了……
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x32\x36
+
+Type: 0
+Flags: 3
+Data: 澪,嗯嗯……再一下下嘛……嗯、我……使不上力气了嘛……,C03a03070094
+
+Type: 0
+Flags: 2
+Data: 奏介,不是，你说使不上力……明明就夹得很紧啊……呜呜！？
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x32\x38
+
+Type: 0
+Flags: 3
+Data: 澪,哈……嗯呼，总感觉……好像不知道该怎么用力了……嗯啊～,C03a03070095
+
+Type: 0
+Flags: 2
+Data: 奏介,你、你明明就有感觉啊……你看这！
+
+Type: 0
+Flags: 0
+Data: 一抽一抽、没完没了的收缩，紧紧地捉住我的肉棒不放。
+
+Type: 0
+Flags: 0
+Data: 又热又湿润的肠壁黏腻地缠绕在龟头上，就那样蠕动了好几次。
+
+Type: 0
+Flags: 3
+Data: 澪,啊……嗯，老哥……屁股，还在把肉棒往里吞……哈咿啊……停不下来嘛～,C03a03070096
+
+Type: 0
+Flags: 2
+Data: 奏介,澪、澪……呜、啊！
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x32\x36
+
+Type: 0
+Flags: 3
+Data: 澪,嗯啊、哈啊、老哥……嗯、还要……～啊哈嗯、肉棒，再往肛门里、再深一点嘛！,C03a03070097
+
+Type: 0
+Flags: 2
+Data: 奏介,唔……事、事到如今！
+
+Type: 0
+Flags: 0
+Data: 总之，只能再让澪高潮一次，然后我也射精了。索性豁出去了，我忘我地抽插起来，猛烈地捣弄着澪的屁股。
+
+Type: 48
+Flags: 301
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x50\x5F\x35\x30\x33
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x33\x5F\x49\x30\x33\x5F\x41
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x32\x38
+
+Type: 0
+Flags: 3
+Data: 澪,咿嗯！啊咿、啊、屁股～嗯啊、里、里面、这么、这、这么激烈！,C03a03070098
+
+Type: 0
+Flags: 2
+Data: 奏介,都是澪你自找的……看我把你里面搅得一塌糊涂！
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x32\x36
+
+Type: 0
+Flags: 3
+Data: 澪,嗯啊、弄得咕啾咕啾的、嗯咿！啊啊、屁股里面好烫啊、好厉害啊！,C03a03070099
+
+Type: 0
+Flags: 0
+Data: 尽管澪已经爽得神志不清，但她的肛门还是自顾自地持续收紧，回应着我的抽插。
+
+Type: 0
+Flags: 2
+Data: 奏介,你可真骚啊……澪，我会让你感觉更强烈的
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x33\x39
+
+Type: 0
+Flags: 3
+Data: 澪,嗯嗯！？啊、为、为什么现在摸胸部……犯规啦、嗯嗯！,C03a03070100
+
+Type: 0
+Flags: 0
+Data: 我像是刚想起来似的，握住她的两只乳房，肆意地揉捏挤压。
+
+Type: 0
+Flags: 2
+Data: 奏介,当然，这边才是正餐。来吧，再叫得浪一点也没关系，澪！
+
+Type: 0
+Flags: 3
+Data: 澪,咿呀……嗯呜！啊、屁股也是，还一起来、嗯咿、太、太爽了啦！,C03a03070101
+
+Type: 0
+Flags: 2
+Data: 奏介,两边都给我爽个够，这可是你最喜欢的活塞运动啊
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x33\x38
+
+Type: 0
+Flags: 3
+Data: 澪,啊咿、屁股、胸部也！这样下去、人、人家要坏掉了啦！,C03a03070102
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x35
+
+Type: 0
+Flags: 0
+Data: 我忘我地重复着活塞运动，激烈程度完全不像第一次，同时我也感觉自己的身体又一次热了起来。
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x34
+
+Type: 0
+Flags: 2
+Data: 奏介,我要射了……澪，要全部射在里面了啊！
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x33
+
+Type: 0
+Flags: 3
+Data: 澪,啊哈、来吧～射出来吧～射进澪的屁股里，用滚烫的精液……全部都射在里面吧！,C03a03070103
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x32
+
+Type: 0
+Flags: 0
+Data: 最后，我们的叫喊声交织在一起，一同冲向又一次最棒的高潮。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x34\x30
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 澪,啊～啊啊～又要去了～嗯咿啊啊啊、屁股、要去了了了了了了！,C03a03070104
+
+Type: 32
+Flags: 510
+Data: \x00\x2D
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x79\x61\x73\x65\x69
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x33\x32
+
+Type: 0
+Flags: 3
+Data: 澪,嗯咿啊啊啊啊啊嗯！,C03a03070105
+
+Type: 0
+Flags: 0
+Data: 噗咻噗咻地，我的精液势头果然丝毫未减，就这样完成了总计第三次的直肠内射精。
+
+Type: 0
+Flags: 0
+Data: 与此同时，澪也迎来了无比鲜明的高潮，爱液也随之喷射而出。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x33\x30
+
+Type: 0
+Flags: 3
+Data: 澪,啊……咿啊……哈啊……好烫啊……精液，咕啾咕啾……～,C03a03070106
+
+Type: 0
+Flags: 2
+Data: 奏介,嗯唔……呼……这下，结束了……嗯嗯
+
+Type: 0
+Flags: 3
+Data: 澪,哈……啊啊……屁股里面……被暖暖的东西，填满了……哈、嗯呼……～,C03a03070107
+
+Type: 0
+Flags: 0
+Data: 澪脸上挂着幸福而迷离的表情，身体无力地瘫软下来，喃喃自语着。
+
+Type: 0
+Flags: 2
+Data: 奏介,总、总算这样就……
+
+Type: 0
+Flags: 0
+Data: 看准这个时机，我总算滋溜一下把肉棒抽了出来。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x33\x32
+
+Type: 0
+Flags: 3
+Data: 澪,……嗯啊……呀、啊……等、等、等等……啊！,C03a03070108
+
+Type: 48
+Flags: 300
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x45\x5F\x30\x30\x32
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x33\x36
+
+Type: 0
+Flags: 0
+Data: 就在这时，我刚刚射进去的精液从还未能完全闭合的屁股穴里黏稠地溢了出来。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x33\x34
+
+Type: 0
+Flags: 3
+Data: 澪,不、不是吧……啊、呀、等、闭、闭不上……啊，老哥……不、不许看、嗯呀啊,C03a03070109
+
+Type: 0
+Flags: 0
+Data: 毕竟我射了那么多进去，倒流出来也一点都不奇怪，但澪似乎对这种感觉感到无比羞耻。
+
+Type: 0
+Flags: 3
+Data: 澪,啊……不、不要啊，精液要溢出来了……嗯嗯！老、老哥……你转过去啦……！,C03a03070110
+
+Type: 0
+Flags: 2
+Data: 奏介,真是的，我不是说过了吗。你给我老实点
+
+Type: 0
+Flags: 3
+Data: 澪,诶！？诶、啊、你、你要干嘛？,C03a03070111
+
+Type: 0
+Flags: 2
+Data: 奏介,我不会做什么奇怪的事啦。我这有纸巾，只是帮你擦一下而已
+
+Type: 0
+Flags: 3
+Data: 澪,不、不用你做那种事啦！而且，我自己来就好了，老、老哥你别管了啦，嗯嗯！,C03a03070112
+
+Type: 0
+Flags: 2
+Data: 奏介,都这样一直流着了，你就别逞强了。你的屁股不也还在抖个不停吗。好啦，交给我吧
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x33\x36
+
+Type: 0
+Flags: 3
+Data: 澪,啊啊……嗯呜……不、不要啊……好、好丢人啊……,C03a03070113
+
+Type: 0
+Flags: 0
+Data: 尽管她羞得满脸通红，但现在身体大概也使不上什么劲吧。
+
+Type: 0
+Flags: 2
+Data: 奏介,我不会伸到那么里面去的。只是帮你把流出来的擦掉而已
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x34\x35\x5F\x33\x30\x33\x34
+
+Type: 0
+Flags: 3
+Data: 澪,嗯……啊呜，溢出来的样子……你不许看哦？,C03a03070114
+
+Type: 0
+Flags: 2
+Data: 奏介,我知道啦
+
+Type: 0
+Flags: 0
+Data: 她突然变得老实，任我摆布的样子，真是可爱得不行。
+
+Type: 0
+Flags: 0
+Data: 结果，澪被我擦拭精液，光是那份刺激，就让她又高潮了一次。
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x62\x6C\x61\x63\x6B\x6F\x75\x74\x5F\x6C\x6F\x6E\x67
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x35
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x30\x36\x30\x30\x5F\x63
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x33\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x38\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 澪,哈呼……唔—，总觉得屁股里还痒痒的～,C03a03070115
+
+Type: 0
+Flags: 0
+Data: 好不容易收拾完，也整理好衣服的澪，双手背在身后发着牢骚。
+
+Type: 0
+Flags: 2
+Data: 奏介,那当然了……最后都不松开，还一直紧紧地夹着，你是哪来的食人花啊
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x33\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x35\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 澪,啊，那个嘛，你看～，该说是身体自己有了反应吗～？,C03a03070116
+
+Type: 0
+Flags: 2
+Data: 奏介,真是的……虽然我也没资格说你。但一上来就这么乱来可不行啊？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x33\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x32\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 澪,好—的～,C03a03070117
+
+Type: 0
+Flags: 2
+Data: 奏介,你还是老样子，光嘴上答应得快……第二天可别站不起来了啊？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x33\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x31\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 澪,知道啦。啊—，不过，感觉比我想象的还要厉害呢……用屁股做这档事,C03a03070118
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x33\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x35\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 澪,……习惯之后，可能会上瘾的呀～,C03a03070119
+
+Type: 0
+Flags: 2
+Data: 奏介,你这家伙……还真是一点都没学乖啊……
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x33\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x31\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 澪,呐，呐，真要是变成那样了，到时候老哥你可要再陪我哦。下次我会准备得更充分的,C03a03070120
+
+Type: 0
+Flags: 2
+Data: 奏介,准备什么的……嘛、嘛啊……要是实在、忍不住变成那样的话……吧
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x33\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x32\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 澪,太好啦！不愧是老哥，真上道……,C03a03070121
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x33\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x38\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 澪,嗯、感觉又开始痒痒的了……～,C03a03070122
+
+Type: 0
+Flags: 0
+Data: 虽然我觉得自己本该更强硬地拒绝她才对。
+
+Type: 0
+Flags: 0
+Data: 但说实话，我自己也对那体验过的触感，不禁有些期待起来。
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x63\x65\x6E\x65\x5F\x65\x6E\x64
+
+Type: 16
+Flags: 3
+Data: 
+

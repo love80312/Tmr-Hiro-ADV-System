@@ -1,0 +1,237 @@
+TMRHIRO-SRP-TEXT/4
+Encoding: GBK
+HeaderCount: 58
+ParsedCount: 58
+
+Type: 80
+Flags: 20
+Data: \x37\x01
+
+Type: 80
+Flags: 21
+Data: 澪·文化祭之约
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x34
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x30\x37\x30\x30\x5F\x62
+
+Type: 0
+Flags: 0
+Data: 午休时间快要结束了。我吃完午饭，正悠闲地走在走廊上时——
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x33\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x32\x2F\x2D\x31\x38\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 澪,啊、老哥～，找到你啦—！,C03a03110001
+
+Type: 32
+Flags: 200
+Data: \x01\x00\x00
+
+Type: 48
+Flags: 200
+Data: \x00\x00\x0F\x27\x53\x45\x5F\x62\x30\x31\x5F\x30\x31\x30\x31
+
+Type: 0
+Flags: 2
+Data: 奏介,嗯……？哦，是澪啊……
+
+Type: 32
+Flags: 410
+Data: \x00\x02
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x34\x5F\x33\x30\x30\x31
+
+Type: 0
+Flags: 2
+Data: 奏介,噗呃！？
+
+Type: 0
+Flags: 3
+Data: 澪,欸嘿嘿～，唔—嗯，老哥的胸膛还是一如既往的棒呀—，蹭蹭～,C03a03110002
+
+Type: 0
+Flags: 2
+Data: 奏介,喂、喂！这里可是学校啊，你给我注意一下场合！
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x34\x5F\x33\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 澪,哎呀～没关系啦～。你看，现在又没人看见～～,C03a03110003
+
+Type: 0
+Flags: 2
+Data: 奏介,这不是有没有人看见的问题！再说马上就要上课了吧？
+
+Type: 0
+Flags: 3
+Data: 澪,这么说的老哥，自己不也挺悠闲的嘛,C03a03110004
+
+Type: 0
+Flags: 2
+Data: 奏介,我下节课没有课啊！
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x34\x5F\x33\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 澪,那就是说你有空咯。既然如此，我就不用客气了呢～,C03a03110005
+
+Type: 0
+Flags: 2
+Data: 奏介,为什么会得出这个结论啊！没事的话就快放开我！
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x34\x5F\x33\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 澪,欸嘿嘿—，然而呢—，我可是有正经事的哦—,C03a03110006
+
+Type: 0
+Flags: 2
+Data: 奏介,你说什么……？
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x34\x5F\x33\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 澪,锵锵锵—，给你这个！,C03a03110007
+
+Type: 0
+Flags: 0
+Data: 她从口袋里拿出来的，是一张印着些什么的票券。
+
+Type: 0
+Flags: 2
+Data: 奏介,这是……什么？
+
+Type: 0
+Flags: 3
+Data: 澪,这是今天刚印好的！是澪我们班的双人专用优待券哦～～,C03a03110008
+
+Type: 0
+Flags: 2
+Data: 奏介,双人专用券……
+
+Type: 0
+Flags: 3
+Data: 澪,啊，我先说清楚，你的同伴可是澪专用哦？你要是和别的女孩子一起来，我们可是会拒绝入店的！,C03a03110009
+
+Type: 0
+Flags: 2
+Data: 奏介,这是什么券啊……不对，话说回来，澪你不是作为服务员招待客人的一方吗？
+
+Type: 0
+Flags: 3
+Data: 澪,我又不是一直都在当服务员啦。当天我会好好服务老哥的，你就放心吧！,C03a03110010
+
+Type: 0
+Flags: 2
+Data: 奏介,放心……我反倒是开始担心起来了啊……
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x34\x5F\x33\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 澪,呐，呐，你会来的吧？不然的话，今天我可就要一直这样粘着你了哦！,C03a03110011
+
+Type: 0
+Flags: 2
+Data: 奏介,你用不着这么威胁，我本来就打算去的。和澪你的时间我也已经空出来了
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x34\x5F\x33\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 澪,真的！？,C03a03110012
+
+Type: 0
+Flags: 2
+Data: 奏介,不过，我可没法陪你一整天哦？这点你能理解的吧？
+
+Type: 0
+Flags: 3
+Data: 澪,我懂，我懂的啦！唔—，太好啦～能和老哥成一对啦—！,C03a03110013
+
+Type: 0
+Flags: 0
+Data: 她依旧紧紧地抱着我，看到她这么开心的样子，我心里果然也讨厌不起来。
+
+Type: 0
+Flags: 0
+Data: 我一边轻轻拍着她的头，一边试着尽可能温柔地让澪放开我。
+
+Type: 0
+Flags: 2
+Data: 奏介,好啦，我已经答应你了。上课铃马上就要响了哦
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x30\x34\x5F\x33\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 澪,嗯—，再一下下就好！倒不如说，今天我一整天都想这样待着～～,C03a03110014
+
+Type: 0
+Flags: 2
+Data: 奏介,你自己打破约定这还怎么行……好了好了，回教室了，回教室了
+
+Type: 0
+Flags: 3
+Data: 澪,啊—唔—，再一下下！就一下下啦—！,C03a03110015
+
+Type: 0
+Flags: 2
+Data: 奏介,快—给—我—放—开—！
+
+Type: 48
+Flags: 2
+Data: \xB8\x0B
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x62\x6C\x61\x63\x6B\x6F\x75\x74\x5F\x73\x68\x6F\x72\x74
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x31\x30
+
+Type: 0
+Flags: 0
+Data: 结果我们被好奇围观的学生们发现，再到他们叹着气说又来了啊为止，已经成了一套固定流程。
+
+Type: 0
+Flags: 0
+Data: 直到上课铃真的响了，我们才慌慌张张地跑回教室，我们俩真是一点长进都没有。
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x63\x65\x6E\x65\x5F\x65\x6E\x64
+
+Type: 16
+Flags: 3
+Data: 
+
