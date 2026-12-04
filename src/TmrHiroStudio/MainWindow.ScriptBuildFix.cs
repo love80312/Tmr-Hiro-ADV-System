@@ -51,11 +51,7 @@ namespace TmrHiroStudio
                             ? BinaryUtil.GetRelativePathCompat(input, file)
                             : Path.GetFileName(file);
                         string outputRelative = GetCompiledResourcePath(relative, resourceExtension);
-                        string sourceText = ScriptTextFileCodec.ReadText(file);
-                        byte[] compiled = srp
-                            ? ScriptTextCodec.CompileSrp(sourceText)
-                            : ScriptTextCodec.CompileVar(sourceText);
-
+                        byte[] compiled = CompileScriptTextFile(file, relative, srp);
                         stager.WriteAllBytes(outputRelative, compiled);
                         LogLine("TXT → " + (srp ? "SRP" : "VAR") + "（暫存完成）：「" + relative + "」");
                     }
@@ -101,11 +97,7 @@ namespace TmrHiroStudio
                     {
                         string relative = BinaryUtil.GetRelativePathCompat(input, source.Item1);
                         string outputRelative = GetCompiledResourcePath(relative, source.Item2 ? ".srp" : ".var");
-                        string sourceText = ScriptTextFileCodec.ReadText(source.Item1);
-                        byte[] compiled = source.Item2
-                            ? ScriptTextCodec.CompileSrp(sourceText)
-                            : ScriptTextCodec.CompileVar(sourceText);
-
+                        byte[] compiled = CompileScriptTextFile(source.Item1, relative, source.Item2);
                         stager.WriteAllBytes(outputRelative, compiled);
                         LogLine("TXT → " + (source.Item2 ? "SRP" : "VAR") + "（暫存完成）：「" + relative + "」");
                     }
@@ -116,6 +108,30 @@ namespace TmrHiroStudio
                 LogLine("SRP + VAR 一起回封完成：SRP " + srpFiles.Count + " 個、VAR " + varFiles.Count +
                     " 個，共 " + (srpFiles.Count + varFiles.Count) + " 個檔案。既有輸出不會被覆蓋。");
             };
+        }
+
+        private byte[] CompileScriptTextFile(string file, string relative, bool srp)
+        {
+            string format = srp ? "SRP" : "VAR";
+            LogLine("處理檔案：「" + relative + "」");
+
+            try
+            {
+                string sourceText = ScriptTextFileCodec.ReadText(file);
+                return srp
+                    ? ScriptTextCodec.CompileSrp(sourceText)
+                    : ScriptTextCodec.CompileVar(sourceText);
+            }
+            catch (Exception ex)
+            {
+                LogLine("檔案失敗：「" + relative + "」");
+                throw new InvalidDataException(
+                    "TXT → " + format + " 回封失敗。\n" +
+                    "檔案：「" + relative + "」\n" +
+                    ex.Message + "\n" +
+                    "本次批次尚未提交；不會自動替換任何字元。",
+                    ex);
+            }
         }
 
         private static List<string> GetScriptTextFilesForBuildFixed(string path, bool srp)

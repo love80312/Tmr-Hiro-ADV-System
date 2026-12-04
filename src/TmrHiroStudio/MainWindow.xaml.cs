@@ -154,7 +154,7 @@ namespace TmrHiroStudio
             }
             catch (Exception ex)
             {
-                LogLine("準備失敗：" + ex);
+                LogLine("準備失敗：" + ex.Message);
                 MessageBox.Show(ex.Message, title + "失敗", MessageBoxButton.OK, MessageBoxImage.Error);
                 StatusText.Text = "準備失敗";
                 return;
@@ -174,7 +174,11 @@ namespace TmrHiroStudio
             }
             catch (Exception ex)
             {
-                LogLine("失敗：" + ex);
+                // 腳本回封的包裝錯誤已含檔名與可讀診斷；其他功能保留完整堆疊供除錯。
+                if (ex is InvalidDataException && ex.InnerException != null)
+                    LogLine("失敗：" + ex.Message);
+                else
+                    LogLine("失敗：" + ex);
                 StatusText.Text = "失敗：" + title;
                 MessageBox.Show(ex.Message, title + "失敗", MessageBoxButton.OK, MessageBoxImage.Error);
             }

@@ -56,6 +56,12 @@ namespace TmrHiroStudio.Core
             public int Characters;
         }
 
+        private sealed class UnencodableCharacterInfo
+        {
+            public int CodePoint;
+            public string Glyph = string.Empty;
+        }
+
         public static string DecompileSrp(byte[] srpBytes)
         {
             return DecompileSrp(srpBytes, SelectedExportEncoding);
@@ -196,6 +202,15 @@ namespace TmrHiroStudio.Core
             if (values.Count == 0)
                 throw new InvalidDataException("VAR 文字檔必須以 [END] 作為最後一筆。");
 
+            if (encoding != TextEncodingKind.Raw)
+            {
+                List<UnencodableCharacterInfo> encodingErrors = new List<UnencodableCharacterInfo>();
+                foreach (string value in values)
+                    CollectUnencodableCharacters(value, encoding, escapedMode, encodingErrors);
+                if (encodingErrors.Count > 0)
+                    throw CreateUnencodableCharacterException(encoding, encodingErrors);
+            }
+
             List<byte[]> encodedValues = new List<byte[]>(values.Count);
             foreach (string value in values)
             {
@@ -287,56 +302,34 @@ namespace TmrHiroStudio.Core
         /// </summary>
         private static string GetInstructionAnnotation(SrpInstruction instruction)
         {
+            // 註解緊鄰所屬指令；Type／Flags 已在下方欄位顯示，因此不在註解重複。
+            // 分類一律使用完整 32-bit opcode，不可只看 Type。
             switch (instruction.Opcode)
             {
-                case 0x00150050u:
-                    return "Type 80 / Flags 21：訊息／存檔欄文字（既有文字指令）";
-                case 0x00140010u:
-                    return "Type 16 / Flags 20：選項文字；Data 前 3 bytes 為控制／版面欄位";
-                case 0x00000000u:
-                    return "Type 0 / Flags 0：旁白／一般文字候選";
-                case 0x00020000u:
-                    return "Type 0 / Flags 2：主角台詞候選";
-                case 0x00030000u:
-                    return "Type 0 / Flags 3：角色台詞候選；尾端可能帶有角色或音訊識別資訊";
-                case 0x00000010u:
-                    return "Type 16 / Flags 0：ASCII 標籤／識別碼；僅完整可列印 ASCII 才以文字匯出";
-                case 0x00020010u:
-                    return "Type 16 / Flags 2：含 2-byte 前綴的 ASCII 識別碼候選；前綴意義未確認";
-                case 0x00010010u:
-                    return "Type 16 / Flags 1：含前綴的劇情／腳本識別碼候選";
-                case 0x00040010u:
-                    return "Type 16 / Flags 4：控制欄位與名稱資料候選";
-                case 0x00360010u:
-                    return "Type 16 / Flags 54：地圖／路線識別碼候選";
-                case 0x00290010u:
-                    return "Type 16 / Flags 41：地圖名稱／狀態識別碼候選";
-                case 0x00000020u:
-                    return "Type 32 / Flags 0：背景／圖片資源名稱候選（可見 BG、fm 等名稱）";
-                case 0x00020020u:
-                    return "Type 32 / Flags 2：圖片資源識別碼候選";
-                case 0x00CB0020u:
-                    return "Type 32 / Flags 203：圖片／效果參數候選；可能含資源名稱與斜線分隔欄位";
-                case 0x01FE0020u:
-                    return "Type 32 / Flags 510：Ecs_Navi 相關名稱候選";
-                case 0x006E0020u:
-                    return "Type 32 / Flags 110：圖片顯示／位置參數候選；可能含 fm 資源名稱";
-                case 0x00000030u:
-                    return "Type 48 / Flags 0：BGM 音訊資源識別碼候選";
-                case 0x00C80030u:
-                    return "Type 48 / Flags 200：SE 音效資源識別碼候選";
-                case 0x01910030u:
-                    return "Type 48 / Flags 401：SEH 音效資源識別碼候選";
-                case 0x012D0030u:
-                    return "Type 48 / Flags 301：SEH_K 音效資源識別碼候選";
-                case 0x012C0030u:
-                    return "Type 48 / Flags 300：SEH_E／SEH_I 音效資源識別碼候選";
-                case 0x00640030u:
-                    return "Type 48 / Flags 100：品牌／標題資源名稱候選";
-                case 0x00460040u:
-                    return "Type 64 / Flags 70：圖片資源清單候選";
-                default:
-                    return string.Empty;
+                case 0x00150050u: return "訊息／存檔欄文字";
+                case 0x00140010u: return "選項文字（前 3 bytes 為控制欄位）";
+                case 0x00000000u: return "旁白候選";
+                case 0x00020000u: return "主角台詞候選";
+                case 0x00030000u: return "角色台詞候選（尾端可能含角色／音訊識別）";
+                case 0x00000010u: return "ASCII 標籤／識別碼";
+                case 0x00020010u: return "含 2-byte 前綴的 ASCII 識別碼候選";
+                case 0x00010010u: return "劇情／腳本識別碼候選";
+                case 0x00040010u: return "控制欄位／名稱資料候選";
+                case 0x00360010u: return "地圖／路線識別碼候選";
+                case 0x00290010u: return "地圖名稱／狀態識別碼候選";
+                case 0x00000020u: return "背景／圖片資源名稱候選";
+                case 0x00020020u: return "圖片資源識別碼候選";
+                case 0x00CB0020u: return "圖片／效果參數候選";
+                case 0x01FE0020u: return "Ecs_Navi 名稱候選";
+                case 0x006E0020u: return "圖片顯示／位置參數候選";
+                case 0x00000030u: return "BGM 資源識別碼候選";
+                case 0x00C80030u: return "SE 音效資源識別碼候選";
+                case 0x01910030u: return "SEH 音效資源識別碼候選";
+                case 0x012D0030u: return "SEH_K 音效資源識別碼候選";
+                case 0x012C0030u: return "SEH_E／SEH_I 音效資源識別碼候選";
+                case 0x00640030u: return "品牌／標題資源名稱候選";
+                case 0x00460040u: return "圖片資源清單候選";
+                default: return string.Empty;
             }
         }
 
@@ -458,6 +451,7 @@ namespace TmrHiroStudio.Core
                 OriginalInstructionCount = originalInstructionCount,
                 HasCountMetadata = hasCountMetadata,
             };
+            List<UnencodableCharacterInfo> encodingErrors = new List<UnencodableCharacterInfo>();
 
             while (index < lines.Length)
             {
@@ -497,9 +491,20 @@ namespace TmrHiroStudio.Core
                 }
                 else
                 {
-                    payload = escapedMode
-                        ? UnescapeBytes(dataText, encoding)
-                        : EncodeText(dataText, TextEncodingKind.Cp932);
+                    try
+                    {
+                        payload = escapedMode
+                            ? UnescapeBytes(dataText, encoding)
+                            : EncodeText(dataText, TextEncodingKind.Cp932);
+                    }
+                    catch (EncoderFallbackException ex)
+                    {
+                        int previousCount = encodingErrors.Count;
+                        CollectUnencodableCharacters(dataText, encoding, escapedMode, encodingErrors);
+                        if (encodingErrors.Count == previousCount)
+                            AddUnencodableCharacter(ex.CharUnknown.ToString(), ex.CharUnknown, encoding, encodingErrors);
+                        payload = Array.Empty<byte>();
+                    }
                 }
 
                 parsed.Instructions.Add(new SrpInstruction
@@ -510,6 +515,9 @@ namespace TmrHiroStudio.Core
                 });
                 index++;
             }
+
+            if (encodingErrors.Count > 0)
+                throw CreateUnencodableCharacterException(encoding, encodingErrors);
 
             return parsed;
         }
@@ -764,6 +772,89 @@ namespace TmrHiroStudio.Core
                 flush();
                 return output.ToArray();
             }
+        }
+
+        private static void CollectUnencodableCharacters(
+            string text,
+            TextEncodingKind encoding,
+            bool escapedMode,
+            List<UnencodableCharacterInfo> characters)
+        {
+            if (string.IsNullOrEmpty(text) || encoding == TextEncodingKind.Raw) return;
+            for (int i = 0; i < text.Length; i++)
+            {
+                if (escapedMode && text[i] == '\\')
+                {
+                    if (++i >= text.Length) break;
+                    char escape = text[i];
+                    if (escape == 'x')
+                    {
+                        i = Math.Min(text.Length - 1, i + 2);
+                    }
+                    else if (escape == 'u')
+                    {
+                        if (i + 4 < text.Length)
+                        {
+                            ushort codeUnit;
+                            if (ushort.TryParse(text.Substring(i + 1, 4), NumberStyles.HexNumber,
+                                    CultureInfo.InvariantCulture, out codeUnit))
+                                AddUnencodableCharacter(((char)codeUnit).ToString(), codeUnit, encoding, characters);
+                            i += 4;
+                        }
+                    }
+                    else if (escape == 'g' && i + 1 < text.Length && text[i + 1] == '{')
+                    {
+                        int close = text.IndexOf('}', i + 2);
+                        if (close >= 0) i = close;
+                    }
+                    continue;
+                }
+
+                string glyph;
+                int codePoint;
+                char current = text[i];
+                if (char.IsHighSurrogate(current) && i + 1 < text.Length && char.IsLowSurrogate(text[i + 1]))
+                {
+                    glyph = text.Substring(i, 2);
+                    codePoint = char.ConvertToUtf32(current, text[i + 1]);
+                    i++;
+                }
+                else
+                {
+                    glyph = current.ToString();
+                    codePoint = current;
+                }
+                AddUnencodableCharacter(glyph, codePoint, encoding, characters);
+            }
+        }
+
+        private static void AddUnencodableCharacter(
+            string glyph, int codePoint, TextEncodingKind encoding,
+            List<UnencodableCharacterInfo> characters)
+        {
+            if (characters.Any(item => item.CodePoint == codePoint)) return;
+            try { EncodeText(glyph, encoding); }
+            catch (EncoderFallbackException)
+            {
+                characters.Add(new UnencodableCharacterInfo { CodePoint = codePoint, Glyph = glyph });
+            }
+        }
+
+        private static InvalidDataException CreateUnencodableCharacterException(
+            TextEncodingKind encoding, List<UnencodableCharacterInfo> characters)
+        {
+            string displayEncoding = encoding == TextEncodingKind.Gbk ? "GBK（CP936）" : EncodingName(encoding);
+            StringBuilder message = new StringBuilder();
+            message.Append("無法編碼字元（").Append(displayEncoding)
+                .Append("；共 ").Append(characters.Count).Append(" 種）：");
+            foreach (UnencodableCharacterInfo character in characters)
+            {
+                string escaped = character.CodePoint <= 0xffff
+                    ? "\\u" + character.CodePoint.ToString("X4", CultureInfo.InvariantCulture)
+                    : "\\U" + character.CodePoint.ToString("X8", CultureInfo.InvariantCulture);
+                message.Append('\n').Append("  ").Append(escaped).Append("　").Append(character.Glyph);
+            }
+            return new InvalidDataException(message.ToString());
         }
 
         private static byte[] EncodeText(string text, TextEncodingKind encoding)
