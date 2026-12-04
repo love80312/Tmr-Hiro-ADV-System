@@ -72,13 +72,13 @@ jobs:
         shell: pwsh
         run: python tools/TmrHiroGBK/validate_repository_samples.py
 
-      - name: 上傳五款 GBK 版 EXE 與完整相容性報告
+      - name: 僅上傳 JSON 相容性報告（不發布遊戲 EXE）
         uses: actions/upload-artifact@v7
         with:
-          name: TmrHiro-GBK-Patcher-0.2.0
-          path: artifacts/TmrHiro-GBK-Patcher/*
+          name: TmrHiro-GBK-Test-Report
+          path: artifacts/TmrHiro-GBK-Patcher/TmrHiro_GBK_Compatibility_Report.json
           if-no-files-found: error
-          retention-days: 14
+          retention-days: 30
 
       - name: 測試摘要
         if: success()
@@ -94,4 +94,5 @@ jobs:
           "- jp.exe／CN.exe 輸出相同時：逐 byte 比對來源差異是否全部由修補正常化" >> $env:GITHUB_STEP_SUMMARY
           "- ACP/OEMCP 解析函式：逐位元組保持不變" >> $env:GITHUB_STEP_SUMMARY
           "- 固定 936 的錯誤樣本：拒絕修改" >> $env:GITHUB_STEP_SUMMARY
-          "- Artifact：TmrHiro-GBK-Patcher-0.2.0" >> $env:GITHUB_STEP_SUMMARY
+          "- 測試期間會在 Runner 暫存資料夾產生五份 GBK EXE；不會上傳或發布遊戲 EXE" >> $env:GITHUB_STEP_SUMMARY
+          "- 僅保留 JSON 相容性報告作為測試產物" >> $env:GITHUB_STEP_SUMMARY

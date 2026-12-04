@@ -1,0 +1,129 @@
+name: Tmr-Hiro GBK Patcher - Python 工具打包
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+      - master
+    paths:
+      - "tools/TmrHiroGBK/TmrHiroGBK.pyw"
+      - "tools/TmrHiroGBK/tmr_hiro_gbk_patcher.py"
+      - "tools/TmrHiroGBK/README.md"
+      - "LICENSE"
+      - ".github/workflows/TmrHiroGBK_Package.yml"
+
+permissions:
+  contents: read
+
+env:
+  PYTHONUTF8: "1"
+  PYTHONIOENCODING: "utf-8"
+
+jobs:
+  package:
+    name: 驗證並打包 Python GUI 工具
+    runs-on: windows-2022
+    timeout-minutes: 10
+
+    steps:
+      - name: 取得 Repository
+        uses: actions/checkout@v7
+
+      - name: 設定 Python 3.14 x64
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          architecture: "x64"
+
+      - name: 顯示 Python 版本
+        shell: pwsh
+        run: python --version
+
+      - name: Python 語法檢查
+        shell: pwsh
+        run: >-
+          python -m py_compile
+          tools/TmrHiroGBK/TmrHiroGBK.pyw
+          tools/TmrHiroGBK/tmr_hiro_gbk_patcher.py
+
+      - name: 執行 TmrHiroGBK 單元與真實樣本記憶體回歸測試
+        shell: pwsh
+        run: >-
+          python -m unittest discover
+          -s tools/TmrHiroGBK/tests
+          -p "test_*.py"
+          -v
+
+      - name: 建立純 Python 工具發行包
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = "Stop"
+          $packageName = "TmrHiro-GBK-Patcher-0.2.0"
+          $packageRoot = Join-Path $PWD "dist/$packageName"
+          $distRoot = Join-Path $PWD "dist"
+          $zipPath = Join-Path $distRoot "$packageName.zip"
+
+          if (Test-Path $packageRoot) {
+            Remove-Item $packageRoot -Recurse -Force
+          }
+          New-Item -ItemType Directory -Path $packageRoot -Force | Out-Null
+
+          Copy-Item "tools/TmrHiroGBK/TmrHiroGBK.pyw" $packageRoot
+          Copy-Item "tools/TmrHiroGBK/tmr_hiro_gbk_patcher.py" $packageRoot
+          Copy-Item "tools/TmrHiroGBK/README.md" (Join-Path $packageRoot "README.md")
+          Copy-Item "LICENSE" (Join-Path $packageRoot "LICENSE.txt")
+
+          $expected = @(
+            "TmrHiroGBK.pyw",
+            "tmr_hiro_gbk_patcher.py",
+            "README.md",
+            "LICENSE.txt"
+          ) | Sort-Object
+          $actual = @(Get-ChildItem $packageRoot -File | Select-Object -ExpandProperty Name | Sort-Object)
+          if (Compare-Object $expected $actual) {
+            throw "發行包檔案清單不符。Expected: $($expected -join ', '); Actual: $($actual -join ', ')"
+          }
+          if (Get-ChildItem $packageRoot -Recurse -File | Where-Object { $_.Extension -ieq ".exe" }) {
+            throw "發行包不得包含任何遊戲 EXE。"
+          }
+
+          $env:PYTHONDONTWRITEBYTECODE = "1"
+          Push-Location $packageRoot
+          try {
+            python -B -c "import tmr_hiro_gbk_patcher as p; print('Import PASS:', p.APP_NAME, p.APP_VERSION)"
+          }
+          finally {
+            Pop-Location
+            Remove-Item Env:PYTHONDONTWRITEBYTECODE -ErrorAction SilentlyContinue
+          }
+
+          $finalFiles = @(Get-ChildItem $packageRoot -Recurse -File)
+          if ($finalFiles.Count -ne 4) {
+            throw "發行包應只包含 4 個檔案，實際為 $($finalFiles.Count) 個。"
+          }
+          if ($finalFiles | Where-Object { $_.Extension -iin @(".exe", ".pyc", ".pyo") }) {
+            throw "發行包不得包含遊戲 EXE 或 Python bytecode。"
+          }
+
+          if (Test-Path $zipPath) {
+            Remove-Item $zipPath -Force
+          }
+          Compress-Archive -Path $packageRoot -DestinationPath $zipPath -CompressionLevel Optimal
+
+          $hash = (Get-FileHash $zipPath -Algorithm SHA256).Hash
+          $size = (Get-Item $zipPath).Length
+          "## Tmr-Hiro GBK Patcher Python 工具包：PASS" >> $env:GITHUB_STEP_SUMMARY
+          "- ZIP：$packageName.zip" >> $env:GITHUB_STEP_SUMMARY
+          "- 內容：GUI、修補核心、README、LICENSE（共 4 個檔案）" >> $env:GITHUB_STEP_SUMMARY
+          "- 遊戲 EXE：0 個" >> $env:GITHUB_STEP_SUMMARY
+          "- 大小：$size bytes" >> $env:GITHUB_STEP_SUMMARY
+          "- SHA-256：$hash" >> $env:GITHUB_STEP_SUMMARY
+
+      - name: 上傳 Python 工具發行包
+        uses: actions/upload-artifact@v7
+        with:
+          name: TmrHiro-GBK-Patcher-0.2.0-Python-Tool
+          path: dist/TmrHiro-GBK-Patcher-0.2.0.zip
+          if-no-files-found: error
+          retention-days: 30
