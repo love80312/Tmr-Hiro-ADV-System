@@ -3,37 +3,24 @@ using System.IO;
 using System.Linq;
 using TmrHiroStudio;
 
-// .NET Framework 4.8 does not provide this attribute in its reference assemblies.
-// The C# 10 compiler recognizes the well-known attribute name and emits a module initializer.
-namespace System.Runtime.CompilerServices
-{
-    [AttributeUsage(AttributeTargets.Method, Inherited = false)]
-    internal sealed class ModuleInitializerAttribute : Attribute
-    {
-    }
-}
-
 namespace TmrHiroStudio.Tests
 {
     internal static class BatchOutputStagerTests
     {
-        [System.Runtime.CompilerServices.ModuleInitializer]
-        internal static void RunAll()
+        // 由 Program.Main 明確呼叫，並沿用同一個 Run 計數器。
+        // 7 項測試因此會納入「全部測試通過：45」總數，不再依賴模組初始化器。
+        internal static void RunAll(Action<string, Action> run)
         {
-            Run("新輸出資料夾整批提交", TestNewOutputDirectoryCommit);
-            Run("既有輸出資料夾寫入成功", TestExistingOutputDirectoryCommit);
-            Run("既有檔案衝突時整批不提交", TestExistingFileConflict);
-            Run("拒絕重複路徑與路徑穿越", TestDuplicateAndTraversalPaths);
-            Run("處理中失敗不留下半成品", TestUncommittedBatchFailure);
-            Run("提交失敗可回滾且清除空目錄", TestCommitFailureRollsBack);
-            Run("回滾失敗保留救援暫存", TestRollbackFailurePreservesStage);
-            Console.WriteLine("[PASS] BatchOutputStager 專項測試：7 項");
-        }
+            if (run == null)
+                throw new ArgumentNullException(nameof(run));
 
-        private static void Run(string name, Action action)
-        {
-            action();
-            Console.WriteLine("[PASS] BatchOutputStager：「" + name + "」");
+            run("BatchOutputStager：新輸出資料夾整批提交", TestNewOutputDirectoryCommit);
+            run("BatchOutputStager：既有輸出資料夾寫入成功", TestExistingOutputDirectoryCommit);
+            run("BatchOutputStager：既有檔案衝突時整批不提交", TestExistingFileConflict);
+            run("BatchOutputStager：拒絕重複路徑與路徑穿越", TestDuplicateAndTraversalPaths);
+            run("BatchOutputStager：處理中失敗不留下半成品", TestUncommittedBatchFailure);
+            run("BatchOutputStager：提交失敗可回滾且清除空目錄", TestCommitFailureRollsBack);
+            run("BatchOutputStager：回滾失敗保留救援暫存", TestRollbackFailurePreservesStage);
         }
 
         private static void TestNewOutputDirectoryCommit()

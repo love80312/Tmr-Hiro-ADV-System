@@ -1,23 +1,22 @@
 # 自動與手動回歸測試計畫
 
-本文件區分主程式 CI、三套 Python 工具的獨立測試，以及需要人工執行的遊戲實測。**不同測試流程不可合併計數。**
+本文件區分主程式 C# CI、三套 Python 工具單元測試、TmrHiroGBK Repository 六樣本修補回歸，以及需要人工執行的遊戲實測。**不同測試流程不可合併計數。**
 
 ## 1. 主程式 C# CI
 
 GitHub Actions Workflow：`Build TmrHiroStudio`（`.github/workflows/build.yml`）。在 `main`／`master` 的 push、pull request 及手動觸發時執行。流程依序還原主程式與測試專案、建置 Release x64、執行 C# 回歸測試，最後才建立並上傳免安裝 Artifact。
 
-### 最近一次成功驗證
+### 修改前最近成功基準
 
 - Workflow：Build TmrHiroStudio
-- Run：[#47340714921](https://github.com/love80312/Tmr-Hiro-ADV-System/actions/runs/47340714921)
-- Commit：`2b0ba81a54cc7ffc538b5e06b53d4353b540676f`
+- Run：[#47348229754](https://github.com/love80312/Tmr-Hiro-ADV-System/actions/runs/47348229754)
+- Commit：`29dc1f61d9878a0339850f6a71806742920d1635`
 - 日期：2026-12-04
-- 結果：主程式建置成功、測試專案建置成功、45 項 C# 回歸測試全部通過、免安裝 Artifact 上傳成功。
-- Artifact：`TmrHiroStudio-Win10-x64`（保留期限 30 天；請以各次 Actions Run 顯示的期限為準）。
+- 結果：主程式及測試專案建置成功、45 項 C# 回歸測試全部通過。
 
-此紀錄是文件撰寫時可查到的最近成功基準。後續提交仍應查看該次提交所觸發的 Actions 結果，不可把這次成功視為後續修改已通過。
+這是本次測試入口整理之前的成功基準。修改後仍須查看新提交對應的 Actions，確認新的 `Program.Main()` 呼叫路徑可以再次通過；不可把修改前成功視為修改後已通過。
 
-### 自動測試總數：45 項
+### C# 自動測試總數：45 項
 
 | 測試組 | 數量 | 登記位置 |
 |---|---:|---|
@@ -28,7 +27,9 @@ GitHub Actions Workflow：`Build TmrHiroStudio`（`.github/workflows/build.yml`�
 | 批次輸出暫存、提交及回滾保護 | 7 | `BatchOutputStagerTests.cs` |
 | **合計** | **45** | `TmrHiroStudio.Tests` |
 
-其中 38 項由 `Program.Main()` 及其呼叫的測試類別執行；`BatchOutputStagerTests` 目前透過 `[ModuleInitializer]` 在測試組件載入時自動執行 7 項。這 7 項已包含在最新 CI log 的總數內，但啟動方式與其他測試不同。後續可考慮改成由 `Program.Main()` 明確呼叫 `BatchOutputStagerTests.RunAll(Run)`，讓測試入口與計數方式一致；本次文件整理不修改該程式碼。若日後測試數量改變，應同步更新本表及最新 CI Run。
+**測試啟動方式：** 45 項全部由 `tests/TmrHiroStudio.Tests/Program.cs` 的 `Program.Main()` 明確啟動。`BatchOutputStagerTests.RunAll(Run)` 使用相同的 `Run` 計數器，因此 7 項批次輸出測試會納入最後的 `全部測試通過：45`。`BatchOutputStagerTests.cs` 不再宣告或依賴 `[ModuleInitializer]`。
+
+若新增或移除案例，應同步更新本表與最新 CI Run。不可單靠舊 Actions log 的分組訊息計算新的測試數量。
 
 ### 主要測試範圍
 
@@ -49,7 +50,7 @@ GitHub Actions Workflow：`Build TmrHiroStudio`（`.github/workflows/build.yml`�
 13. PAC 層 nibble swap 只處理 Data，且轉換可逆。
 14. 真實 Festival SRP 樣本可辨識、解碼及 PAC 往返。
 15. 截斷的 SRP 資料會拒絕解析。
-16. GBK 無法解碼的 bytes 會以 `\\xHH` 保留。
+16. GBK 無法解碼的 bytes 會以 `\xHH` 保留。
 17. GBK／CP936 VAR 可往返。
 18. CP932 VAR 可往返。
 19. UTF-8 VAR 可往返。
@@ -101,19 +102,37 @@ GitHub Actions Workflow：`Build TmrHiroStudio`（`.github/workflows/build.yml`�
 - 自動測試不代表已對整份 `test/cn.pac`、`test/jp.pac`、`test/cn2.pac` 進行逐筆掃描，也不代表 GRD PackType 1、`0xA1`、`0xA2` 所有變體都已由 CI 覆蓋。
 - GUI 篩選測試覆蓋核心檔案篩選方法，不取代完整 WPF GUI 人工操作。
 
-## 2. Python 工具獨立測試
+## 2. Python 工具獨立單元測試
 
-以下測試不屬於 `Build TmrHiroStudio` 的 45 項 C# CI。請在安裝 Python 的環境，從 Repository 根目錄分別執行。
+GitHub Actions Workflow：`.github/workflows/python-tool-tests.yml`（`Python Tool Unit Tests`）。在 `main`／`master` 對三套工具程式、測試或 `test/JP2.exe` 的 push／pull request 時執行，也可手動觸發。Workflow 使用 Python 3.14 x64，三套工具各自執行為獨立 job；其中一套失敗不會取消另外兩套測試。
 
-| 工具 | 單元測試數 | 指令 | Repository 樣本驗證 |
+| 工具 | 單元測試數 | 測試目錄 | 執行命令 |
 |---|---:|---|---|
-| ExePatch | 23 | `python -m unittest discover -s tools/ExePatch/tests -p "test_*.py" -v` | 目前無專用 Actions；嚴格模式使用 `test/JP2.exe` 原始樣本。 |
-| ExeTextLab | 24 | `python -m unittest discover -s tools/ExeTextLab/tests -p "test_*.py" -v` | 目前為獨立合成 PE 單元測試；不屬主程式 CI。 |
-| TmrHiroGBK | 9 | `python -m unittest discover -s tools/TmrHiroGBK/tests -p "test_*.py" -v` | 另有手動 Workflow，執行 `tools/TmrHiroGBK/validate_repository_samples.py`，驗證 Repository 六個 EXE 樣本並產生五份修補輸出及 JSON 報告。 |
+| ExePatch | 23 | `tools/ExePatch/tests` | `python -m unittest discover -s tools/ExePatch/tests -p "test_*.py" -v` |
+| ExeTextLab | 24 | `tools/ExeTextLab/tests` | `python -m unittest discover -s tools/ExeTextLab/tests -p "test_*.py" -v` |
+| TmrHiroGBK | 9 | `tools/TmrHiroGBK/tests` | `python -m unittest discover -s tools/TmrHiroGBK/tests -p "test_*.py" -v` |
+| **合計** | **56** | 三個獨立 job | 不與 C# 測試混合計數 |
 
-Python 單元測試的數量以各測試檔目前 `test_` 方法登記為準。新增／刪除案例時，應同步調整本表。TmrHiroGBK 手動 Workflow 的 Repository 樣本驗證不等於三套 Python 工具均納入自動 CI。
+三套測試使用 Python 標準函式庫；ExePatch 的嚴格來源驗證依賴 Repository 樣本 `test/JP2.exe`，TmrHiroGBK 的樣本相關單元案例也會在該樣本存在時執行。Workflow 的 path filter 已納入 `test/JP2.exe`。
 
-## 3. 手動回歸測試
+這個自動 Workflow 僅執行三套 Python 單元測試，不會產生修補後 EXE，也不會取代下節的六樣本回歸。
+
+## 3. TmrHiroGBK Repository 六樣本手動回歸
+
+GitHub Actions Workflow：`.github/workflows/TmrHiroGBK_ManualTest.yml`（`Tmr-Hiro GBK Patcher - 手動測試`），只使用 `workflow_dispatch` 手動觸發。它先執行 TmrHiroGBK 合成 PE 單元測試，再執行 `tools/TmrHiroGBK/validate_repository_samples.py`，使用 Repository 六個 EXE 樣本驗證版本辨識、修補輸出、姓名標記及錯誤樣本拒絕。
+
+依賴樣本：
+
+- `test/jp.exe`
+- `test/JP2.exe`
+- `test/JP098.exe`
+- `test/JP77.exe`
+- `test/CN.exe`
+- `test/gbk改壞無自訂人名.exe`
+
+該 Workflow 會上傳五份 GBK 修補輸出及 JSON 相容性報告，與三套 Python 單元測試 Workflow 的工作不同。
+
+## 4. 手動回歸測試
 
 ### GUI
 
@@ -157,13 +176,13 @@ Python 單元測試的數量以各測試檔目前 `test_` 方法登記為準。�
 - [ ] 只將重建後的 `.grd` 複製回原 PAC 解包資料夾；不要將 PNG 或 `.grd.json` 留在 PAC 回封資料夾第一層。
 - [ ] 確認回封後遊戲中的圖像顯示正常。原始 `0xA1`／`0xA2` 會以 PackType 1 RLE 重新壓縮，需特別實測目標遊戲是否接受。
 
-## 4. 測試樣本保留原則
+## 5. 測試樣本保留原則
 
-測試資料用途及清單請見 Repository 根目錄 [`test/README.md`](../test/README.md)。主程式 CI 直接依賴 `00_00.bin`、`CN00_00.bin`、`90_06_Festival.bin`；TmrHiroGBK 的手動樣本驗證依賴六個 EXE。不要在未調整測試程式及重新驗證前刪除這些樣本。
+測試資料用途及清單請見 Repository 根目錄 [`test/README.md`](../test/README.md)。主程式 C# CI 直接依賴 `00_00.bin`、`CN00_00.bin`、`90_06_Festival.bin`；ExePatch 與 TmrHiroGBK Python 測試依賴 `test/JP2.exe`；TmrHiroGBK 手動樣本驗證依賴六個 EXE。不要在未調整測試程式及重新驗證前刪除這些樣本。
 
-`test/cn.pac`、`test/jp.pac`、`test/cn2.pac`、`test/testTXT/`、`留存/` 不應因未被主程式 CI 直接讀取就判定為垃圾。它們是完整封包、TXT 對照或歷史留存資料；如需縮減 Repository，應先確認是否已有外部備份及其後續用途。
+`test/cn.pac`、`test/jp.pac`、`test/cn2.pac`、`test/testTXT/`、`留存/` 不應因未被 CI 直接讀取就判定為垃圾。它們是完整封包、TXT 對照或歷史留存資料；如需縮減 Repository，應先確認是否已有外部備份及其後續用途。
 
-## 5. 已知尚待完成的驗證
+## 6. 已知尚待完成的驗證
 
 - [ ] 對完整 `test/cn.pac`、`test/jp.pac` 執行逐筆資源及 opcode／編碼統計。
 - [ ] 對完整原始 PAC 副本執行未修改回封與遊戲載入測試，包含實際 `spr.pac`。

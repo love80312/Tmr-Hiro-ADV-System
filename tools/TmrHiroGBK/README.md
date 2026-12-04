@@ -107,7 +107,7 @@ Repository 六樣本回歸：
 python tools/TmrHiroGBK/validate_repository_samples.py
 ```
 
-GitHub Actions 仍採手動觸發。回歸會對四款日文原版及既有 `CN.exe` 產生完整輸出，並確認錯誤固定 936 樣本被拒絕。Artifact 會包含五份輸出 EXE 與 JSON 相容性報告。
+三套 Python 單元測試會由 `.github/workflows/python-tool-tests.yml` 自動執行；TmrHiroGBK 的六樣本回歸則仍由 `.github/workflows/TmrHiroGBK_ManualTest.yml` 手動觸發。該手動回歸會對四款日文原版及既有 `CN.exe` 產生完整輸出，並確認錯誤固定 936 樣本被拒絕。Artifact 會包含五份輸出 EXE 與 JSON 相容性報告。
 
 ## 實際遊戲測試
 

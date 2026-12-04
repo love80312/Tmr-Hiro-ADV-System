@@ -52,7 +52,7 @@ Repository 另包含三套獨立 Python 工具，版本與測試流程分開管�
 - [`tools/ExePatch/README.md`](tools/ExePatch/README.md)：JP2 特定版本 EXE → GBK／正體中文修補器，不是通用 EXE 轉碼器。
 - [`tools/ExeTextLab/README.md`](tools/ExeTextLab/README.md)：PE 執行檔文字／資源分析及受控原位修補工具。
 
-這三套工具的 Python 單元測試不屬於主程式 `Build TmrHiroStudio` Workflow；TmrHiroGBK 另有手動觸發的 Repository 樣本驗證 Workflow。各工具的測試方式請看各自 README 及 [`docs/TEST_PLAN.md`](docs/TEST_PLAN.md)。
+三套 Python 工具的單元測試由 `.github/workflows/python-tool-tests.yml` 分別執行，採三個獨立工作項目；修改任一工具程式或測試時會觸發對應測試流程。TmrHiroGBK 另有 `.github/workflows/TmrHiroGBK_ManualTest.yml` 手動 Workflow，使用 Repository 六個 EXE 樣本進行額外辨識及修補回歸。Python 與主程式 C# 測試各自計數，不混為一組。詳見 [`docs/TEST_PLAN.md`](docs/TEST_PLAN.md)。
 
 ## 修圖流程：PAC → GRD → PNG → GRD → PAC
 
@@ -110,7 +110,7 @@ Repository 另包含三套獨立 Python 工具，版本與測試流程分開管�
 - 可建置 SDK-style WPF 專案的 .NET SDK
 - 專案使用 `Microsoft.NETFramework.ReferenceAssemblies.net48` 參考組件套件，以利在 CI 環境建置
 
-主程式目前專案版本為 1.0.6。主程式自動測試及各 Python 工具的測試數量、執行方式與限制，以 [`docs/TEST_PLAN.md`](docs/TEST_PLAN.md) 為準。
+主程式目前專案版本為 1.0.6。主程式 C# 回歸測試與各 Python 工具的測試數量、執行方式及限制，以 [`docs/TEST_PLAN.md`](docs/TEST_PLAN.md) 為準。
 
 ## 相容性與風險提示
 

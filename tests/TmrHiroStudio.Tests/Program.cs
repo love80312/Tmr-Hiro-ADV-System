@@ -40,6 +40,7 @@ namespace TmrHiroStudio.Tests
                 Srp00BinVariantTests.RunAll(Run);
                 StandalonePacStoredSrpBinTests.RunAll(Run);
                 SrpTextAnnotationTests.RunAll(Run);
+                BatchOutputStagerTests.RunAll(Run);
 
                 Console.WriteLine();
                 Console.WriteLine("全部測試通過：" + _passed);

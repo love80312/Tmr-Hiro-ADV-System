@@ -59,8 +59,8 @@ Dialog 資源文字與執行期動態文字位於不同資料路徑，必須使�
 python -m unittest discover -s tools/ExePatch/tests -p "test_*.py" -v
 ```
 
-目前單元測試檔包含 23 項測試，涵蓋 PE 範圍／位元組修改、五個動態標記、設定流程提示、Dialog 資源、來源驗證及輸出保護。嚴格樣本測試使用 Repository 的 `test/JP2.exe`；若以未包含該樣本的獨立副本執行，真實樣本測試可能略過。
+目前單元測試檔包含 23 項測試，涵蓋 PE 範圍／位元組修改、五個動態標記、設定流程提示、Dialog 資源、來源驗證及輸出保護。
 
-**重要：** `.github/workflows/TmrHiro_ExePatch_ManualTest.yml` 目前實際執行的是 TmrHiroGBK 工具，不是本 JP2 專用工具；不可將該 Workflow 當成 ExePatch 的 CI 驗證。ExePatch 目前以本 README 的獨立 Python 測試指令執行。
+三套 Python 工具的單元測試會由 `.github/workflows/python-tool-tests.yml` 自動執行，ExePatch 對應其中獨立的測試工作項目。該 Workflow 執行的是單元測試，不會製作或上傳遊戲 EXE；TmrHiroGBK 的六樣本修補回歸仍由 `.github/workflows/TmrHiroGBK_ManualTest.yml` 手動觸發。不要將後者當成 ExePatch 的測試流程。
 
 單元測試通過不等於已在遊戲內實際驗證。請使用遊戲副本檢查設定流程、自訂姓名、特殊標點、對話、存檔及讀檔。
