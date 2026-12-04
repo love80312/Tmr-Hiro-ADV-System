@@ -1,24 +1,38 @@
-# 自動與手動回歸測試（TmrHiroStudio 1.0.6）
+# 自動與手動回歸測試計畫
 
-## CI 自動測試
+本文件區分主程式 CI、三套 Python 工具的獨立測試，以及需要人工執行的遊戲實測。**不同測試流程不可合併計數。**
 
-GitHub Actions 會依序還原主程式與測試專案、建置 Release x64、執行 C# 回歸測試，最後才建立並上傳免安裝 Artifact。任一建置或測試階段失敗，都不會執行成功的 Artifact 上傳步驟。
+## 1. 主程式 C# CI
+
+GitHub Actions Workflow：`Build TmrHiroStudio`（`.github/workflows/build.yml`）。在 `main`／`master` 的 push、pull request 及手動觸發時執行。流程依序還原主程式與測試專案、建置 Release x64、執行 C# 回歸測試，最後才建立並上傳免安裝 Artifact。
 
 ### 最近一次成功驗證
 
 - Workflow：Build TmrHiroStudio
-- Run：[#72](https://github.com/love80312/Tmr-Hiro-ADV-System/actions/runs/47172571533)
-- Commit：`4ea499d2174d8d29de703e99dd22371b4ec3cbf7`
-- 觸發方式：push 至 main
-- 結果：Release x64 主程式建置成功、測試專案建置成功、30 項 C# 回歸測試全部通過、免安裝 Artifact 上傳成功。
-- Job：Build, test and package Windows 10 x64
-- Artifact：`TmrHiroStudio-Win10-x64`（由該次 Actions 執行產生，保留期限 30 天）。
+- Run：[#47340714921](https://github.com/love80312/Tmr-Hiro-ADV-System/actions/runs/47340714921)
+- Commit：`2b0ba81a54cc7ffc538b5e06b53d4353b540676f`
+- 日期：2026-12-04
+- 結果：主程式建置成功、測試專案建置成功、45 項 C# 回歸測試全部通過、免安裝 Artifact 上傳成功。
+- Artifact：`TmrHiroStudio-Win10-x64`（保留期限 30 天；請以各次 Actions Run 顯示的期限為準）。
 
-### 自動測試項目（30 項）
+此紀錄是文件撰寫時可查到的最近成功基準。後續提交仍應查看該次提交所觸發的 Actions 結果，不可把這次成功視為後續修改已通過。
 
-以下項目對應 `tests/TmrHiroStudio.Tests/Program.cs` 及其呼叫的兩組測試類別。總數為 23 項一般測試、2 項 00_00 變體測試及 5 項獨立 BIN 測試。
+### 自動測試總數：45 項
 
-**SRP／VAR 一般測試（23 項）**
+| 測試組 | 數量 | 登記位置 |
+|---|---:|---|
+| SRP／VAR 基本格式、編碼及相容性 | 23 | `tests/TmrHiroStudio.Tests/Program.cs` |
+| `00_00.bin` 日文／簡中受控變體 | 2 | `Srp00BinVariantTests.cs` |
+| 獨立 PAC 儲存態 BIN → TXT | 5 | `StandalonePacStoredSrpBinTests.cs` |
+| SRP TXT 註解、ASCII 識別碼及編碼錯誤診斷 | 8 | `SrpTextAnnotationTests.cs` |
+| 批次輸出暫存、提交及回滾保護 | 7 | `BatchOutputStagerTests.cs` |
+| **合計** | **45** | `TmrHiroStudio.Tests` |
+
+其中 38 項由 `Program.Main()` 及其呼叫的測試類別執行；`BatchOutputStagerTests` 目前透過 `[ModuleInitializer]` 在測試組件載入時自動執行 7 項。這 7 項已包含在最新 CI log 的總數內，但啟動方式與其他測試不同。後續可考慮改成由 `Program.Main()` 明確呼叫 `BatchOutputStagerTests.RunAll(Run)`，讓測試入口與計數方式一致；本次文件整理不修改該程式碼。若日後測試數量改變，應同步更新本表及最新 CI Run。
+
+### 主要測試範圍
+
+**SRP／VAR 基本測試（23 項）**
 
 1. SRP TXT v4 以 UTF-8 讀取後，依標頭 GBK 編碼正確回封。
 2. VAR TXT v3 以 UTF-8 讀取。
@@ -35,7 +49,7 @@ GitHub Actions 會依序還原主程式與測試專案、建置 Release x64、�
 13. PAC 層 nibble swap 只處理 Data，且轉換可逆。
 14. 真實 Festival SRP 樣本可辨識、解碼及 PAC 往返。
 15. 截斷的 SRP 資料會拒絕解析。
-16. GBK 無法解碼的 bytes 會以 `\xHH` 保留。
+16. GBK 無法解碼的 bytes 會以 `\\xHH` 保留。
 17. GBK／CP936 VAR 可往返。
 18. CP932 VAR 可往返。
 19. UTF-8 VAR 可往返。
@@ -44,58 +58,69 @@ GitHub Actions 會依序還原主程式與測試專案、建置 Release x64、�
 22. 舊版 SRP TXT v3 的 Type 2／3 仍依舊格式保留二進位規則。
 23. 舊版 VAR TXT v2 可匯入。
 
-**00_00.bin 受控變體測試（2 項）**
+**00_00 受控變體（2 項）**
 
-24. `00_00.bin` 日文 CP932 變體辨識、Data-only nibble swap、TXT 往返，以及單筆 PAC Extract／Pack 逐 byte 相同。
-25. `CN00_00.bin` 簡中 CP936／GBK 變體辨識、Data-only nibble swap、TXT 往返，以及單筆 PAC Extract／Pack 逐 byte 相同。
+- `test/00_00.bin`：日文 CP932 變體辨識、Data-only nibble swap、TXT 往返，以及單筆 PAC Extract／Pack 逐 byte 相同。
+- `test/CN00_00.bin`：簡中 CP936／GBK 變體辨識、Data-only nibble swap、TXT 往返，以及單筆 PAC Extract／Pack 逐 byte 相同。
 
-**獨立 PAC 儲存態 BIN → TXT 測試（5 項）**
+**獨立 PAC 儲存態 BIN → TXT（5 項）**
 
-26. `00_00.bin` 日文 CP932：直接 BIN 解碼、SRP TXT v4 匯出、UTF-8 無 BOM、未修改 TXT → SRP 逐 byte 還原。
-27. `CN00_00.bin` 簡中 GBK：直接 BIN 解碼、預期編碼內容與 TXT 往返驗證。
-28. `90_06_Festival.bin` Festival 變體：直接 BIN 解碼、GBK 訊息內容與 TXT 往返驗證。
-29. 無效、過短、截斷、缺少 SRP 簽章及不存在的 BIN 檔案拒絕辨識；解碼失敗時不回傳部分資料。
-30. GUI 檔案選取規則：單檔 SRP 匯出與 SRP + VAR 匯出可接受有效 BIN；VAR-only 模式拒收 BIN；資料夾遞迴掃描只收錄符合條件的 BIN，並排除無效 BIN。
+- 日文 `00_00.bin`：直接 BIN 解碼、SRP TXT v4 匯出、UTF-8 無 BOM、未修改 TXT → SRP 逐 byte 還原。
+- 簡中 `CN00_00.bin`：直接 BIN 解碼、預期編碼內容與 TXT 往返驗證。
+- Festival `90_06_Festival.bin`：直接 BIN 解碼、GBK 訊息內容與 TXT 往返驗證。
+- 無效、過短、截斷、缺少 SRP 簽章及不存在的 BIN 拒絕辨識。
+- GUI 檔案選取規則：單檔及遞迴資料夾的 BIN 篩選；VAR-only 模式拒收 BIN。
 
-### 獨立 BIN 測試的實際驗證範圍
+**SRP 註解及編碼診斷（8 項）**
 
-新增測試使用 Repository 內的真實樣本：
+- Type 16／Flags 0 的純 ASCII 標籤明文化後逐 byte 回編。
+- 非 ASCII／控制 bytes 維持十六進位表示。
+- `TMRHIRO-NOTE` 註解匯入時忽略，不計入指令。
+- 註解依完整 Type + Flags 判斷，未知 Data 不變。
+- ASCII 標籤不參與 AUTO 編碼判斷。
+- 註解精簡並緊鄰對應指令。
+- VAR 編碼錯誤列出不同字元並去重。
+- SRP 編碼錯誤列出不同字元並去重。
 
-- `test/00_00.bin`：日文 CP932，60 筆指令。
-- `test/CN00_00.bin`：簡體中文 CP936／GBK，60 筆指令。
-- `test/90_06_Festival.bin`：Festival 變體，533 筆指令。
+**BatchOutputStager（7 項）**
 
-每份樣本都會驗證輸入通過受控辨識、還原結果符合 Data nibble swap、HeaderCount／Type／Flags／Data 長度及指令數保持不變、匯出 TXT 為 UTF-8 無 BOM，並以未修改 TXT 回編比對已解包 SRP bytes。GUI 篩選測試透過測試程式呼叫 `GetScriptBinaryFiles`，檢查單檔與遞迴資料夾的篩選規則；它不等於完整執行 WPF 視窗所有互動。
+- 新輸出資料夾整批提交。
+- 既有輸出資料夾寫入成功。
+- 既有檔案衝突時整批不提交。
+- 拒絕重複路徑與路徑穿越。
+- 處理中失敗不留下半成品。
+- 提交失敗可回滾且清除空目錄。
+- 回滾失敗保留救援暫存。
 
-原有 Festival SRP 測試另外驗證 FES_START、必要 opcode、結尾記錄、GBK 訊息，以及測試用單筆 PAC 的 Extract／Pack 往返。
+### 獨立 BIN 測試限制
 
-### 自動測試範圍限制
-
-- 獨立 `.bin` 匯出不是通用 BIN 解碼器，只接受 `ScriptCodec.LooksLikePacSrp` 通過的受控 SRP 候選。
-- 獨立 BIN 路徑預期來源是 **PAC 儲存態** 資料，匯出時會執行一次 Data nibble swap。辨識器目前不提供使用者選擇「已儲存態／已解包態」的狀態切換；已解包 `.srp` 應使用一般 SRP → TXT 流程，不要改名成 `.bin` 再輸入。
+- 獨立 `.bin` 匯出不是通用 BIN 解碼器，只接受既有 SRP 完整結構辨識通過的受控候選。
+- 直接 BIN 路徑預期來源是 **PAC 儲存態** 資料，匯出時會執行一次 Data nibble swap。已解包 `.srp` 應使用一般 SRP → TXT 流程，不要改名成 `.bin` 再輸入。
 - `00_00.bin` 簽章只針對已驗證的日文 CP932 與簡中 CP936／GBK 樣本及其結構特徵，不代表所有 BIN 或所有遊戲變體均受支援。
-- Festival 的直接 BIN 測試只使用 `test/90_06_Festival.bin` 樣本；不是對原始完整 `spr.pac` 執行全封包回封，也不是完整遊戲載入測試。
-- 自動測試不代表已對整份 `test/cn.pac`、`test/jp.pac` 進行逐筆掃描，也不代表 GRD PackType 1、`0xA1`、`0xA2` 的所有變體都已由 CI 覆蓋。
-- 測試專案中的檔案選取測試覆蓋核心篩選方法，不取代實際 WPF GUI 人工操作及不同遊戲版本的實機測試。
+- Festival 的直接 BIN 測試只使用 `test/90_06_Festival.bin` 樣本；不是對完整原始 PAC 執行全封包回封，也不是完整遊戲載入測試。
+- 自動測試不代表已對整份 `test/cn.pac`、`test/jp.pac`、`test/cn2.pac` 進行逐筆掃描，也不代表 GRD PackType 1、`0xA1`、`0xA2` 所有變體都已由 CI 覆蓋。
+- GUI 篩選測試覆蓋核心檔案篩選方法，不取代完整 WPF GUI 人工操作。
 
-## ExeTextLab Python 回歸測試（獨立執行）
+## 2. Python 工具獨立測試
 
-此測試集不屬於 `Build TmrHiroStudio` 的 #72 C# Actions 工作流程，需在有 Python 3.10+ 的環境另行執行：
+以下測試不屬於 `Build TmrHiroStudio` 的 45 項 C# CI。請在安裝 Python 的環境，從 Repository 根目錄分別執行。
 
-```powershell
-python -m unittest discover -s tools/ExeTextLab/tests -p "test_*.py" -v
-```
+| 工具 | 單元測試數 | 指令 | Repository 樣本驗證 |
+|---|---:|---|---|
+| ExePatch | 23 | `python -m unittest discover -s tools/ExePatch/tests -p "test_*.py" -v` | 目前無專用 Actions；嚴格模式使用 `test/JP2.exe` 原始樣本。 |
+| ExeTextLab | 24 | `python -m unittest discover -s tools/ExeTextLab/tests -p "test_*.py" -v` | 目前為獨立合成 PE 單元測試；不屬主程式 CI。 |
+| TmrHiroGBK | 9 | `python -m unittest discover -s tools/TmrHiroGBK/tests -p "test_*.py" -v` | 另有手動 Workflow，執行 `tools/TmrHiroGBK/validate_repository_samples.py`，驗證 Repository 六個 EXE 樣本並產生五份修補輸出及 JSON 報告。 |
 
-測試涵蓋 PE32／PE32+ 標頭讀取、截斷及長度不足的 Optional Header 拒絕、資源／字串解析、文字候選掃描，以及修補設定的位元組驗證、輸出保護與往返。PE Optional Header 的錯誤輸入必須轉成 `ExeTextLabError`，不可讓 `struct.error` 洩漏到 GUI 回呼。
+Python 單元測試的數量以各測試檔目前 `test_` 方法登記為準。新增／刪除案例時，應同步調整本表。TmrHiroGBK 手動 Workflow 的 Repository 樣本驗證不等於三套 Python 工具均納入自動 CI。
 
-## 手動回歸測試
+## 3. 手動回歸測試
 
-### GUI（1.0.6）
+### GUI
 
 - [ ] 在 Windows 10 x64 啟動程式，確認視窗可正常顯示且沒有 XAML 載入錯誤。
 - [ ] 將視窗縮小至可用最小尺寸附近，確認 PAC、GRD、SRP／VAR 頁籤內容可垂直捲動。
-- [ ] 在 PAC、GRD、SRP／VAR 三個頁籤檢查輸入欄、按鈕及提示文字沒有被裁切。
-- [ ] 拖曳執行記錄區上方分隔線，確認記錄區可調整高度，且不會遮住頁籤或狀態列。
+- [ ] 在三個頁籤檢查輸入欄、按鈕及提示文字沒有被裁切。
+- [ ] 拖曳執行記錄區分隔線，確認記錄區可調整高度，且不遮住頁籤或狀態列。
 - [ ] 確認工作執行時狀態、進度指示與執行記錄正常；工作結束後可繼續操作。
 
 ### BIN／PAC → SRP → TXT
@@ -110,8 +135,8 @@ python -m unittest discover -s tools/ExeTextLab/tests -p "test_*.py" -v
 
 - [ ] 使用日文版及簡體中文版 PAC 副本分別解包，確認資源數、檔名及 manifest 正常。
 - [ ] 將原始資源未修改地回封，與來源封包比對並以遊戲副本測試。
-- [ ] 使用實際含 Festival 資源的完整 `spr.pac` 副本解包，確認目標資源輸出為 `.srp`，而不是 `.bin`。
-- [ ] 對完整 `spr.pac` 副本進行未修改回封，確認 PAC 索引、檔名、資源順序及檔案內容；再使用遊戲副本確認可正常載入。
+- [ ] 使用含 Festival 資源的完整 PAC 副本解包，確認目標資源輸出為 `.srp`，而不是 `.bin`。
+- [ ] 對完整 PAC 副本進行未修改回封，確認 PAC 索引、檔名、資源順序及檔案內容；再以遊戲副本確認可正常載入。
 - [ ] 日文 SRP 使用 CP932；簡體中文 SRP 使用 GBK／CP936。不要只依 `jp`／`cn` 檔名推定每筆 Data 的編碼。
 - [ ] 確認訊息 opcode `0x00150050`、旁白及選項 opcode `0x00140010` 可正確顯示。
 - [ ] 確認選項前三個控制 bytes、跳轉標籤與未知 opcode Data 沒有遺失或被改寫。
@@ -123,7 +148,7 @@ python -m unittest discover -s tools/ExeTextLab/tests -p "test_*.py" -v
 
 - [ ] 依來源資料選擇 CP932、GBK／CP936、UTF-8 或 RAW。
 - [ ] 確認 `[END]` 結尾、空字串及各筆長度欄位可正確往返。
-- [ ] 比較不同遊戲版本的 `_system.var.txt`，保留 `NP_DRAW_POS_X/Y` 原始值；未確認各版本座標系統前，不做統一換算或自動夾限。
+- [ ] 比較不同遊戲版本的 `_system.var.txt`，保留 `NP_DRAW_POS_X/Y` 原始值；未確認座標系統前，不做統一換算或自動夾限。
 
 ### GRD
 
@@ -132,7 +157,13 @@ python -m unittest discover -s tools/ExeTextLab/tests -p "test_*.py" -v
 - [ ] 只將重建後的 `.grd` 複製回原 PAC 解包資料夾；不要將 PNG 或 `.grd.json` 留在 PAC 回封資料夾第一層。
 - [ ] 確認回封後遊戲中的圖像顯示正常。原始 `0xA1`／`0xA2` 會以 PackType 1 RLE 重新壓縮，需特別實測目標遊戲是否接受。
 
-## 已知尚待完成的驗證
+## 4. 測試樣本保留原則
+
+測試資料用途及清單請見 Repository 根目錄 [`test/README.md`](../test/README.md)。主程式 CI 直接依賴 `00_00.bin`、`CN00_00.bin`、`90_06_Festival.bin`；TmrHiroGBK 的手動樣本驗證依賴六個 EXE。不要在未調整測試程式及重新驗證前刪除這些樣本。
+
+`test/cn.pac`、`test/jp.pac`、`test/cn2.pac`、`test/testTXT/`、`留存/` 不應因未被主程式 CI 直接讀取就判定為垃圾。它們是完整封包、TXT 對照或歷史留存資料；如需縮減 Repository，應先確認是否已有外部備份及其後續用途。
+
+## 5. 已知尚待完成的驗證
 
 - [ ] 對完整 `test/cn.pac`、`test/jp.pac` 執行逐筆資源及 opcode／編碼統計。
 - [ ] 對完整原始 PAC 副本執行未修改回封與遊戲載入測試，包含實際 `spr.pac`。
