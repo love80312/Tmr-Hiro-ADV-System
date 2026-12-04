@@ -10,6 +10,7 @@
 | [`SRP_OPCODE_GUIDE.md`](SRP_OPCODE_GUIDE.md) | Type／Flags 完整 opcode 分類、已確認用途與後續分析利用方式 |
 | [`SRP_FORMAT_OBSERVATIONS_1.0.6.md`](SRP_FORMAT_OBSERVATIONS_1.0.6.md) | **1.0.5 與 1.0.6 實測整合版**：Type 80 存檔格文字、Type 16 Effect ASCII／重複控制標記、Type 32 疑似貼圖指令、事件上下文、`_system.var.txt` 及 NP 座標測試；明確區分已實測與待確認內容 |
 | [`SRP_RUBY_AND_IMAGE_ANIMATION_OBSERVATIONS.md`](SRP_RUBY_AND_IMAGE_ANIMATION_OBSERVATIONS.md) | **2026-12-04 新增觀察**：Type 0 文字中的 `<數字/讀音>` Ruby 標記候選，以及 Type 32／Flags 501（`0x01F50020`）圖片旋轉進場相關序列；列出原始 bytes、推測與待驗證項目，不代表已修改解析器 |
+| [`SRP_OPTION_AND_STANDING_ASSET_OBSERVATIONS.md`](SRP_OPTION_AND_STANDING_ASSET_OBSERVATIONS.md) | **2026-12-04 新增觀察**：Type 16／Flags 20（`0x00140010`）選項格式、3-byte 控制前綴、`select_01`／`select_02` 標籤候選，以及 `stand_2344`、Type 32／Flags 203 相關立繪／圖片參數；區分參考解析器支持與待實機驗證推測 |
 | [`SYSTEM_VAR_COORDINATE_VARIANTS.md`](SYSTEM_VAR_COORDINATE_VARIANTS.md) | 另一版遊戲 `_system.var.txt` 的 `NP_DRAW_POS_X=50`、`NP_DRAW_POS_Y=150` 樣本；與既有座標觀察分開記錄，不推定跨版本共用座標系統 |
 | [`TEST_PLAN.md`](TEST_PLAN.md) | Actions #72 的 30 項 C# 自動測試、Festival SRP／BIN 樣本、獨立 BIN → TXT 回歸範圍、手動實機清單及驗證限制 |
 | [`REFERENCE_REVIEW.md`](REFERENCE_REVIEW.md) | 主要參考專案的程式碼檢視與獨立實作決策 |
