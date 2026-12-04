@@ -152,17 +152,17 @@ namespace TmrHiroStudio.Tests
                 "TMRHIRO-VAR-TEXT/3\n" +
                 "Encoding: GBK\n" +
                 "第一・筆・\n" +
-                "第二あ・\n" +
+                "第二😀・\n" +
                 "[END]\n";
 
             string message = GetEncodingFailureMessage(() => ScriptTextCodec.CompileVar(text));
             Assert(message.Contains("GBK（CP936）"), "VAR 編碼錯誤沒有標示 GBK／CP936。");
             Assert(message.Contains("\\u30FB　・"), "VAR 編碼錯誤沒有列出 U+30FB 與字形。");
-            Assert(message.Contains("\\u3042　あ"), "VAR 編碼錯誤沒有列出 U+3042 與字形。");
+            Assert(message.Contains("\\U0001F600　😀"), "VAR 編碼錯誤沒有列出 U+1F600 與字形。");
             Assert(CountOccurrences(message, "・") == 1,
                 "同一個 U+30FB 在同一檔案中必須只列出一次。");
-            Assert(CountOccurrences(message, "あ") == 1,
-                "同一個 U+3042 在同一檔案中必須只列出一次。");
+            Assert(CountOccurrences(message, "😀") == 1,
+                "同一個 U+1F600 在同一檔案中必須只列出一次。");
         }
 
         private static void TestSrpEncodingErrorsAreDeduplicated()
@@ -173,16 +173,16 @@ namespace TmrHiroStudio.Tests
                 "HeaderCount: 2\n" +
                 "ParsedCount: 2\n\n" +
                 "Type: 0\nFlags: 0\nData: ・・\n\n" +
-                "Type: 0\nFlags: 0\nData: あ\n";
+                "Type: 0\nFlags: 0\nData: 😀\n";
 
             string message = GetEncodingFailureMessage(() => ScriptTextCodec.CompileSrp(text));
             Assert(message.Contains("GBK（CP936）"), "SRP 編碼錯誤沒有標示 GBK／CP936。");
             Assert(message.Contains("\\u30FB　・"), "SRP 編碼錯誤沒有列出 U+30FB 與字形。");
-            Assert(message.Contains("\\u3042　あ"), "SRP 編碼錯誤沒有列出 U+3042 與字形。");
+            Assert(message.Contains("\\U0001F600　😀"), "SRP 編碼錯誤沒有列出 U+1F600 與字形。");
             Assert(CountOccurrences(message, "・") == 1,
                 "同一個 U+30FB 在整份 SRP TXT 中必須只列出一次。");
-            Assert(CountOccurrences(message, "あ") == 1,
-                "同一個 U+3042 在整份 SRP TXT 中必須只列出一次。");
+            Assert(CountOccurrences(message, "😀") == 1,
+                "同一個 U+1F600 在整份 SRP TXT 中必須只列出一次。");
         }
 
         private static string GetEncodingFailureMessage(Action action)
