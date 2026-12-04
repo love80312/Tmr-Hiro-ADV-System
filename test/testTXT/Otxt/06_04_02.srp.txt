@@ -1,0 +1,361 @@
+TMRHIRO-SRP-TEXT/4
+Encoding: GBK
+HeaderCount: 89
+ParsedCount: 89
+
+Type: 80
+Flags: 20
+Data: \x60\x02
+
+Type: 80
+Flags: 21
+Data: 因为妈妈是特别的
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x35
+
+Type: 48
+Flags: 200
+Data: \x00\x00\x0F\x27\x53\x45\x5F\x62\x30\x31\x5F\x30\x31\x30\x31
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x33\x35\x30\x30\x5F\x62
+
+Type: 0
+Flags: 0
+Data: 我一路飞奔，向着公寓的房间冲去。
+
+Type: 0
+Flags: 2
+Data: 奏介,哈啊、哈啊，您辛苦了！
+
+Type: 0
+Flags: 2
+Data: 管理员,嗯，辛苦了。你总是很努力呢
+
+Type: 0
+Flags: 2
+Data: 奏介,是的！毕竟我也就这点长处了！
+
+Type: 0
+Flags: 0
+Data: 我一边和公寓管理员打着招呼，一边径直往家里赶去。
+
+Type: 0
+Flags: 0
+Data: 我心爱的妻子和女儿，就在眼前了。
+
+Type: 48
+Flags: 200
+Data: \x00\x00\x0F\x27\x53\x45\x5F\x61\x30\x31\x5F\x30\x30\x30\x32
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x33\x36\x30\x30\x5F\x62
+
+Type: 0
+Flags: 2
+Data: 奏介,我回来啦——！我到家了哦——！
+
+Type: 0
+Flags: 0
+Data: 我猛地推开家门，用尽全力以最开朗的声音冲进房间。
+
+Type: 48
+Flags: 2
+Data: \xB8\x0B
+
+Type: 0
+Flags: 0
+Data: 然而——
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x31\x35
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x34\x5F\x32\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 风花,爸爸，嘘，要安静哦,C05d06080001
+
+Type: 0
+Flags: 2
+Data: 奏介,诶？啊、啊啊，抱歉风花……这样啊，到喂奶的时间了啊
+
+Type: 0
+Flags: 0
+Data: 眼前的光景让我连忙捂住嘴，嘴角却忍不住傻傻地上扬起来。
+
+Type: 0
+Flags: 3
+Data: 美姬,呵呵，你回来啦，亲爱的,C04a06080001
+
+Type: 0
+Flags: 2
+Data: 奏介,嗯，我回来了。抱歉啊，在你忙的时候回来
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x34\x5F\x32\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 美姬,不会，回自己的家有什么好客气的。你看，六花也这么开心呢,C04a06080002
+
+Type: 0
+Flags: 0
+Data: 美姬脸上带着慈爱的表情，一边看着次女六花，一边温柔地让她含住了乳房。
+
+Type: 0
+Flags: 0
+Data: 而长女风花则饶有兴致地注视着这整个过程。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x34\x5F\x32\x30\x30\x35
+
+Type: 0
+Flags: 3
+Data: 风花,喝了好多呢，妈妈的奶,C05d06080002
+
+Type: 0
+Flags: 3
+Data: 美姬,嗯，是呀。风花那时候也喝了好多，是个非常乖的孩子哦,C04a06080003
+
+Type: 0
+Flags: 3
+Data: 风花,嘿嘿～，我是乖孩子吗？,C05d06080003
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x34\x5F\x32\x30\x30\x34
+
+Type: 0
+Flags: 3
+Data: 美姬,是好孩子哦～。对吧，爸爸？,C04a06080004
+
+Type: 0
+Flags: 2
+Data: 奏介,嗯，风花真的是个乖孩子哦。她很听妈妈的话，是个非常懂事的孩子呢
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x34\x5F\x32\x30\x30\x37
+
+Type: 0
+Flags: 3
+Data: 风花,耶—！我被夸奖啦—！,C05d06080004
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x34\x5F\x32\x30\x31\x30
+
+Type: 0
+Flags: 3
+Data: 风花,啊……唔，要保持安静来着,C05d06080005
+
+Type: 0
+Flags: 0
+Data: 她脸上瞬间绽放出光彩，又慌忙捂住嘴的样子，实在是可爱得不得了。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x34\x5F\x32\x30\x30\x37
+
+Type: 0
+Flags: 3
+Data: 风花,六花也要，多喝一点哦～～嗯～，哼哼嗯～～,C05d06080006
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x34\x5F\x32\x30\x31\x33
+
+Type: 0
+Flags: 3
+Data: 风花,……咦？,C05d06080007
+
+Type: 0
+Flags: 0
+Data: 就在这时，风花仿佛突然注意到了什么，直勾勾地盯着美姬的胸口看。
+
+Type: 0
+Flags: 3
+Data: 风花,妈妈，尖尖的地方凹进去了哦？没关系吗？,C05d06080008
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x34\x5F\x32\x30\x31\x34
+
+Type: 0
+Flags: 3
+Data: 美姬,嗯？啊，是说这个呀。呵呵，没关系。这说明妈妈是个很特别的人哦,C04a06080005
+
+Type: 0
+Flags: 3
+Data: 风花,特别？,C05d06080009
+
+Type: 0
+Flags: 3
+Data: 美姬,对。虽然和别人有点不一样……但妈妈就是因为这个，才能和爸爸结婚的哦,C04a06080006
+
+Type: 0
+Flags: 3
+Data: 风花,是这样吗？爸爸,C05d06080010
+
+Type: 0
+Flags: 2
+Data: 奏介,嗯……啊、嘛啊，算是……吧。嗯，因为你妈妈是很特别的嘛
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x34\x5F\x32\x30\x30\x35
+
+Type: 0
+Flags: 3
+Data: 风花,是这样啊。妈妈，好特别呀。原来如此—，胸部会凹进去啊—,C05d06080011
+
+Type: 0
+Flags: 0
+Data: 虽然我很怀疑她到底理解了多少，但或许是自己想通了，风花像模像样地嗯嗯点着头。
+
+Type: 0
+Flags: 0
+Data: 从美姬用温柔的微笑注视着风花的神情中，已经完全看不出她对自己乳头凹陷的自卑感了。
+
+Type: 0
+Flags: 0
+Data: 我再次感到，能够接纳自己的美姬是如此惹人怜爱，同时也品味着拥有两个女儿的幸福。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x34\x5F\x32\x30\x30\x38
+
+Type: 0
+Flags: 3
+Data: 风花,我也想和爸爸结婚，所以我也要让它凹进去—！,C05d06080012
+
+Type: 0
+Flags: 2
+Data: 奏介,欸……？啊、不，那个……
+
+Type: 0
+Flags: 3
+Data: 美姬,哎呀，风花想和爸爸结婚吗？,C04a06080007
+
+Type: 0
+Flags: 3
+Data: 风花,想—！,C05d06080013
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x34\x5F\x32\x30\x30\x39
+
+Type: 0
+Flags: 3
+Data: 美姬,呵呵，那在让它凹进去之前，得先把胸部变大才行哦？,C04a06080008
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x34\x5F\x32\x30\x31\x35
+
+Type: 0
+Flags: 3
+Data: 风花,是这样吗？,C05d06080014
+
+Type: 0
+Flags: 2
+Data: 奏介,喂、喂，美姬……
+
+Type: 0
+Flags: 3
+Data: 美姬,是这样哟—。毕竟，爸爸他啊，最喜欢大胸部了～,C04a06080009
+
+Type: 0
+Flags: 3
+Data: 风花,爸爸，是这样吗？,C05d06080015
+
+Type: 0
+Flags: 2
+Data: 奏介,哈……哈哈，嘛、嘛啊……或许……是吧
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x34\x5F\x32\x30\x31\x33
+
+Type: 0
+Flags: 3
+Data: 美姬,或许～？,C04a06080010
+
+Type: 0
+Flags: 2
+Data: 奏介,不、不是的，我超喜欢……是的！
+
+Type: 0
+Flags: 3
+Data: 风花,唔—，这样啊—。那要怎么做才能变大呢？,C05d06080016
+
+Type: 0
+Flags: 0
+Data: 风花把我的话当真了，她一脸认真地盯着自己的胸口，向美姬询问道。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x34\x5F\x32\x30\x31\x34
+
+Type: 0
+Flags: 3
+Data: 美姬,呵呵……说得是呢。首先，要从不挑食，什么东西都多吃一点开始吧？,C04a06080011
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x34\x5F\x32\x30\x31\x37
+
+Type: 0
+Flags: 3
+Data: 风花,呜—，青椒也要吗？,C05d06080017
+
+Type: 0
+Flags: 3
+Data: 美姬,当然，青椒也要哦,C04a06080012
+
+Type: 0
+Flags: 3
+Data: 风花,呜—，唔嗯……呜—，我会努力的……,C05d06080018
+
+Type: 0
+Flags: 0
+Data: 风花虽然一瞬间露出了为难的表情，但还是下定决心似的点了点头，她这副模样真是可爱得不行。
+
+Type: 0
+Flags: 2
+Data: 奏介,风花真是个好孩子啊……嗯嗯
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x34\x5F\x32\x30\x31\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,呵呵，你真是的～,C04a06080013
+
+Type: 0
+Flags: 0
+Data: 美姬带着温柔的笑容，注视着正一遍遍抚摸着风花脑袋的我。
+
+Type: 0
+Flags: 0
+Data: 而六花对这番光景视若无睹，咕嘟咕嘟地喝着溢出的母乳。
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x63\x65\x6E\x65\x5F\x65\x6E\x64
+
+Type: 16
+Flags: 3
+Data: 
+

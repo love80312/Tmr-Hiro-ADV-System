@@ -1,0 +1,113 @@
+TMRHIRO-SRP-TEXT/4
+Encoding: GBK
+HeaderCount: 27
+ParsedCount: 27
+
+Type: 80
+Flags: 20
+Data: \x08\x02
+
+Type: 80
+Flags: 21
+Data: 文化祭也结束了
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x36
+
+Type: 32
+Flags: 0
+Data: \x14\x00\x42\x47\x33\x30\x30\x30\x5F\x63
+
+Type: 0
+Flags: 2
+Data: 奏介,非常感谢您。路上请小心
+
+Type: 0
+Flags: 2
+Data: 奏介,出口在这边。台阶处还请注意脚下
+
+Type: 0
+Flags: 0
+Data: 我在校门前送完来宾后，今天的工作也基本结束了。
+
+Type: 0
+Flags: 0
+Data: ——回过神来，太阳已经西斜，周围也渐渐暗了下来。
+
+Type: 0
+Flags: 0
+Data: 为了今天，大家都在拼命地准备，可一旦结束，就感觉真是一转眼的工夫。
+
+Type: 0
+Flags: 2
+Data: 奏介,那么，剩下的就是后夜祭了啊……
+
+Type: 32
+Flags: 0
+Data: \x08\x00\x42\x47\x30\x32\x30\x30\x5F\x63
+
+Type: 0
+Flags: 0
+Data: 我将视线移回操场，发现在学生会长的指挥下，准备工作正在有条不紊地进行着。
+
+Type: 0
+Flags: 0
+Data: 明明今天一整天发生了那么多事，学生们却丝毫不见疲惫，依旧活力十足地到处忙活着。
+
+Type: 0
+Flags: 0
+Data: 特别是今年决定要举办篝火晚会，听说在各方面的疏通工作上似乎也相当辛苦。
+
+Type: 0
+Flags: 0
+Data: 当然，最终的责任固然是由我们这些大人来承担，但能够实现这一切，全靠各位实行委员的努力。
+
+Type: 0
+Flags: 2
+Data: 奏介,果然，正是因为有自己才是主角的自觉啊……
+
+Type: 0
+Flags: 0
+Data: 后夜祭的善后工作，想必学生们之间也已经安排得差不多了。
+
+Type: 0
+Flags: 0
+Data: 今天作为教师该做的事已经基本处理完了，接下来只要在一旁守护他们就好。
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x31\x32
+
+Type: 0
+Flags: 2
+Data: 奏介,………………
+
+Type: 0
+Flags: 0
+Data: 但是，作为教师该做的事虽然结束了，可我作为一个男人还有必须要做的事。
+
+Type: 0
+Flags: 0
+Data: 今天一天真的发生了许多事……但是，现在就是时候，该给出我在这一切之中自然得出的结论了。
+
+Type: 0
+Flags: 2
+Data: 奏介,那么……走吧
+
+Type: 0
+Flags: 0
+Data: 我已经反反复复地思考过了。对于从中得出的答案，我已不再迷惘。
+
+Type: 0
+Flags: 0
+Data: ——下定决心后，我缓缓地走向了操场的中心。
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x63\x65\x6E\x65\x5F\x65\x6E\x64
+
+Type: 16
+Flags: 3
+Data: 
+

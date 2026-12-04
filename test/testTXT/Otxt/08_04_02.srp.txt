@@ -1,0 +1,1081 @@
+TMRHIRO-SRP-TEXT/4
+Encoding: GBK
+HeaderCount: 269
+ParsedCount: 269
+
+Type: 80
+Flags: 20
+Data: \x2D\x03
+
+Type: 80
+Flags: 21
+Data: 晚上的公园约会？
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x36
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x30\x33\x30\x30\x5F\x64
+
+Type: 0
+Flags: 0
+Data: 夜晚的教职员办公室。——不知是何种机缘巧合，我又和舟渡老师两人独处了。
+
+Type: 0
+Flags: 2
+Data: 奏介,………………
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x38\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,………………,C04a08130001
+
+Type: 0
+Flags: 0
+Data: 或许也是因为之前那件事，我即使想不去在意也根本做不到。
+
+Type: 0
+Flags: 0
+Data: 既然如此，与其待在教职员办公室……或许换个地方会更好。
+
+Type: 0
+Flags: 2
+Data: 奏介,那个……舟渡老师
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x37\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,在、在？,C04a08130002
+
+Type: 0
+Flags: 2
+Data: 奏介,您现在有空吗？我想着要不要稍微转换一下心情……总觉得在学校里，很难静下心来
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x38\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,啊、哦……,C04a08130003
+
+Type: 0
+Flags: 2
+Data: 奏介,所以……如果您不介意的话，要不要出去一下？
+
+Type: 0
+Flags: 3
+Data: 美姬,………………………………,C04a08130004
+
+Type: 0
+Flags: 2
+Data: 奏介,难、难道我说错什么了吗？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x31\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,不、不是的……没想到浮间老师您会主动邀请我……,C04a08130005
+
+Type: 0
+Flags: 2
+Data: 奏介,那么，就去附近的公园坐坐吧……
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x62\x6C\x61\x63\x6B\x6F\x75\x74\x5F\x73\x68\x6F\x72\x74
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x36
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x34\x33\x30\x30\x5F\x64
+
+Type: 0
+Flags: 2
+Data: 奏介,请吧，舟渡老师
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x31\x2F\x2D\x37\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 美姬,啊，谢谢您……,C04a08130006
+
+Type: 0
+Flags: 0
+Data: 我们并排坐在公园的长椅上，喝着果汁润喉。
+
+Type: 0
+Flags: 0
+Data: 我虽然嘴上说着在学校里静不下心来……所以才换了个地方，但老实说，就算待在这里情况也并没好转多少。
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x34\x2F\x2D\x37\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 美姬,……………………,C04a08130007
+
+Type: 0
+Flags: 2
+Data: 奏介,……………………
+
+Type: 0
+Flags: 0
+Data: 该怎么说呢……舟渡老师的表情和胸部等各种地方都让我很在意，结果连话都说不好了。
+
+Type: 0
+Flags: 0
+Data: 就没有什么共同话题吗……我这么快就感觉被逼入了绝境，拼命地寻找话题。
+
+Type: 0
+Flags: 2
+Data: 奏介,啊、那个，呃……舟渡老师，您为什么会想当老师呢？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x31\x2F\x2D\x37\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 美姬,嗯—，这个嘛……小时候的班主任是位非常优秀的女老师……我因为憧憬她，才有了最初的想法……呢,C04a08130008
+
+Type: 0
+Flags: 2
+Data: 奏介,是、是这样吗……原来如此
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x32\x2F\x2D\x37\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 美姬,浮间老师您为什么想当老师呢？,C04a08130009
+
+Type: 0
+Flags: 2
+Data: 奏介,诶？啊……这个嘛……因为从小就经常照顾妹妹们，教她们学习……所以，该怎么说呢，就自然而然地……
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x31\x2F\x2D\x37\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 美姬,诶……是这样啊。自然而然地……,C04a08130010
+
+Type: 0
+Flags: 2
+Data: 奏介,父母对妹妹们是放任主义，我从小就习惯了，所以就顺理成章地……嘛，毕竟她们很让人操心
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x34\x2F\x2D\x37\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 美姬,让人操心……是吗？小阳葵和小结月看起来都不像那样啊,C04a08130011
+
+Type: 0
+Flags: 2
+Data: 奏介,啊啊，现在的她们两个，确实可能是这样吧。但是，她们小时候可比现在的小澪还要厉害哦？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x31\x2F\x2D\x37\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 美姬,比小澪还要……厉害吗？那、那还真是……相当厉害呢,C04a08130012
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x32\x2F\x2D\x37\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 美姬,啊，对不起。我说了这样的话，还请对小澪保密哦,C04a08130013
+
+Type: 0
+Flags: 2
+Data: 奏介,哈哈，我明白了
+
+Type: 0
+Flags: 2
+Data: 奏介,就、就是这样……我虽然觉得教书育人很辛苦，但也很憧憬。大概就是这样吧……
+
+Type: 0
+Flags: 0
+Data: 我刚说到这里，舟渡老师冷不防地插了一句话。
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x31\x30
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x34\x2F\x2D\x37\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 美姬,浮间老师……难道说，您在学园里……是因为有妹妹们的视线，所以才无法安心吗？,C04a08130014
+
+Type: 0
+Flags: 2
+Data: 奏介,噗——！？
+
+Type: 0
+Flags: 0
+Data: 我把含在嘴里的果汁猛地喷了出来。
+
+Type: 0
+Flags: 2
+Data: 奏介,咳、咳……你、你突然说什么呢！？
+
+Type: 0
+Flags: 3
+Data: 美姬,兄妹之间感情这么好……我真的很羡慕,C04a08130015
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x34\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 0
+Data: 舟渡老师利落地从长椅上站起来，把空易拉罐扔进了自动贩卖机旁边的回收箱里。
+
+Type: 0
+Flags: 0
+Data: 然后她没有直接走回长椅，而是朝另一个方向走去。
+
+Type: 0
+Flags: 2
+Data: 奏介,啊，不是……那个，虽说关系好，但现在我们毕竟是老师和学生的关系……
+
+Type: 0
+Flags: 0
+Data: 我一边追着她，一边像是在找借口似的说个不停。
+
+Type: 0
+Flags: 2
+Data: 奏介,我们之间的关系本应不像从前那样了……该怎么说呢，是那几个家伙到现在还没长大，所以我也，不知不觉就……
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x31\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,浮间老师……能请您在这里坐一下吗？,C04a08130016
+
+Type: 0
+Flags: 2
+Data: 奏介,嗯？
+
+Type: 0
+Flags: 0
+Data: 因为我只顾着解释，所以没注意到，舟渡老师已经走到了公园的滑梯前。
+
+Type: 0
+Flags: 0
+Data: 她用手指着滑梯，脸上挂着温和的微笑。
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x32\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,能请您坐在这里吗？,C04a08130017
+
+Type: 0
+Flags: 2
+Data: 奏介,…………是
+
+Type: 0
+Flags: 0
+Data: 说实话，我怀着一种类似预感的想法……那就是舟渡老师笑眯眯的时候，总会发生点什么事。
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x38\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,那么……我就不客气了！,C04a08130018
+
+Type: 48
+Flags: 2
+Data: \xB8\x0B
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x62\x6C
+
+Type: 0
+Flags: 0
+Data: 而且，我的预感并没有错。
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x31\x33
+
+Type: 48
+Flags: 200
+Data: \x00\x00\x0F\x27\x53\x45\x5F\x61\x30\x39\x5F\x30\x30\x30\x32
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x31\x31\x34\x5F\x32\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 美姬,刚才的话题，我下次会再好好听的……,C04a08130019
+
+Type: 0
+Flags: 0
+Data: 舟渡老师一边说着，一边拉下我裤裆的拉链，将我的肉棒掏了出来。
+
+Type: 0
+Flags: 2
+Data: 奏介,不可以啊，老师！……在这种地方！
+
+Type: 0
+Flags: 3
+Data: 美姬,从刚才开始……不就一直没有人吗……所以没关系的，一定……,C04a08130020
+
+Type: 0
+Flags: 0
+Data: 我开始勃起的阴茎，被一个柔软的东西轻轻地包裹住了。
+
+Type: 0
+Flags: 0
+Data: 舟渡老师毫不吝惜地展露出她丰满的胸部。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x31\x31\x34\x5F\x32\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 美姬,浮间老师……您好像很受妹妹们的欢迎……但、但是……我的这份心意……是不会输的哦……？,C04a08130021
+
+Type: 0
+Flags: 2
+Data: 奏介,诶……欸？
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x31\x31\x34\x5F\x32\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 美姬,只要对方是浮间老师……我……什么事情都做得出来……,C04a08130022
+
+Type: 0
+Flags: 0
+Data: 舟渡老师害羞地这么说完，从两侧用力挤压胸部，将我的肉棒紧紧地夹在了中间。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x31\x31\x34\x5F\x32\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 美姬,我出汗了……有一点。我、我想……是因为一直和老师……独处的缘故……,C04a08130023
+
+Type: 48
+Flags: 301
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x4B\x5F\x33\x30\x31
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x34\x5F\x53\x30\x31\x5F\x41
+
+Type: 0
+Flags: 3
+Data: 美姬,埋在我胸部里的老师的鸡鸡……让我觉得好可爱……身体都发烫了……,C04a08130024
+
+Type: 0
+Flags: 0
+Data: 舟渡老师开始移动那丰满的肉团，一股甜美的麻痹感传遍了我的全身。
+
+Type: 0
+Flags: 2
+Data: 奏介,唔咕……好厉害……好刺激……！
+
+Type: 0
+Flags: 3
+Data: 美姬,哈啊……哈啊……啊啊……鸡鸡在一抽一抽地跳呢……我的胸部，让您觉得不舒服吗……？,C04a08130025
+
+Type: 0
+Flags: 2
+Data: 奏介,怎么会呢！倒不如说……我甚至想永远这样被夹着……
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x31\x31\x34\x5F\x32\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 美姬,啊啊……您能这么说我好开心……这让我……更有干劲努力地乳交了……嗯、嗯……,C04a08130026
+
+Type: 0
+Flags: 0
+Data: 舟渡老师脸上浮现出恍惚的神情，主动地摇晃着上半身，双肩也不住地颤抖着。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x31\x31\x34\x5F\x32\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 美姬,啊啊……老师的好烫……感觉好像要在我的胸部上，留下烫伤一样的痕迹了……哈啊……啊啊啊……,C04a08130027
+
+Type: 0
+Flags: 0
+Data: 她用双手按住那两颗丰硕的果实，将我的肉棒紧紧地压迫着，并上下移动。
+
+Type: 0
+Flags: 0
+Data: 被她那湿润的肌肤摩擦、玩弄着……我的眼前开始阵阵发晕。
+
+Type: 0
+Flags: 3
+Data: 美姬,啊啊……也请稍微……关注一下我的事情……,C04a08130028
+
+Type: 0
+Flags: 2
+Data: 奏介,欸……？
+
+Type: 0
+Flags: 3
+Data: 美姬,不、不是的……除了妹妹们以外，也请您多看看……各种各样的事情……哈啊……啊啊啊啊……,C04a08130029
+
+Type: 0
+Flags: 3
+Data: 美姬,多关注一下各种各样的事情……说不定……会有新的发现……嗯、哈啊、哈啊……,C04a08130030
+
+Type: 0
+Flags: 0
+Data: 舟渡老师用她鲜红的舌头色情地舔舐着嘴唇，专心致志地继续操弄着她的乳肉。
+
+Type: 0
+Flags: 2
+Data: 奏介,哈啊……哈啊……嗯唔唔、好舒服……！
+
+Type: 0
+Flags: 0
+Data: 等我回过神来时，先走液已经从铃口漏了出来，将舟渡老师的肌肤大片地弄脏了。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x31\x31\x34\x5F\x32\x30\x30\x33
+
+Type: 0
+Flags: 3
+Data: 美姬,嗯、哈啊……老师您的先走液……把我的乳沟……弄得黏糊糊、湿哒哒的了……,C04a08130031
+
+Type: 0
+Flags: 2
+Data: 奏介,对、对不起，总感觉好难为情……
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x31\x31\x34\x5F\x32\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 美姬,没关系的……请别在意……您随时都可以像这样……弄脏我的胸部……,C04a08130032
+
+Type: 0
+Flags: 3
+Data: 美姬,因为……老师您在让我的胸部舒服……所以我也让您的鸡鸡舒服，这是理所当然的吧……？,C04a08130033
+
+Type: 0
+Flags: 2
+Data: 奏介,不、不行……毕竟是在学校里……而且，我妹妹们在奇怪的地方总是特别敏锐……
+
+Type: 0
+Flags: 0
+Data: 我话还没说完，舟渡老师就突然加快了乳交的速度。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x31\x31\x34\x5F\x32\x30\x30\x32
+
+Type: 48
+Flags: 301
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x4B\x5F\x33\x30\x32
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x34\x5F\x53\x30\x32\x5F\x41
+
+Type: 0
+Flags: 3
+Data: 美姬,我的……胸部的柔软度，怎么样呢？因为没和别人比较过，所以不太清楚……,C04a08130034
+
+Type: 0
+Flags: 2
+Data: 奏介,太棒了……能被这么柔软的胸部包裹着，我好幸福……
+
+Type: 0
+Flags: 0
+Data: 我总感觉，一提到妹妹们的话题，舟渡老师就好像在试图转移我的注意力……
+
+Type: 0
+Flags: 0
+Data: 她虽然看起来悠闲自在，但内心却意外地热情专一……面对这样的舟渡老师，我的心也开始剧烈地动摇起来。
+
+Type: 0
+Flags: 3
+Data: 美姬,嗯嗯嗯……光是像这样摩擦着……我就会……感到非常幸福……嗯唔……嗯……,C04a08130035
+
+Type: 0
+Flags: 2
+Data: 奏介,啊啊……舟渡老师您的表情，变得好色情啊……？
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x31\x31\x34\x5F\x32\x30\x30\x33
+
+Type: 0
+Flags: 3
+Data: 美姬,呀啊啊……请、请不要看……,C04a08130036
+
+Type: 0
+Flags: 2
+Data: 奏介,就算您这么说……面对如此美妙的光景，我又怎么能不看呢……
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x31\x31\x34\x5F\x32\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 美姬,您这么一说……我……突然就害羞起来了……呜呜呜……,C04a08130037
+
+Type: 0
+Flags: 3
+Data: 美姬,但、但是……或许是因为害羞吧……光是这样，身体就好舒服了……啊啊……,C04a08130038
+
+Type: 0
+Flags: 2
+Data: 奏介,我也……很舒服……但是，要是有谁来了就糟了哦……？
+
+Type: 0
+Flags: 3
+Data: 美姬,我知道……但是，我就是无论如何都……想这么做……嗯、嗯呼唔唔嗯……,C04a08130039
+
+Type: 0
+Flags: 0
+Data: 舟渡老师紧紧抱住双乳，就这样紧紧地压迫着我的那话儿并开始摇晃。
+
+Type: 0
+Flags: 3
+Data: 美姬,啊啊……我、我感觉自己正变得越来越好色……好羞耻啊……,C04a08130040
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x31\x31\x34\x5F\x32\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 美姬,因为你也很有感觉……我才能……做出这么大胆的事……啊啊……哈啊啊……,C04a08130041
+
+Type: 0
+Flags: 0
+Data: 我的肉棒从两颗巨大的水气球之间，一跳一跳地探出头来。
+
+Type: 0
+Flags: 2
+Data: 奏介,一本正经的舟渡老师……您的这一面，我好喜欢……！
+
+Type: 0
+Flags: 0
+Data: 舟渡老师仿佛要打断我的告白一般，加剧了对我肉棒的爱抚。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x31\x31\x34\x5F\x32\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 美姬,哈啊……真是的，你让它变得这么硬邦邦的……硬得好像都快喘不过气了……,C04a08130042
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x34\x5F\x53\x30\x33\x5F\x41
+
+Type: 0
+Flags: 3
+Data: 美姬,我来让你轻松一点哦……因为我已经，相当习惯了……嗯、呼……嗯、呜呼……啊啊……,C04a08130043
+
+Type: 0
+Flags: 3
+Data: 美姬,啊啊……一跳一跳的……感觉胸部正被火热的鸡鸡欺负着……嗯嗯嗯……,C04a08130044
+
+Type: 0
+Flags: 0
+Data: 舟渡老师一边晃动着丰满的乳肉，呼吸也一边渐渐变得急促起来。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x31\x31\x34\x5F\x32\x30\x30\x33
+
+Type: 0
+Flags: 2
+Data: 奏介,嗯呜……嗯、唔唔……好厉害……！
+
+Type: 0
+Flags: 3
+Data: 美姬,哈啊……哈啊……再多一点……请把硬邦邦的鸡鸡插进我的胸部之间……！,C04a08130045
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x31\x31\x34\x5F\x32\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 美姬,只要能让您感到舒服……我的这对胸部……您想怎么使用都无所谓……,C04a08130046
+
+Type: 0
+Flags: 3
+Data: 美姬,虽、虽然是内陷乳头，是很羞耻的胸部……但我会努力为您乳交的……！,C04a08130047
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x35
+
+Type: 0
+Flags: 0
+Data: 舟渡老师说完，便开始摩擦起她左右两边的爆乳。瞬间，我预感到体内的某种东西就要爆发了。
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x34
+
+Type: 0
+Flags: 2
+Data: 奏介,我、我马上就要、出来了……可以射出来吗！？
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x33
+
+Type: 0
+Flags: 3
+Data: 美姬,可、可以，请吧！,C04a08130048
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x32
+
+Type: 0
+Flags: 2
+Data: 奏介,那么……我就不客气了！
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x31
+
+Type: 0
+Flags: 0
+Data: 我被舟渡老师的温暖所包裹着，将快要爆发的欲望一口气解放了出来。
+
+Type: 32
+Flags: 510
+Data: \x00\x2D
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x31\x31\x34\x5F\x32\x30\x30\x33
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x79\x61\x73\x65\x69
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x31\x31\x34\x5F\x32\x30\x30\x37
+
+Type: 0
+Flags: 3
+Data: 美姬,呀啊啊啊啊啊、出来了……白色的……从鸡鸡的顶端……嗯哈啊啊啊啊！！,C04a08130049
+
+Type: 0
+Flags: 0
+Data: 埋没在巨乳乳沟间的肉棒，噗咻噗咻地喷洒着精液。
+
+Type: 0
+Flags: 3
+Data: 美姬,好、好厉害……啊啊、好浓稠……黏在我的胸部上了！,C04a08130050
+
+Type: 0
+Flags: 0
+Data: 正如她所说，粘稠度很高的白浊液体喷向空中，然后落在了她巨大的胸部上。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x31\x31\x34\x5F\x32\x30\x30\x36
+
+Type: 0
+Flags: 3
+Data: 美姬,啊、好烫……老师的精液，一直都好烫……感觉好像要渗进皮肤里了……哈啊……,C04a08130051
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x31\x31\x34\x5F\x32\x30\x30\x35
+
+Type: 0
+Flags: 3
+Data: 美姬,还、还有这个味道……腥腥的，让人受不了……嗯哈啊啊、要上瘾了……,C04a08130052
+
+Type: 0
+Flags: 0
+Data: 舟渡老师一边摇晃着沾满精液的胸部，一边露出了陶醉的神情。
+
+Type: 0
+Flags: 2
+Data: 奏介,老师，您的表情看起来很高兴呢
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x31\x31\x34\x5F\x32\x30\x30\x36
+
+Type: 0
+Flags: 3
+Data: 美姬,诶……我、看起来很高兴吗……？,C04a08130053
+
+Type: 0
+Flags: 2
+Data: 奏介,嗯……您一脸幸福的表情……明明满是我的精液，却露出那种表情……可爱得简直是犯罪啊……
+
+Type: 0
+Flags: 3
+Data: 美姬,请、请不要取笑我了，还、还说什么可爱……,C04a08130054
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x31\x31\x34\x5F\x32\x30\x30\x35
+
+Type: 0
+Flags: 0
+Data: 舟渡老师的脸颊刷地一下红了起来。与精液的白色形成了绝妙的对比，美得令人惊叹。
+
+Type: 0
+Flags: 0
+Data: 仅仅是注视着这一幕，我的肉棒就立刻恢复了硬度，在她的乳沟间蠢蠢欲动地胀大起来。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x31\x31\x34\x5F\x32\x30\x30\x36
+
+Type: 0
+Flags: 3
+Data: 美姬,咿呀嗯！又、又变烫……开始滚烫起来了哦……？老师的……鸡鸡……！,C04a08130055
+
+Type: 0
+Flags: 2
+Data: 奏介,哎呀，因为……会变成这样也是理所当然的吧
+
+Type: 0
+Flags: 3
+Data: 美姬,理、理所当然，是指？,C04a08130056
+
+Type: 0
+Flags: 2
+Data: 奏介,因为舟渡老师太Ｈ了啊……。会变成这样……都是您的错哦？
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x31\x31\x34\x5F\x32\x30\x30\x35
+
+Type: 0
+Flags: 3
+Data: 美姬,是、是……这样吗，既然如此……那、那么就请让我，再、再来一次吧……！？,C04a08130057
+
+Type: 48
+Flags: 301
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x4B\x5F\x34\x30\x32
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x34\x5F\x53\x30\x32\x5F\x41
+
+Type: 0
+Flags: 0
+Data: 舟渡老师双眼放光，再一次用力夹紧乳房，开始刺溜刺溜地套弄起我那根坚挺的肉棒。
+
+Type: 0
+Flags: 0
+Data: 这次我也不能光是被动承受。我挺动着腰，配合着舟渡老师的动作。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x31\x31\x34\x5F\x32\x30\x30\x36
+
+Type: 0
+Flags: 3
+Data: 美姬,哈啊啊……浮间老师的……精液发出了……黏糊糊的声音……感觉好下流啊……！,C04a08130058
+
+Type: 0
+Flags: 2
+Data: 奏介,因、因为太滑了……就不小心……
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x31\x31\x34\x5F\x32\x30\x30\x35
+
+Type: 0
+Flags: 3
+Data: 美姬,啊啊，比刚才摩擦得更激烈了……老师，您感觉舒服吗……？,C04a08130059
+
+Type: 0
+Flags: 2
+Data: 奏介,太爽了……舟渡老师的胸部小穴……
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x31\x31\x34\x5F\x32\x30\x30\x37
+
+Type: 48
+Flags: 401
+Data: \x00\x00\x0F\x27\x53\x45\x48\x5F\x56\x5F\x30\x34\x5F\x53\x30\x33\x5F\x41
+
+Type: 0
+Flags: 3
+Data: 美姬,咿呀啊……胸、胸部小穴什么的……别、别说了，您、您要是说这么下流的话……我的身体，会发烫的……！,C04a08130060
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x35
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x31\x31\x34\x5F\x32\x30\x30\x36
+
+Type: 0
+Flags: 3
+Data: 美姬,嗯啊啊，在摩擦了！比刚才更粗的鸡鸡，正在我的胸部里……！,C04a08130061
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x34
+
+Type: 0
+Flags: 3
+Data: 美姬,青筋都爆出来了……变得好硬邦邦……啊、嗯啊啊，感觉马上就要失控了……！,C04a08130062
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x33
+
+Type: 0
+Flags: 2
+Data: 奏介,马上就要失控了哦……！
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 美姬,啊……好、好的，我明白了……！,C04a08130063
+
+Type: 32
+Flags: 510
+Data: \x05\x45\x63\x73\x5F\x4E\x61\x76\x69\x5F\x30\x30\x31
+
+Type: 0
+Flags: 0
+Data: 积蓄在下半身的快感，正要一口气爆发出来。
+
+Type: 32
+Flags: 510
+Data: \x00\x2D
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x79\x61\x73\x65\x69
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x31\x31\x34\x5F\x32\x30\x31\x30
+
+Type: 0
+Flags: 0
+Data: 紧接着，大量的精液从铃口喷涌而出，射向了舟渡老师。
+
+Type: 0
+Flags: 3
+Data: 美姬,啊……啊，又、又射了这么多……我的胸部，都变得一片雪白了……嗯咿呀啊啊……,C04a08130064
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x31\x31\x34\x5F\x32\x30\x30\x39
+
+Type: 0
+Flags: 3
+Data: 美姬,哈啊啊……好开心……能让老师的精液弄脏我的胸部……嗯啊……啊啊……哈啊……,C04a08130065
+
+Type: 0
+Flags: 0
+Data: 舟渡老师开心地眯起眼睛，凝视着附着在自己胸前的白色液体。
+
+Type: 0
+Flags: 2
+Data: 奏介,哈啊、哈啊、哈啊……
+
+Type: 0
+Flags: 0
+Data: 我感觉自己的精气仿佛被吸走了似的，浑身无力地缓缓抽回了腰。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x31\x31\x34\x5F\x32\x30\x31\x30
+
+Type: 0
+Flags: 3
+Data: 美姬,啊……啊……鸡鸡，要从胸部里离开了……啊嗯……不要拔出来嘛……,C04a08130066
+
+Type: 0
+Flags: 0
+Data: 舟渡老师陶醉地眺望着这一幕，她的脸蛋既可爱，又很下流。
+
+Type: 48
+Flags: 2
+Data: \xB8\x0B
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x62\x6C\x61\x63\x6B\x6F\x75\x74\x5F\x73\x68\x6F\x72\x74
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x36
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x34\x33\x30\x30\x5F\x64
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x36\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 0
+Data: 事后清理结束后，舟渡老师的脸变得通红。
+
+Type: 0
+Flags: 3
+Data: 美姬,我、我……居然会嫉妒学生们……即便其中有您的妹妹……,C04a08130067
+
+Type: 0
+Flags: 2
+Data: 奏介,欸……嫉妒？
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x35\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,不不不不！我、我什么、什么都没说！！,C04a08130068
+
+Type: 0
+Flags: 0
+Data: 舟渡老师一边脸红，一边使劲地摇着头。
+
+Type: 0
+Flags: 0
+Data: 我将双手搭在她的肩上，趁她面向前方的时候，缓缓地将自己的脸凑了过去。
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x38\x2F\x2D\x37\x30\x2F\x31\x2F\x31
+
+Type: 0
+Flags: 3
+Data: 美姬,…………啊…………～,C04a08130069
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x38\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 0
+Data: 我在她的额头上啾地亲了一下，舟渡老师便一脸惊讶地看向我。
+
+Type: 0
+Flags: 2
+Data: 奏介,啊……那个……这、这是谢礼。因为刚才很舒服……
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x32\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,是、是的！非常感谢！,C04a08130070
+
+Type: 0
+Flags: 0
+Data: 舟渡老师对我露出了一个灿烂的笑容，她红着脸颊，害羞地继续说道。
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x35\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,那个……今天这件事。姑且……算是类似约会的事情……对吧？,C04a08130071
+
+Type: 0
+Flags: 2
+Data: 奏介,啊…………是、是的，没错。如果说是类似约会的事情，确实是呢……
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x38\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,……嗯。和浮间老师在夜晚的公园约会。很开心……非常开心,C04a08130072
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x34\x61\x5F\x30\x32\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x31\x2F\x2D\x32\x34\x30\x2F\x30\x2E\x37\x38\x2F\x30\x2E\x37\x38
+
+Type: 0
+Flags: 3
+Data: 美姬,我……想更多地……了解老师的各种事情……,C04a08130073
+
+Type: 0
+Flags: 0
+Data: 舟渡老师只说了这些，便温柔地对我笑了笑。
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x63\x65\x6E\x65\x5F\x65\x6E\x64
+
+Type: 16
+Flags: 3
+Data: 
+

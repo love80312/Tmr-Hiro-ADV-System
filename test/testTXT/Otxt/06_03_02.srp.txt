@@ -1,0 +1,285 @@
+TMRHIRO-SRP-TEXT/4
+Encoding: GBK
+HeaderCount: 70
+ParsedCount: 70
+
+Type: 80
+Flags: 20
+Data: \x5E\x02
+
+Type: 80
+Flags: 21
+Data: 在浴室里榨取与被榨取
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x31\x38\x30\x30\x5F\x64
+
+Type: 0
+Flags: 2
+Data: 奏介,我回来啦—
+
+Type: 0
+Flags: 0
+Data: 今天我也结束了一天的工作，回到了我心爱的家中。
+
+Type: 0
+Flags: 3
+Data: 澪,啊、亲爱的，欢迎回来—！,C03a06060001
+
+Type: 0
+Flags: 0
+Data: 房间的另一头立刻传来了充满活力的声音，还飘来了一股香气。
+
+Type: 0
+Flags: 0
+Data: 她没有到玄关来迎接我，看来现在是正好抽不开身吧。
+
+Type: 0
+Flags: 0
+Data: 我像是被什么吸引着一般，晃悠悠地从客厅走向了厨房。
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x62\x6C\x61\x63\x6B\x6F\x75\x74\x5F\x73\x68\x6F\x72\x74
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x31\x35
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x32\x5F\x33\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 澪,呀吼—欢迎回来—，你看，杏也说欢迎回来呢,C03a06060002
+
+Type: 0
+Flags: 3
+Data: 杏,呀吼—，欢迎回来—！,C05c06060001
+
+Type: 0
+Flags: 2
+Data: 奏介,哦—，我回来了，澪。杏，有没有乖乖的呀—？
+
+Type: 0
+Flags: 3
+Data: 杏,有哦—！,C05c06060002
+
+Type: 0
+Flags: 0
+Data: 在厨房里，穿着围裙的澪和女儿杏笑着迎接我。
+
+Type: 0
+Flags: 0
+Data: 看到她们俩摆着一模一样的姿势迎接我，我的嘴角就不由自主地咧开了笑容。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x32\x5F\x33\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 澪,再等一下下哦。亲爱的最爱吃的炖菜马上就好啦,C03a06060003
+
+Type: 0
+Flags: 2
+Data: 奏介,哦，今天是芋头啊！澪的拿手好菜嘛！
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x32\x5F\x33\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 澪,嘿嘿—，是蔬菜店的大叔第一个推荐给我的。这可不能错过呀—！,C03a06060004
+
+Type: 0
+Flags: 3
+Data: 杏,对呀—！,C05c06060003
+
+Type: 0
+Flags: 0
+Data: 澪手脚麻利，有条不紊地准备着晚餐。
+
+Type: 0
+Flags: 0
+Data: 多亏了阳葵的教导和她自己的练习，澪这几年的厨艺突飞猛进。
+
+Type: 0
+Flags: 0
+Data: 从家常菜到下了一番功夫的独创菜品，她的拿手菜也越来越多，据说最近还开始教幼儿园的妈妈友们做菜了。
+
+Type: 0
+Flags: 2
+Data: 奏介,今天，阳葵她们是出去了吧？
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x32\x5F\x33\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 澪,是呀—，说是要享受亲子时光呢！,C03a06060005
+
+Type: 0
+Flags: 3
+Data: 杏,妈妈—，水—，不需要吗？,C05c06060004
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x32\x5F\x33\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 澪,啊哈，现在还不用哦—。等一下下就要用了，到时候再说好吗？,C03a06060006
+
+Type: 0
+Flags: 3
+Data: 杏,好—,C05c06060005
+
+Type: 0
+Flags: 2
+Data: 奏介,哦哦，杏今天也在帮妈妈的忙啊
+
+Type: 0
+Flags: 3
+Data: 杏,嗯！杏在帮忙哦，我乖吗？,C05c06060006
+
+Type: 0
+Flags: 2
+Data: 奏介,哦—，真乖啊。杏能好好听妈妈的话，真是个好孩子啊
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x32\x5F\x33\x30\x30\x35
+
+Type: 0
+Flags: 3
+Data: 杏,嘿嘿—，杏，好乖—,C05c06060007
+
+Type: 0
+Flags: 0
+Data: 我温柔地摸了摸她的头，杏便彻底开心起来，对我露出了灿烂的笑容。
+
+Type: 0
+Flags: 0
+Data: 真是的，孩子的笑容怎么会这么可爱呢。
+
+Type: 0
+Flags: 0
+Data: 一天的疲劳什么的，只要看到这笑容，就能在一瞬间烟消云散……然而——
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x32\x5F\x33\x30\x30\x36
+
+Type: 0
+Flags: 3
+Data: 澪,姆—，光顾着杏也太狡猾了吧？亲爱的，我呢？,C03a06060007
+
+Type: 0
+Flags: 2
+Data: 奏介,诶？不，那个，你总是为我做美味的饭菜，我当然很感激啊。真的非常感谢你
+
+Type: 0
+Flags: 3
+Data: 澪,不对—，我不是想要听你说这些—。我也要像杏一样，你摸摸我的头嘛—,C03a06060008
+
+Type: 0
+Flags: 2
+Data: 奏介,我还以为是什么事呢……你干嘛要和女儿争风吃醋啊
+
+Type: 0
+Flags: 3
+Data: 澪,因为，我也想被亲爱的表扬嘛—,C03a06060009
+
+Type: 0
+Flags: 0
+Data: 我本以为她已经完全有了为人母的沉稳，没想到她这种孩子气的地方还是一点没变。
+
+Type: 0
+Flags: 0
+Data: 对我来说，澪既是我的妻子，同时也是我的妹妹……这或许正是让我再次认识到这一点的瞬间吧。
+
+Type: 0
+Flags: 2
+Data: 奏介,真拿你没办法啊……来，把头伸过来
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x32\x5F\x33\x30\x30\x35
+
+Type: 0
+Flags: 3
+Data: 澪,好—～,C03a06060010
+
+Type: 0
+Flags: 2
+Data: 奏介,澪也是个好孩子哦—。是我引以为傲的可爱妻子，真让我自豪—
+
+Type: 0
+Flags: 3
+Data: 澪,嘿嘿—，亲爱的总是在这种时候好好地表扬我，我最～喜欢你了！,C03a06060011
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x32\x5F\x33\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 杏,杏也是—！杏也，最喜欢你了—！,C05c06060008
+
+Type: 0
+Flags: 0
+Data: 母女俩不约而同地眼前一亮，脸上都露出了发自内心的喜悦笑容。
+
+Type: 0
+Flags: 2
+Data: 奏介,哈哈，这么一看，杏真的和妈妈一模一样啊。感觉就像是有了两个澪一样
+
+Type: 0
+Flags: 3
+Data: 澪,哦哦—，那被两个人爱着的亲爱的，就是世界上最幸福的人了呢！,C03a06060012
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x32\x5F\x33\x30\x30\x35
+
+Type: 0
+Flags: 3
+Data: 杏,最幸福的人—！,C05c06060009
+
+Type: 0
+Flags: 2
+Data: 奏介,确实……嗯，我非常幸福哦
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x32\x5F\x33\x30\x30\x34
+
+Type: 0
+Flags: 3
+Data: 澪,嗯嗯，是吧，是吧。好啦，饭做好了哦！我们大家一起吃吧—！,C03a06060013
+
+Type: 0
+Flags: 3
+Data: 杏,吃饭饭—！开饭啦—！,C05c06060010
+
+Type: 0
+Flags: 0
+Data: 两张活泼灿烂的笑脸，重叠在了一起。
+
+Type: 0
+Flags: 0
+Data: ……我深深地品味着此刻的幸福。
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x63\x65\x6E\x65\x5F\x65\x6E\x64
+
+Type: 16
+Flags: 3
+Data: 
+

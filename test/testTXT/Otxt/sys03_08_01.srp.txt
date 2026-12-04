@@ -1,0 +1,17 @@
+TMRHIRO-SRP-TEXT/4
+Encoding: GBK
+HeaderCount: 3
+ParsedCount: 3
+
+Type: 80
+Flags: 20
+Data: \xFC\x03
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x30\x33\x5F\x30\x38\x2C\x4F\x4E\x45
+
+Type: 16
+Flags: 3
+Data: 
+

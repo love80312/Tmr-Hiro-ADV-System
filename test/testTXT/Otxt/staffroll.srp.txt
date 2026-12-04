@@ -1,0 +1,169 @@
+TMRHIRO-SRP-TEXT/4
+Encoding: GBK
+HeaderCount: 41
+ParsedCount: 41
+
+Type: 80
+Flags: 20
+Data: \xF7\x03
+
+Type: 48
+Flags: 302
+Data: 
+
+Type: 48
+Flags: 202
+Data: 
+
+Type: 48
+Flags: 402
+Data: 
+
+Type: 64
+Flags: 40
+Data: \x00
+
+Type: 64
+Flags: 41
+Data: \x00
+
+Type: 64
+Flags: 42
+Data: \x01\x04\x14\x00
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x31
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x73\x74\x61\x66\x66\x30\x30
+
+Type: 80
+Flags: 40
+Data: \xA0\x0F\x00\x00
+
+Type: 32
+Flags: 0
+Data: \x14\x00\x73\x74\x61\x66\x66\x30\x31
+
+Type: 80
+Flags: 40
+Data: \x40\x1F\x00\x00
+
+Type: 32
+Flags: 0
+Data: \x14\x00\x73\x74\x61\x66\x66\x30\x32
+
+Type: 80
+Flags: 40
+Data: \x70\x17\x00\x00
+
+Type: 32
+Flags: 0
+Data: \x15\x00\x73\x74\x61\x66\x66\x30\x33
+
+Type: 80
+Flags: 40
+Data: \x40\x1F\x00\x00
+
+Type: 32
+Flags: 0
+Data: \x14\x00\x73\x74\x61\x66\x66\x30\x34
+
+Type: 80
+Flags: 40
+Data: \x70\x17\x00\x00
+
+Type: 32
+Flags: 0
+Data: \x14\x00\x73\x74\x61\x66\x66\x30\x35
+
+Type: 80
+Flags: 40
+Data: \x40\x1F\x00\x00
+
+Type: 32
+Flags: 0
+Data: \x14\x00\x73\x74\x61\x66\x66\x30\x36
+
+Type: 80
+Flags: 40
+Data: \x70\x17\x00\x00
+
+Type: 32
+Flags: 0
+Data: \x15\x00\x73\x74\x61\x66\x66\x30\x37
+
+Type: 80
+Flags: 40
+Data: \x40\x1F\x00\x00
+
+Type: 32
+Flags: 0
+Data: \x14\x00\x73\x74\x61\x66\x66\x30\x38
+
+Type: 80
+Flags: 40
+Data: \x70\x17\x00\x00
+
+Type: 32
+Flags: 0
+Data: \x14\x00\x73\x74\x61\x66\x66\x30\x39
+
+Type: 80
+Flags: 40
+Data: \x40\x1F\x00\x00
+
+Type: 32
+Flags: 0
+Data: \x14\x00\x73\x74\x61\x66\x66\x31\x30
+
+Type: 80
+Flags: 40
+Data: \x70\x17\x00\x00
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x73\x74\x61\x66\x66\x31\x31
+
+Type: 80
+Flags: 40
+Data: \x10\x27\x00\x00
+
+Type: 80
+Flags: 1
+Data: \x00\x04\x00\x14\x00\x01\x00
+
+Type: 48
+Flags: 2
+Data: \x88\x13
+
+Type: 32
+Flags: 0
+Data: \x02\x00\x62\x6C
+
+Type: 48
+Flags: 1
+Data: 
+
+Type: 64
+Flags: 41
+Data: \x00
+
+Type: 64
+Flags: 42
+Data: \x00\x04\x14\x00
+
+Type: 64
+Flags: 40
+Data: \x00
+
+Type: 64
+Flags: 41
+Data: \x00
+
+Type: 16
+Flags: 3
+Data: 
+

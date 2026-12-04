@@ -1,0 +1,293 @@
+TMRHIRO-SRP-TEXT/4
+Encoding: GBK
+HeaderCount: 72
+ParsedCount: 72
+
+Type: 80
+Flags: 20
+Data: \x5A\x02
+
+Type: 80
+Flags: 21
+Data: 宁静的出发时刻
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x31\x35
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x31\x38\x30\x30\x5F\x62
+
+Type: 0
+Flags: 2
+Data: 奏介,好了，手帕带了，纸巾也带了。头发也没乱，准备万全……
+
+Type: 0
+Flags: 0
+Data: 我在玄关利落地整理好着装，今天去学校的准备也完成了。
+
+Type: 0
+Flags: 2
+Data: 奏介,那么，我出门了。阳葵，雏
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x38\x38\x5F\x32\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯，路上小心，哥哥,C01a06020001
+
+Type: 0
+Flags: 3
+Data: 雏,啊—，啊—，哒—,C05a06020001
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x38\x38\x5F\x32\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 阳葵,呵呵，小雏也在说路上小心呢,C01a06020002
+
+Type: 0
+Flags: 0
+Data: 我回头望去，只见我最爱的妻子和女儿正一同笑着为我送行。
+
+Type: 0
+Flags: 0
+Data: 那充满慈爱的表情，让我不由得依依不舍……话虽如此。
+
+Type: 0
+Flags: 2
+Data: 奏介,啊—，我出门了……不过，事到如今还叫我哥哥是不是有点不太妙啊？
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x38\x38\x5F\x32\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,啊，说得也是……欸嘿嘿，就是改不过来嘛,C01a06020003
+
+Type: 0
+Flags: 2
+Data: 奏介,总觉得，你一不留神就会冒出来呢。嘛，不过被叫了这么多年，我倒也不觉得有什么违和感
+
+Type: 0
+Flags: 3
+Data: 阳葵,哥哥……老公，老公……哥哥……嗯，这次一定没问题了,C01a06020004
+
+Type: 0
+Flags: 3
+Data: 雏,哥加……？,C05a06020002
+
+Type: 0
+Flags: 2
+Data: 奏介,欸？
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x38\x38\x5F\x32\x30\x30\x33
+
+Type: 0
+Flags: 3
+Data: 阳葵,啊……！？说、说话了，哥哥！,C01a06020005
+
+Type: 0
+Flags: 2
+Data: 奏介,哦、哦哦，是说话了！……不对，你怎么又叫回去了！
+
+Type: 0
+Flags: 3
+Data: 阳葵,啊，啊咧？,C01a06020006
+
+Type: 0
+Flags: 2
+Data: 奏介,话说回来，她叫我哥加，这不太好吧？
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x38\x38\x5F\x32\x30\x30\x34
+
+Type: 0
+Flags: 3
+Data: 阳葵,啊呜……说得也是呢……小雏明明应该叫爸爸妈妈的……,C01a06020007
+
+Type: 0
+Flags: 2
+Data: 奏介,嘛、嘛啊，这才刚刚开始嘛。总会习惯的……那个，算是吧？大概？
+
+Type: 0
+Flags: 3
+Data: 阳葵,唔—，总感觉你不太相信我……,C01a06020008
+
+Type: 0
+Flags: 2
+Data: 奏介,也不是信不信任的问题……不，不过，我自己其实也有点高兴就是了
+
+Type: 0
+Flags: 3
+Data: 阳葵,高兴？,C01a06020009
+
+Type: 0
+Flags: 2
+Data: 奏介,该怎么说呢，阳葵虽然是我重要的妻子，但同时也是我的妹妹……
+
+Type: 0
+Flags: 2
+Data: 奏介,也就是说，与其说你必须得当个妈妈，倒不如说我希望你也能成为一个妈妈，这样说更准确……
+
+Type: 0
+Flags: 3
+Data: 阳葵,…………嗯,C01a06020010
+
+Type: 0
+Flags: 2
+Data: 奏介,所以，那个什么。虽然我希望你作为妈妈好好努力，但比如说，只有我们两个人的时候，偶尔变回妹妹的样子不也挺好的吗，之类的
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x38\x38\x5F\x32\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,呵呵，谢谢你。嗯，我会努力的，不会太在意这些了。哥……爸爸,C01a06020011
+
+Type: 48
+Flags: 2
+Data: \xB8\x0B
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x69\x74\x65\x6E\x5F\x6B\x69\x72\x69\x6B\x61\x65
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x34
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x31\x38\x30\x30\x5F\x62
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x32\x61\x5F\x30\x35\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x37\x2F\x2D\x32\x30\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 结月,哎呀……？哥哥，你还没出门吗？,C02a06020001
+
+Type: 0
+Flags: 2
+Data: 奏介,啊？喔，都、都这个时间了？
+
+Type: 0
+Flags: 0
+Data: 听从客厅那头探出脸来的结月一说，我才猛然惊觉，已经快到出门时间了。
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x38\x38\x5F\x32\x30\x30\x31
+
+Type: 0
+Flags: 2
+Data: 奏介,那我，这次真的要出门了！
+
+Type: 0
+Flags: 3
+Data: 阳葵,嗯！路上小心，爸爸！,C01a06020012
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x38\x38\x5F\x32\x30\x30\x35
+
+Type: 0
+Flags: 3
+Data: 雏,爸爸～,C05a06020003
+
+Type: 0
+Flags: 2
+Data: 奏介,哦哦？这次，她清楚地叫出爸爸了！
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x38\x38\x5F\x32\x30\x30\x36
+
+Type: 0
+Flags: 3
+Data: 阳葵,是啊！那什么时候才会叫妈妈呢？,C01a06020013
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x38\x38\x5F\x32\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 雏,爸爸～？,C05a06020004
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x38\x38\x5F\x32\x30\x30\x34
+
+Type: 0
+Flags: 3
+Data: 阳葵,呜～，还不会啊～,C01a06020014
+
+Type: 0
+Flags: 2
+Data: 奏介,嗯～，嘛，不过接下来她应该会学得越来越快了
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x38\x38\x5F\x32\x30\x30\x31
+
+Type: 0
+Flags: 3
+Data: 阳葵,是啊。小雏，要努力学会哦！,C01a06020015
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x31\x38\x30\x30\x5F\x62
+
+Type: 32
+Flags: 203
+Data: \x01\x00\x01\x2C\x66\x6D\x5F\x43\x30\x32\x61\x5F\x30\x35\x5F\x30\x5F\x30\x5F\x30\x5F\x30\x33\x2F\x2D\x32\x30\x30\x2F\x30\x2E\x37\x37\x2F\x30\x2E\x37\x37
+
+Type: 0
+Flags: 3
+Data: 结月,你还没出门吗！？要迟到了哦！,C02a06020002
+
+Type: 0
+Flags: 2
+Data: 奏介,啊、对哦！我出门了！
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x38\x38\x5F\x32\x30\x30\x36
+
+Type: 0
+Flags: 3
+Data: 阳葵,呵呵呵。这次是真的，路上小心，爸爸～～,C01a06020016
+
+Type: 0
+Flags: 3
+Data: 雏,爸爸～～,C05a06020005
+
+Type: 0
+Flags: 0
+Data: 在我深爱的家人们的目送下。
+
+Type: 0
+Flags: 0
+Data: 我一边品味着幸福，今天也精神满满地冲出了家门。
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x63\x65\x6E\x65\x5F\x65\x6E\x64
+
+Type: 16
+Flags: 3
+Data: 
+

@@ -1,0 +1,57 @@
+TMRHIRO-SRP-TEXT/4
+Encoding: GBK
+HeaderCount: 13
+ParsedCount: 13
+
+Type: 80
+Flags: 20
+Data: \xF9\x03
+
+Type: 80
+Flags: 1
+Data: \x00\x04\x00\x15\x00\x01\x00
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x30\x31
+
+Type: 64
+Flags: 42
+Data: \x01\x04\x15\x00
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x77\x68
+
+Type: 32
+Flags: 8
+Data: \x02\x00\x00\x00\x47\xFF\x00\x00\x00\x00\x10\x27\x74\x69\x74\x6C\x65\x31
+
+Type: 80
+Flags: 40
+Data: \xE8\x03\x00\x00
+
+Type: 32
+Flags: 0
+Data: \x20\x00\x74\x69\x74\x6C\x65\x32
+
+Type: 80
+Flags: 40
+Data: \xE8\x03\x00\x00
+
+Type: 32
+Flags: 0
+Data: \x0A\x00\x74\x69\x74\x6C\x65\x33
+
+Type: 64
+Flags: 41
+Data: \x00
+
+Type: 64
+Flags: 42
+Data: \x00\x04\x15\x00
+
+Type: 16
+Flags: 3
+Data: 
+

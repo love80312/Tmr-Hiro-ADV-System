@@ -1,0 +1,257 @@
+TMRHIRO-SRP-TEXT/4
+Encoding: GBK
+HeaderCount: 63
+ParsedCount: 63
+
+Type: 80
+Flags: 20
+Data: \x5C\x02
+
+Type: 80
+Flags: 21
+Data: 三人的晴朗佳日
+
+Type: 48
+Flags: 200
+Data: \x00\x00\x0F\x27\x53\x45\x5F\x61\x30\x36\x5F\x30\x30\x30\x32
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x42\x47\x33\x34\x30\x30\x5F\x62
+
+Type: 0
+Flags: 0
+Data: 晴朗的天空下，教堂的钟声响彻四方。
+
+Type: 0
+Flags: 0
+Data: 自那以后又过了几年，我和结月也经历了很多事，但我们终于决定举办正式的婚礼了。
+
+Type: 0
+Flags: 0
+Data: 能够和最爱的人们一同迎接这个我期盼已久的好日子，我感到了无与伦比的幸福。
+
+Type: 48
+Flags: 0
+Data: \x00\x00\x0F\x27\x42\x47\x4D\x31\x35
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x30\x5F\x33\x30\x30\x31
+
+Type: 0
+Flags: 2
+Data: 奏介,嘿咻……嘿，哟！呼……你、你看，吧？没问题，没问题！
+
+Type: 0
+Flags: 3
+Data: 结月,什么没问题……你都摇摇晃晃的了！果然，要你同时抱住我和椛还是太勉强了！,C02a06040001
+
+Type: 0
+Flags: 2
+Data: 奏介,哎呀，小菜一碟。椛也要抓紧了哦？
+
+Type: 0
+Flags: 3
+Data: 椛,好～，爹地！,C05b06040001
+
+Type: 0
+Flags: 2
+Data: 奏介,你看，椛多听话啊。结月你也别挣扎了，就交给我吧
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x30\x5F\x33\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 结月,既然如此，那至少再抱得稳当一点啊。真是的……搞得好像我很重一样，好丢人……,C02a06040002
+
+Type: 0
+Flags: 2
+Data: 奏介,嗯——，但是感觉体重好像是重了点……哎哟喂！？
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x30\x5F\x33\x30\x30\x33
+
+Type: 0
+Flags: 3
+Data: 结月,你刚刚说什么了吗……？,C02a06040003
+
+Type: 0
+Flags: 2
+Data: 奏介,没、没有重。妈妈她，一直都是标准体重
+
+Type: 0
+Flags: 3
+Data: 结月,既然如此，那你的身体为什么抖得这么厉害？,C02a06040004
+
+Type: 0
+Flags: 2
+Data: 奏介,不是……身体倒是没什么，但这件礼服还挺……有分量的？
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x30\x5F\x33\x30\x30\x34
+
+Type: 0
+Flags: 3
+Data: 结月,那是……因为是婚纱，所以当然重了,C02a06040005
+
+Type: 0
+Flags: 2
+Data: 奏介,真是的……岳父他们也是啊。说是为了女儿的重要时刻铆足了劲是挺好，但再简单一点不也挺好的吗……
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x30\x5F\x33\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 结月,真是的，你都这么说了，那我下来自己走好了？,C02a06040006
+
+Type: 0
+Flags: 2
+Data: 奏介,别、别别，没问题的。再来一次……嘿咻！
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x30\x5F\x33\x30\x30\x34
+
+Type: 0
+Flags: 3
+Data: 结月,真是的……总是在奇怪的地方逞强……,C02a06040007
+
+Type: 0
+Flags: 2
+Data: 奏介,那当然。这可是关系到男人的面子。再说了，爸爸妈妈也都在教堂那边等着呢
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x30\x5F\x33\x30\x30\x38
+
+Type: 0
+Flags: 3
+Data: 椛,在等吗—？,C05b06040002
+
+Type: 0
+Flags: 2
+Data: 奏介,是啊，爷爷和奶奶在等着哦—
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x30\x5F\x33\x30\x30\x34
+
+Type: 0
+Flags: 3
+Data: 椛,哦哦—！爷爷—，奶奶—！,C05b06040003
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x30\x5F\x33\x30\x30\x32
+
+Type: 0
+Flags: 3
+Data: 结月,明明平时都不怎么回家……偏偏在这种时候就积极得不行呢……,C02a06040008
+
+Type: 0
+Flags: 2
+Data: 奏介,不过他们也说了，这次出差的地方近嘛。而且我们也没在日本办过正式的婚礼，正好合适
+
+Type: 0
+Flags: 3
+Data: 结月,他们也一直念叨着想见小椛呢。我们俩大概才是顺带的吧,C02a06040009
+
+Type: 0
+Flags: 2
+Data: 奏介,嘛，跟宝贝孙女的成长可不一样，我们俩又不会有什么大变化
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x30\x5F\x33\x30\x30\x33
+
+Type: 0
+Flags: 3
+Data: 结月,唔……哥哥是想说我一点长进都没有吗？,C02a06040010
+
+Type: 0
+Flags: 2
+Data: 奏介,我、我可没这么说。……话说结月，你刚才，叫我哥哥了……？
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x30\x5F\x33\x30\x30\x37
+
+Type: 0
+Flags: 3
+Data: 椛,哥哥？爸爸，是哥哥？,C05b06040004
+
+Type: 0
+Flags: 2
+Data: 奏介,啊，小椛……呃—，刚才那个，这个嘛……
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x30\x5F\x33\x30\x30\x38
+
+Type: 0
+Flags: 3
+Data: 结月,是啊，小椛。爸爸呢，也是我的哥哥哦,C02a06040011
+
+Type: 0
+Flags: 2
+Data: 奏介,结月……这样好吗？
+
+Type: 0
+Flags: 3
+Data: 结月,因为这是个难得的日子。虽然我觉得小椛要理解可能还需要一点时间……但是，今天就很合适,C02a06040012
+
+Type: 0
+Flags: 0
+Data: 结月把头靠在我的胸口，温柔地微笑着。
+
+Type: 0
+Flags: 3
+Data: 结月,能和哥哥结婚，还有小椛陪在身边。能迎来这样的一天……我真的好幸福,C02a06040013
+
+Type: 0
+Flags: 2
+Data: 奏介,结月……嗯。我也很幸福
+
+Type: 0
+Flags: 3
+Data: 椛,唔—？,C05b06040005
+
+Type: 0
+Flags: 3
+Data: 结月,之后再和你说哦。小椛，抓紧了吗？,C02a06040014
+
+Type: 32
+Flags: 0
+Data: \x01\x00\x66\x6D\x5F\x30\x39\x30\x5F\x33\x30\x30\x34
+
+Type: 0
+Flags: 3
+Data: 椛,嗯！妈妈！,C05b06040006
+
+Type: 0
+Flags: 3
+Data: 结月,所以说呢。要好好地支撑我们哦……哥哥,C02a06040015
+
+Type: 0
+Flags: 2
+Data: 奏介,嗯……交给我吧
+
+Type: 0
+Flags: 0
+Data: 我抱起既是妹妹、也是妻子，还是女儿母亲的结月，深深地品味着这份幸福。
+
+Type: 16
+Flags: 2
+Data: \x02\x02\x65\x66\x66\x65\x63\x74\x2C\x65\x66\x66\x65\x63\x74\x20\x73\x63\x65\x6E\x65\x5F\x65\x6E\x64
+
+Type: 16
+Flags: 3
+Data: 
+
