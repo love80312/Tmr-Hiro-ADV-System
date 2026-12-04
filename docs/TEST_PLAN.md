@@ -6,15 +6,15 @@
 
 GitHub Actions Workflow：`Build TmrHiroStudio`（`.github/workflows/build.yml`）。在 `main`／`master` 的 push、pull request 及手動觸發時執行。流程依序還原主程式與測試專案、建置 Release x64、執行 C# 回歸測試，最後才建立並上傳免安裝 Artifact。
 
-### 修改前最近成功基準
+### 最近成功基準（2026-12-04）
 
 - Workflow：Build TmrHiroStudio
-- Run：[#47348229754](https://github.com/love80312/Tmr-Hiro-ADV-System/actions/runs/47348229754)
-- Commit：`29dc1f61d9878a0339850f6a71806742920d1635`
+- Run：[#47359214870](https://github.com/love80312/Tmr-Hiro-ADV-System/actions/runs/47359214870)
+- Commit：`e8729cbb4dd05a0321f13dc8d890a9b7585dd2b7`
 - 日期：2026-12-04
 - 結果：主程式及測試專案建置成功、45 項 C# 回歸測試全部通過。
 
-這是本次測試入口整理之前的成功基準。修改後仍須查看新提交對應的 Actions，確認新的 `Program.Main()` 呼叫路徑可以再次通過；不可把修改前成功視為修改後已通過。
+較早的測試入口整理基準為 [#47348229754](https://github.com/love80312/Tmr-Hiro-ADV-System/actions/runs/47348229754)，本文件以最新成功 Run 作為目前基準。若後續新增或移除案例，應同步更新本表與最新 CI Run。
 
 ### C# 自動測試總數：45 項
 
@@ -28,8 +28,6 @@ GitHub Actions Workflow：`Build TmrHiroStudio`（`.github/workflows/build.yml`�
 | **合計** | **45** | `TmrHiroStudio.Tests` |
 
 **測試啟動方式：** 45 項全部由 `tests/TmrHiroStudio.Tests/Program.cs` 的 `Program.Main()` 明確啟動。`BatchOutputStagerTests.RunAll(Run)` 使用相同的 `Run` 計數器，因此 7 項批次輸出測試會納入最後的 `全部測試通過：45`。`BatchOutputStagerTests.cs` 不再宣告或依賴 `[ModuleInitializer]`。
-
-若新增或移除案例，應同步更新本表與最新 CI Run。不可單靠舊 Actions log 的分組訊息計算新的測試數量。
 
 ### 主要測試範圍
 
@@ -104,16 +102,16 @@ GitHub Actions Workflow：`Build TmrHiroStudio`（`.github/workflows/build.yml`�
 
 ## 2. Python 工具獨立單元測試
 
-GitHub Actions Workflow：`.github/workflows/python-tool-tests.yml`（`Python Tool Unit Tests`）。在 `main`／`master` 對三套工具程式、測試或 `test/JP2.exe` 的 push／pull request 時執行，也可手動觸發。Workflow 使用 Python 3.14 x64，三套工具各自執行為獨立 job；其中一套失敗不會取消另外兩套測試。
+GitHub Actions Workflow：`.github/workflows/python-tool-tests.yml`（`Python Tool Unit Tests`）。在 `main`／`master` 對三套工具程式、測試或指定測試樣本的 push／pull request 時執行，也可手動觸發。Workflow 使用 Python 3.14 x64，三套工具各自執行為獨立 job；其中一套失敗不會取消另外兩套測試。
 
 | 工具 | 單元測試數 | 測試目錄 | 執行命令 |
 |---|---:|---|---|
 | ExePatch | 23 | `tools/ExePatch/tests` | `python -m unittest discover -s tools/ExePatch/tests -p "test_*.py" -v` |
 | ExeTextLab | 24 | `tools/ExeTextLab/tests` | `python -m unittest discover -s tools/ExeTextLab/tests -p "test_*.py" -v` |
-| TmrHiroGBK | 9 | `tools/TmrHiroGBK/tests` | `python -m unittest discover -s tools/TmrHiroGBK/tests -p "test_*.py" -v` |
-| **合計** | **56** | 三個獨立 job | 不與 C# 測試混合計數 |
+| TmrHiroGBK | 10 | `tools/TmrHiroGBK/tests` | `python -m unittest discover -s tools/TmrHiroGBK/tests -p "test_*.py" -v` |
+| **合計** | **57** | 三個獨立 job | 不與 C# 測試混合計數 |
 
-三套測試使用 Python 標準函式庫；ExePatch 的嚴格來源驗證依賴 Repository 樣本 `test/JP2.exe`，TmrHiroGBK 的樣本相關單元案例也會在該樣本存在時執行。Workflow 的 path filter 已納入 `test/JP2.exe`。
+三套測試使用 Python 標準函式庫；ExePatch 的嚴格來源驗證依賴 Repository 樣本 `test/JP2.exe`，TmrHiroGBK 的樣本相關單元案例也會在該樣本存在時執行。Workflow 的 path filter 已納入相關測試樣本。
 
 這個自動 Workflow 僅執行三套 Python 單元測試，不會產生修補後 EXE，也不會取代下節的六樣本回歸。
 
@@ -130,7 +128,18 @@ GitHub Actions Workflow：`.github/workflows/TmrHiroGBK_ManualTest.yml`（`Tmr-H
 - `test/CN.exe`
 - `test/gbk改壞無自訂人名.exe`
 
-該 Workflow 會上傳五份 GBK 修補輸出及 JSON 相容性報告，與三套 Python 單元測試 Workflow 的工作不同。
+該 Workflow 會在 GitHub Runner 暫存環境中產生五份 GBK 修補輸出，並對每份輸出執行逐 byte 二進位保留性稽核；遊戲 EXE 不會上傳或發布，Artifact 僅保留 `TmrHiro_GBK_Compatibility_Report.json`。這與三套 Python 單元測試 Workflow 的工作不同。
+
+### 2026-12-04 0.2.0 CI 基準
+
+- C# 主程式建置／45 項回歸：[Build #47359214870](https://github.com/love80312/Tmr-Hiro-ADV-System/actions/runs/47359214870)，PASS。
+- Python 工具單元測試：[Python Tool Unit Tests #47359148686](https://github.com/love80312/Tmr-Hiro-ADV-System/actions/runs/47359148686)，ExePatch 23、ExeTextLab 24、TmrHiroGBK 10，合計 57 項 PASS。
+- TmrHiroGBK 六樣本及二進位保留性：[Manual Test #47359313431](https://github.com/love80312/Tmr-Hiro-ADV-System/actions/runs/47359313431)，五款輸出逐 byte 稽核通過，錯誤固定 936 樣本安全拒絕；Artifact 僅含 JSON 報告。
+- Python 工具發行包：[Package #47359214885](https://github.com/love80312/Tmr-Hiro-ADV-System/actions/runs/47359214885)，四個必要檔案檢查及修補核心匯入成功。
+
+六樣本動態設定字串辨識數：jp 67/68、JP2 68/68、JP098 62/68、JP77 62/68、CN 67/68。各版本差異須維持為版本特徵，不可為了達成 68/68 而對未知位址補寫。
+
+Windows 10 實機啟動與遊戲內測試不由 GitHub Runner 自動完成，必須另外記錄實際測試的 EXE 版本及結果。
 
 ## 4. 手動回歸測試
 
@@ -175,6 +184,20 @@ GitHub Actions Workflow：`.github/workflows/TmrHiroGBK_ManualTest.yml`（`Tmr-H
 - [ ] 修改 PNG 像素時保留同名 `.grd.json`，再執行 PNG → GRD。
 - [ ] 只將重建後的 `.grd` 複製回原 PAC 解包資料夾；不要將 PNG 或 `.grd.json` 留在 PAC 回封資料夾第一層。
 - [ ] 確認回封後遊戲中的圖像顯示正常。原始 `0xA1`／`0xA2` 會以 PackType 1 RLE 重新壓縮，需特別實測目標遊戲是否接受。
+
+### Tmr-Hiro GBK Patcher 0.2.0
+
+以下是 Python GUI 與 GBK 輸出 EXE 的獨立人工驗收；CI 六樣本成功不代表已完成這些遊戲內步驟。
+
+- [ ] Windows 10 x64 安裝包含 Tkinter 的 Python 3.10 以上版本。
+- [ ] 解壓 Python 工具包，確認 GUI 與修補核心位於同一資料夾，雙擊 `TmrHiroGBK.pyw` 可正常啟動。
+- [ ] 選擇 `JP2.exe`，分析狀態、動態設定字串數及 Dialog 辨識結果符合預期。
+- [ ] 產生 `JP2_GBK.exe`，確認原始 EXE 未被覆蓋；已存在的輸出檔不會被覆蓋。
+- [ ] 在遊戲副本中確認首次設定精靈、後續彈窗及設定文字正常顯示。
+- [ ] 確認自訂姓氏、名字、暱稱、角色專屬稱呼欄位及動態人名標記正常。
+- [ ] 確認一般對話及特殊標點顯示正常。
+- [ ] 確認存檔、讀檔、重新啟動後姓名及設定仍正確。
+- [ ] 若要宣稱 JP098／JP77 也已實機相容，須分別測試並記錄結果。
 
 ## 5. 測試樣本保留原則
 
