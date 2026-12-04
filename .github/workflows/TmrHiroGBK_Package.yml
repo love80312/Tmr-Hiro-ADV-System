@@ -55,14 +55,12 @@ jobs:
           -p "test_*.py"
           -v
 
-      - name: 建立純 Python 工具發行包
+      - name: 建立純 Python 工具發行目錄
         shell: pwsh
         run: |
           $ErrorActionPreference = "Stop"
           $packageName = "TmrHiro-GBK-Patcher-0.2.0"
           $packageRoot = Join-Path $PWD "dist/$packageName"
-          $distRoot = Join-Path $PWD "dist"
-          $zipPath = Join-Path $distRoot "$packageName.zip"
 
           if (Test-Path $packageRoot) {
             Remove-Item $packageRoot -Recurse -Force
@@ -106,24 +104,22 @@ jobs:
             throw "發行包不得包含遊戲 EXE 或 Python bytecode。"
           }
 
-          if (Test-Path $zipPath) {
-            Remove-Item $zipPath -Force
+          $fileSummary = $finalFiles | ForEach-Object {
+            $fileHash = (Get-FileHash $_.FullName -Algorithm SHA256).Hash
+            "- $($_.Name)：$($_.Length) bytes；SHA-256 $fileHash"
           }
-          Compress-Archive -Path $packageRoot -DestinationPath $zipPath -CompressionLevel Optimal
-
-          $hash = (Get-FileHash $zipPath -Algorithm SHA256).Hash
-          $size = (Get-Item $zipPath).Length
+          $size = ($finalFiles | Measure-Object -Property Length -Sum).Sum
           "## Tmr-Hiro GBK Patcher Python 工具包：PASS" >> $env:GITHUB_STEP_SUMMARY
-          "- ZIP：$packageName.zip" >> $env:GITHUB_STEP_SUMMARY
+          "- Artifact：TmrHiro-GBK-Patcher-0.2.0-Python-Tool（下載後只需解壓一次）" >> $env:GITHUB_STEP_SUMMARY
           "- 內容：GUI、修補核心、README、LICENSE（共 4 個檔案）" >> $env:GITHUB_STEP_SUMMARY
           "- 遊戲 EXE：0 個" >> $env:GITHUB_STEP_SUMMARY
-          "- 大小：$size bytes" >> $env:GITHUB_STEP_SUMMARY
-          "- SHA-256：$hash" >> $env:GITHUB_STEP_SUMMARY
+          "- 未壓縮總大小：$size bytes" >> $env:GITHUB_STEP_SUMMARY
+          $fileSummary | ForEach-Object { $_ >> $env:GITHUB_STEP_SUMMARY }
 
-      - name: 上傳 Python 工具發行包
+      - name: 上傳 Python 工具發行包（單次解壓，僅四個必要檔案）
         uses: actions/upload-artifact@v7
         with:
           name: TmrHiro-GBK-Patcher-0.2.0-Python-Tool
-          path: dist/TmrHiro-GBK-Patcher-0.2.0.zip
+          path: dist/TmrHiro-GBK-Patcher-0.2.0/
           if-no-files-found: error
           retention-days: 30
