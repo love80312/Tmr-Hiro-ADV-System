@@ -18,6 +18,7 @@ namespace TmrHiroStudio.Core
         private const string SrpTextHeaderV2 = "TMRHIRO-SRP-TEXT/2";
         private const string SrpTextHeaderV3 = "TMRHIRO-SRP-TEXT/3";
         private const string SrpTextHeaderV4 = "TMRHIRO-SRP-TEXT/4";
+        private const string SrpAnnotationPrefix = "# TMRHIRO-NOTE: ";
         private const string VarTextHeaderV1 = "TMRHIRO-VAR-TEXT/1";
         private const string VarTextHeaderV2 = "TMRHIRO-VAR-TEXT/2";
         private const string VarTextHeaderV3 = "TMRHIRO-VAR-TEXT/3";
@@ -66,6 +67,8 @@ namespace TmrHiroStudio.Core
             List<byte[]> samples = instructions
                 .Where(IsTextInstruction)
                 .Where(item => item.Data.Length > 0)
+                // ASCII 識別碼不應參與 AUTO 編碼判斷，避免干擾真正文字樣本。
+                .Where(item => item.Opcode != 0x00000010u || !IsPrintableAscii(item.Data))
                 .Select(item => GetTextBytes(item))
                 .Where(bytes => bytes.Length > 0)
                 .ToList();
@@ -90,6 +93,10 @@ namespace TmrHiroStudio.Core
                 {
                     dataText = EscapeTextInstruction(instruction, encoding);
                 }
+
+                string annotation = GetInstructionAnnotation(instruction);
+                if (!string.IsNullOrEmpty(annotation))
+                    output.Append(SrpAnnotationPrefix).Append(annotation).Append('\n');
 
                 output.Append("Type: ").Append(instruction.Type.ToString(CultureInfo.InvariantCulture)).Append('\n');
                 output.Append("Flags: ").Append(instruction.Flags.ToString(CultureInfo.InvariantCulture)).Append('\n');
@@ -234,10 +241,103 @@ namespace TmrHiroStudio.Core
         {
             // 上游 SExtractor / VNTextPatch 的判斷：先合併 Type + Flags 成 32-bit opcode。
             // 0x00150050：訊息；低 16 位為 0：旁白／一般文字；0x00140010：選項。
+            // 0x00000010 僅在整筆 Data 都是可列印 ASCII 時，才視為可讀識別碼。
             uint opcode = instruction.Opcode;
             return opcode == 0x00150050u ||
                    (opcode & 0x0000ffffu) == 0u ||
-                   opcode == 0x00140010u;
+                   opcode == 0x00140010u ||
+                   (opcode == 0x00000010u && IsPrintableAscii(instruction.Data));
+        }
+
+        /// <summary>
+        /// 僅接受完整 Data 全部落在 0x20–0x7E 的非空 ASCII。
+        /// 不進行部分轉碼，任何控制碼或非 ASCII byte 都會讓整筆維持十六進位。
+        /// </summary>
+        private static bool IsPrintableAscii(byte[] data)
+        {
+            if (data == null || data.Length == 0) return false;
+            foreach (byte value in data)
+                if (value < 0x20 || value > 0x7e) return false;
+            return true;
+        }
+
+        /// <summary>
+        /// 檢查 TXT 欄位反跳脫、重新編碼後，是否仍是完整可列印 ASCII。
+        /// RAW 模式不接受文字欄位，維持原有 \xHH 二進位表示法。
+        /// </summary>
+        private static bool IsPrintableAsciiText(string text, TextEncodingKind encoding)
+        {
+            if (encoding == TextEncodingKind.Raw) return false;
+            try
+            {
+                return IsPrintableAscii(UnescapeBytes(text, encoding));
+            }
+            catch (Exception ex) when (
+                ex is DecoderFallbackException ||
+                ex is EncoderFallbackException ||
+                ex is InvalidDataException)
+            {
+                return false;
+            }
+        }
+
+        /// <summary>
+        /// 僅輸出已由樣本觀察到的保守註解；未知 opcode 不加註解、不改變處理方式。
+        /// 分類一律使用完整 32-bit opcode，不可只看 Type。
+        /// </summary>
+        private static string GetInstructionAnnotation(SrpInstruction instruction)
+        {
+            switch (instruction.Opcode)
+            {
+                case 0x00150050u:
+                    return "Type 80 / Flags 21：訊息／存檔欄文字（既有文字指令）";
+                case 0x00140010u:
+                    return "Type 16 / Flags 20：選項文字；Data 前 3 bytes 為控制／版面欄位";
+                case 0x00000000u:
+                    return "Type 0 / Flags 0：旁白／一般文字候選";
+                case 0x00020000u:
+                    return "Type 0 / Flags 2：主角台詞候選";
+                case 0x00030000u:
+                    return "Type 0 / Flags 3：角色台詞候選；尾端可能帶有角色或音訊識別資訊";
+                case 0x00000010u:
+                    return "Type 16 / Flags 0：ASCII 標籤／識別碼；僅完整可列印 ASCII 才以文字匯出";
+                case 0x00020010u:
+                    return "Type 16 / Flags 2：含 2-byte 前綴的 ASCII 識別碼候選；前綴意義未確認";
+                case 0x00010010u:
+                    return "Type 16 / Flags 1：含前綴的劇情／腳本識別碼候選";
+                case 0x00040010u:
+                    return "Type 16 / Flags 4：控制欄位與名稱資料候選";
+                case 0x00360010u:
+                    return "Type 16 / Flags 54：地圖／路線識別碼候選";
+                case 0x00290010u:
+                    return "Type 16 / Flags 41：地圖名稱／狀態識別碼候選";
+                case 0x00000020u:
+                    return "Type 32 / Flags 0：背景／圖片資源名稱候選（可見 BG、fm 等名稱）";
+                case 0x00020020u:
+                    return "Type 32 / Flags 2：圖片資源識別碼候選";
+                case 0x00CB0020u:
+                    return "Type 32 / Flags 203：圖片／效果參數候選；可能含資源名稱與斜線分隔欄位";
+                case 0x01FE0020u:
+                    return "Type 32 / Flags 510：Ecs_Navi 相關名稱候選";
+                case 0x006E0020u:
+                    return "Type 32 / Flags 110：圖片顯示／位置參數候選；可能含 fm 資源名稱";
+                case 0x00000030u:
+                    return "Type 48 / Flags 0：BGM 音訊資源識別碼候選";
+                case 0x00C80030u:
+                    return "Type 48 / Flags 200：SE 音效資源識別碼候選";
+                case 0x01910030u:
+                    return "Type 48 / Flags 401：SEH 音效資源識別碼候選";
+                case 0x012D0030u:
+                    return "Type 48 / Flags 301：SEH_K 音效資源識別碼候選";
+                case 0x012C0030u:
+                    return "Type 48 / Flags 300：SEH_E／SEH_I 音效資源識別碼候選";
+                case 0x00640030u:
+                    return "Type 48 / Flags 100：品牌／標題資源名稱候選";
+                case 0x00460040u:
+                    return "Type 64 / Flags 70：圖片資源清單候選";
+                default:
+                    return null;
+            }
         }
 
         private static byte[] GetTextBytes(SrpInstruction instruction)
@@ -361,7 +461,10 @@ namespace TmrHiroStudio.Core
 
             while (index < lines.Length)
             {
-                while (index < lines.Length && string.IsNullOrWhiteSpace(lines[index])) index++;
+                // 只忽略本工具明確產生的註解前綴；其他非空文字仍視為格式錯誤。
+                while (index < lines.Length &&
+                       (string.IsNullOrWhiteSpace(lines[index]) ||
+                        lines[index].StartsWith(SrpAnnotationPrefix, StringComparison.Ordinal))) index++;
                 if (index >= lines.Length) break;
                 if (!lines[index].StartsWith("Type: ", StringComparison.Ordinal))
                     throw new InvalidDataException("SRP 文字格式錯誤：預期 Type:。");
@@ -376,7 +479,11 @@ namespace TmrHiroStudio.Core
                 string dataText = lines[index].Substring(6);
 
                 uint opcode = ((uint)(ushort)flags << 16) | (ushort)type;
-                bool allowText = IsTextOpcode(opcode) ||
+                // Type 16 / Flags 0 只在整筆內容解碼後全為可列印 ASCII 時，才允許文字回填。
+                // 其他相同 Type 或 Flags 的 opcode 不受影響。
+                bool asciiIdentifierText = opcode == 0x00000010u &&
+                    IsPrintableAsciiText(dataText, encoding);
+                bool allowText = IsTextOpcode(opcode) || asciiIdentifierText ||
                     (legacyType01Text && (type == 0 || type == 1)) ||
                     (legacyTextTypes && (type == 2 || type == 3 || type == 0 || type == 1));
                 byte[] payload;
