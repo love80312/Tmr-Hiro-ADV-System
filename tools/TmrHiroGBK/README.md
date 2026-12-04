@@ -36,9 +36,9 @@ Dialog 範本可能因翻譯長度而增長。工具會將新範本附加至 `.r
 
 若 PE 結構、標記群組、Dialog 資源或原始位元組驗證不符合已知特徵，工具會停止，不猜測位置。
 
-## 支援樣本
+## 支援樣本與回歸測試
 
-以 Repository 內下列樣本進行回歸：
+Repository 內使用下列 EXE 樣本做自動回歸，這些樣本不會放進 Python 工具發行包：
 
 - `test/jp.exe`
 - `test/JP2.exe`
@@ -47,13 +47,27 @@ Dialog 範本可能因翻譯長度而增長。工具會將新範本附加至 `.r
 - `test/CN.exe`（既有部分 GBK 修改的延續修補樣本）
 - `test/gbk改壞無自訂人名.exe`（固定 936 的錯誤修改反例，必須拒絕）
 
+## Python 工具發行包
+
+正式工具 ZIP 與 Repository 回歸測試產物分開。`TmrHiro-GBK-Patcher-0.2.0.zip` 只包含以下四個檔案：
+
+```text
+TmrHiro-GBK-Patcher-0.2.0/
+├─ TmrHiroGBK.pyw
+├─ tmr_hiro_gbk_patcher.py
+├─ README.md
+└─ LICENSE.txt
+```
+
+不包含遊戲 EXE、Repository 測試樣本、測試輸出或測試程式。工具依賴 Python 標準函式庫及 Tkinter，不需要安裝第三方 Python 套件。Windows 使用者請安裝包含 Tcl/Tk 的 Python 3.10 以上版本。
+
 ## GUI 使用方式
 
-1. Windows 版 Python 需包含 Tkinter。
+1. 解壓 Python 工具發行包，保持 `TmrHiroGBK.pyw` 與 `tmr_hiro_gbk_patcher.py` 位於同一資料夾。
 2. 雙擊 `TmrHiroGBK.pyw`。
-3. 選擇原版 EXE。
-4. 按「分析 EXE」，確認姓名標記、動態設定文字及 Dialog 偵測數量。
-5. 按「製作 GBK 版 EXE」。工具會另存 `*_GBK.exe`。
+3. 選擇 Tmr-Hiro ADV System 的原版 EXE。
+4. 按「分析 EXE」，確認引擎、姓名標記、動態設定文字及 Dialog 偵測結果。
+5. 按「製作 GBK 版 EXE」。工具會另存 `*_GBK.exe`，不會覆蓋來源檔。
 
 ## 命令列
 
@@ -83,7 +97,7 @@ python tmr_hiro_gbk_patcher.py patch "game.exe" "game_GBK.exe"
 
 ## 二進位保留性稽核
 
-`validate_repository_samples.py` 會在每個 Repository 樣本修補後，將輸出與來源 EXE 進行逐 byte 比對。此稽核不只檢查 ACP／OEMCP 函式，而是檢查整份來源檔案：
+Repository 的 `validate_repository_samples.py` 會在每個樣本修補後，將輸出與來源 EXE 進行逐 byte 比對。此稽核不只檢查 ACP／OEMCP 函式，而是檢查整份來源檔案：
 
 - 原始檔長度範圍內，只有分析報告列出的等長位元組修補範圍可以改變。
 - Dialog Resource Data Entry 只允許更新對應資源的 RVA 與大小，並逐筆驗證新指標。
@@ -110,23 +124,13 @@ python tmr_hiro_gbk_patcher.py patch "game.exe" "game_GBK.exe"
 - `.rsrc` 尾端新增內容及 PE 尺寸欄位是否完全符合預期。
 - `jp.exe`／`CN.exe` 輸出相同時，兩份來源間的差異是否全部由修補正常化。
 
-## 測試
+## 測試與產物分工
 
-合成 PE 與真實樣本單元測試：
+TmrHiroGBK 單元測試目前共 10 項；其中真實樣本測試會驗證 JP2 的二進位保留性，以及 `jp.exe`／`CN.exe` 相同輸出的正常化原因。
 
-```powershell
-python -m unittest discover -s tests -p "test_*.py" -v
-```
+三套 Python 單元測試由 `.github/workflows/python-tool-tests.yml` 自動執行。六樣本完整回歸由 `.github/workflows/TmrHiroGBK_ManualTest.yml` 手動觸發。回歸期間會在 GitHub Runner 的暫存環境產生五份 GBK EXE 作為測試對象；這些 EXE 不會上傳或發布，手動測試 Workflow 只保留 `TmrHiro_GBK_Compatibility_Report.json`。
 
-TmrHiroGBK 單元測試目前共 10 項；其中真實樣本測試會在 Repository 樣本存在時驗證 JP2 的二進位保留性，以及 `jp.exe`／`CN.exe` 相同輸出的正常化原因。
-
-Repository 六樣本完整回歸：
-
-```powershell
-python tools/TmrHiroGBK/validate_repository_samples.py
-```
-
-三套 Python 單元測試會由 `.github/workflows/python-tool-tests.yml` 自動執行；TmrHiroGBK 的六樣本回歸則仍由 `.github/workflows/TmrHiroGBK_ManualTest.yml` 手動觸發。該手動回歸會對四款日文原版及既有 `CN.exe` 產生完整輸出，並確認錯誤固定 936 樣本被拒絕。Artifact 會包含五份輸出 EXE 與 JSON 相容性報告，當中會記錄每個樣本的二進位保留性統計及 jp／CN 輸出比較。
+正式 Python 工具 ZIP 則由 `.github/workflows/TmrHiroGBK_Package.yml` 獨立產生，Artifact 名稱為 `TmrHiro-GBK-Patcher-0.2.0-Python-Tool`。這才是供使用者下載的工具包，內容只有 GUI、修補核心、README 與 LICENSE。
 
 ## 實際遊戲測試
 
