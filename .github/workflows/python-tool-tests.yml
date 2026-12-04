@@ -11,6 +11,8 @@ on:
       - 'tools/ExeTextLab/**'
       - 'tools/TmrHiroGBK/**'
       - 'test/JP2.exe'
+      - 'test/jp.exe'
+      - 'test/CN.exe'
       - '.github/workflows/python-tool-tests.yml'
   pull_request:
     branches:
@@ -21,6 +23,8 @@ on:
       - 'tools/ExeTextLab/**'
       - 'tools/TmrHiroGBK/**'
       - 'test/JP2.exe'
+      - 'test/jp.exe'
+      - 'test/CN.exe'
       - '.github/workflows/python-tool-tests.yml'
 
 permissions:
@@ -43,7 +47,7 @@ jobs:
             test_directory: tools/ExePatch/tests
           - name: ExeTextLab（24 項）
             test_directory: tools/ExeTextLab/tests
-          - name: TmrHiroGBK（9 項）
+          - name: TmrHiroGBK（10 項）
             test_directory: tools/TmrHiroGBK/tests
 
     steps:

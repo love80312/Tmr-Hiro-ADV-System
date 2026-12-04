@@ -12,7 +12,7 @@ env:
 
 jobs:
   validate:
-    name: 引擎辨識、姓名標記、Dialog 與六樣本回歸
+    name: 引擎辨識、姓名標記、二進位保留性與六樣本回歸
     runs-on: windows-latest
     timeout-minutes: 10
 
@@ -60,7 +60,7 @@ jobs:
           tools/TmrHiroGBK/validate_repository_samples.py
           tools/TmrHiroGBK/tests/test_tmr_hiro_gbk.py
 
-      - name: 執行合成單元測試
+      - name: 執行合成與二進位保留性單元測試
         shell: pwsh
         run: >-
           python -m unittest discover
@@ -68,11 +68,11 @@ jobs:
           -p "test_*.py"
           -v
 
-      - name: 驗證 Repository 六個 EXE 樣本並產生完整 GBK 版
+      - name: 驗證六個 Repository EXE 樣本、保留非目標位元組並產生 GBK 版
         shell: pwsh
         run: python tools/TmrHiroGBK/validate_repository_samples.py
 
-      - name: 上傳五款 GBK 版 EXE 與相容性報告
+      - name: 上傳五款 GBK 版 EXE 與完整相容性報告
         uses: actions/upload-artifact@v7
         with:
           name: TmrHiro-GBK-Patcher-0.2.0
@@ -90,7 +90,8 @@ jobs:
           "- 系統 UI 字串：68 種；jp 67、JP2 68、JP098／JP77 各 62" >> $env:GITHUB_STEP_SUMMARY
           "- 姓名 Dialog：103、104、132、133、134" >> $env:GITHUB_STEP_SUMMARY
           "- 設定流程 Dialog：依各 EXE 版本重建資源" >> $env:GITHUB_STEP_SUMMARY
-          "- 日文原版 jp、JP2、JP098、JP77 與部分 GBK 版 CN.exe：完整修補" >> $env:GITHUB_STEP_SUMMARY
+          "- 二進位保留性：非目標位元組逐 byte 不變；僅允許明確列舉的修補範圍、Resource 指標及 PE 尺寸欄位變更" >> $env:GITHUB_STEP_SUMMARY
+          "- jp.exe／CN.exe 輸出相同時：逐 byte 比對來源差異是否全部由修補正常化" >> $env:GITHUB_STEP_SUMMARY
           "- ACP/OEMCP 解析函式：逐位元組保持不變" >> $env:GITHUB_STEP_SUMMARY
           "- 固定 936 的錯誤樣本：拒絕修改" >> $env:GITHUB_STEP_SUMMARY
           "- Artifact：TmrHiro-GBK-Patcher-0.2.0" >> $env:GITHUB_STEP_SUMMARY
